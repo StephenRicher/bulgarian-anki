@@ -1,0 +1,336 @@
+{
+  "schema_version": 3,
+  "description": "Edno School Level 1, Lesson 8: food vocabulary, expressing what food and drinks contain or do not contain using с, със and без, choosing един/една/едно according to noun gender, and ordering and paying in a café. Includes cumulative practice with Lesson 7 meal vocabulary and verb conjugations.",
+  "vocabulary": [
+    {
+      "bg": "С / със / без",
+      "translit": "S / sas / bez",
+      "en": "With / without",
+      "bg_sentence": "Пия кафе със захар, но без мляко.",
+      "en_sentence": "I drink coffee with sugar but without milk.",
+      "notes": "С and със both mean 'with'. The form със is used in expressions such as със захар and със сирене. Без means 'without'. These prepositions are followed by the noun without changing its basic form.",
+      "topic": "with-and-without"
+    },
+    {
+      "bg": "Захар",
+      "translit": "Zahar",
+      "en": "Sugar",
+      "bg_sentence": "Искам кафе без захар.",
+      "en_sentence": "I want coffee without sugar.",
+      "notes": "Feminine noun. Захар is commonly used when asking how someone takes their coffee: със захар or без захар.",
+      "topic": "food-ingredients"
+    },
+    {
+      "bg": "Сирене",
+      "translit": "Sirene",
+      "en": "Cheese",
+      "bg_sentence": "Обичам баница със сирене.",
+      "en_sentence": "I like banitsa with cheese.",
+      "notes": "Neuter noun. The expression със сирене means 'with cheese'.",
+      "topic": "food-ingredients"
+    },
+    {
+      "bg": "Масло",
+      "translit": "Maslo",
+      "en": "Butter",
+      "bg_sentence": "Искам кроасан с масло.",
+      "en_sentence": "I want a croissant with butter.",
+      "notes": "Neuter noun. Do not confuse масло (butter) with олио (cooking oil).",
+      "topic": "food-ingredients"
+    },
+    {
+      "bg": "Шоколад",
+      "translit": "Shokolad",
+      "en": "Chocolate",
+      "bg_sentence": "Тя иска кроасан с шоколад.",
+      "en_sentence": "She wants a chocolate croissant.",
+      "notes": "Masculine noun. С шоколад means 'with chocolate'.",
+      "topic": "food-ingredients"
+    },
+    {
+      "bg": "Мед",
+      "translit": "Med",
+      "en": "Honey",
+      "bg_sentence": "Ям палачинка с мед.",
+      "en_sentence": "I eat a pancake with honey.",
+      "notes": "Masculine noun. The expression с мед means 'with honey'.",
+      "topic": "food-ingredients"
+    },
+    {
+      "bg": "Хляб",
+      "translit": "Hlyab",
+      "en": "Bread",
+      "bg_sentence": "Искам хляб със сирене.",
+      "en_sentence": "I want bread with cheese.",
+      "notes": "Masculine noun. The coursebook uses хляб in its един/една/едно gender exercise.",
+      "topic": "food"
+    },
+    {
+      "bg": "Сладко",
+      "translit": "Sladko",
+      "en": "Jam",
+      "bg_sentence": "Предпочитам филия със сладко.",
+      "en_sentence": "I prefer a slice of bread with jam.",
+      "notes": "Neuter noun. Here сладко means jam or preserve, not the adjective 'sweet'.",
+      "topic": "food-ingredients"
+    },
+    {
+      "bg": "Яйце / яйца",
+      "translit": "Yaytse / yaytsa",
+      "en": "Egg / eggs",
+      "bg_sentence": "Искам спагети без яйце.",
+      "en_sentence": "I want spaghetti without egg.",
+      "notes": "Яйце is neuter singular; яйца is its plural form. The coursebook uses без яйце in its food examples.",
+      "topic": "food"
+    },
+    {
+      "bg": "Един / една / едно",
+      "translit": "Edin / edna / edno",
+      "en": "One; a or an with masculine, feminine and neuter nouns",
+      "bg_sentence": "Един сок, една ябълка и едно яйце, моля.",
+      "en_sentence": "One juice, one apple and one egg, please.",
+      "notes": "The form agrees with the gender of the noun: един for masculine (един хляб, един сок), една for feminine (една ябълка, една риба), and едно for neuter (едно яйце, едно мляко). This agreement is important when ordering individual items.",
+      "topic": "gender-and-number"
+    },
+    {
+      "bg": "Поръчвам / поръчваш / поръчва",
+      "translit": "Porachvam / porachvash / porachva",
+      "en": "I order / you order / he, she or it orders",
+      "bg_sentence": "Аз поръчвам кафе, а тя поръчва сандвич.",
+      "en_sentence": "I order coffee, and she orders a sandwich.",
+      "notes": "Present-tense forms shown in the lesson: аз поръчвам, ти поръчваш, той/тя поръчва. This is an -ам verb. The lesson introduces the verb in the context of ordering in a café.",
+      "topic": "verb-order"
+    },
+    {
+      "bg": "Може ли ...?",
+      "translit": "Mozhe li ...?",
+      "en": "Could I have ...? / May I ...?",
+      "bg_sentence": "Може ли едно кафе, моля?",
+      "en_sentence": "Could I have a coffee, please?",
+      "notes": "A polite and natural way to make a request. In a café, follow it with the item you want. Може ли сметката? means 'Could I have the bill?'.",
+      "topic": "cafe-requests"
+    },
+    {
+      "bg": "Искате ли меню? / Готова ли сте?",
+      "translit": "Iskate li menyu? / Gotova li ste?",
+      "en": "Would you like a menu? / Are you ready?",
+      "bg_sentence": "Искате ли меню? Готова ли сте?",
+      "en_sentence": "Would you like a menu? Are you ready?",
+      "notes": "These are polite questions using Вие. The particle ли forms a yes/no question. Готова is feminine because the dialogue addresses a woman; a man would be готов. The verb сте is the second-person plural or formal form of съм.",
+      "topic": "cafe-service"
+    },
+    {
+      "bg": "Сметка / в брой / с карта",
+      "translit": "Smetka / v broy / s karta",
+      "en": "Bill / in cash / by card",
+      "bg_sentence": "Може ли сметката? В брой, моля.",
+      "en_sentence": "Could I have the bill? In cash, please.",
+      "notes": "Може ли сметката? is a polite way to ask for the bill. The server may ask В брой или с карта? (In cash or by card?). В брой means in cash; с карта means by card.",
+      "topic": "cafe-payment"
+    }
+  ],
+  "practice": {
+    "comprehension": [
+      {
+        "id": "l8-comp-001",
+        "bg": "Мария обича кафе със захар, но не пие кафе с мляко. За закуска яде филия със сладко. На обяд обядва риба с ориз. Иван предпочита кафе без захар и яде хляб със сирене.",
+        "translit": "Mariya obicha kafe sas zahar, no ne pie kafe s mlyako. Za zakuska yade filiya sas sladko. Na obyad obyadva riba s oriz. Ivan predpochita kafe bez zahar i yade hlyab sas sirene.",
+        "en": "Maria likes coffee with sugar, but she does not drink coffee with milk. For breakfast she eats a slice of bread with jam. At lunch she has fish with rice. Ivan prefers coffee without sugar and eats bread with cheese.",
+        "notes": "This passage combines the new с/със/без constructions with familiar meal vocabulary and present-tense verbs. Notice that със is used in със захар and със сладко, while с appears in с мляко and с ориз.",
+        "stage": "lesson-8-food-and-preferences"
+      },
+      {
+        "id": "l8-comp-002",
+        "bg": "В кафенето една жена поръчва едно кафе с мляко и един сандвич без домати. Сервитьорът я пита дали иска меню. След това тя иска сметката и плаща с карта.",
+        "translit": "V kafeneto edna zhena porachva edno kafe s mlyako i edin sandvich bez domati. Servityorat ya pita dali iska menyu. Sled tova tya iska smetkata i plashta s karta.",
+        "en": "In the café, a woman orders a coffee with milk and a sandwich without tomatoes. The waiter asks her whether she wants a menu. Afterwards she asks for the bill and pays by card.",
+        "notes": "This passage follows the café-ordering sequence in the lesson. Едно agrees with the neuter noun кафе; един agrees with the masculine noun сандвич. The polite request and payment expressions are used in context.",
+        "stage": "lesson-8-cafe-ordering"
+      },
+      {
+        "id": "l8-comp-003",
+        "bg": "Петър иска палачинка с мед, а Анна предпочита кроасан с шоколад. Те поръчват и две кафета. Петър пие кафе без захар, а Анна пие кафе със захар.",
+        "translit": "Petar iska palachinka s med, a Anna predpochita kroasan s shokolad. Te porachvat i dve kafeta. Petar pie kafe bez zahar, a Anna pie kafe sas zahar.",
+        "en": "Petar wants a pancake with honey, while Anna prefers a croissant with chocolate. They also order two coffees. Petar drinks coffee without sugar, while Anna drinks coffee with sugar.",
+        "notes": "This passage contrasts food preferences and uses the new ingredient vocabulary in a natural café context. Две кафета is the plural quantity expression for two coffees; the lesson's singular gender forms are practised separately.",
+        "stage": "lesson-8-food-preferences"
+      }
+    ],
+    "production": [
+      {
+        "id": "l8-prod-001",
+        "bg": "Пия кафе със захар, но без мляко.",
+        "translit": "Piya kafe sas zahar, no bez mlyako.",
+        "en": "Say that you drink coffee with sugar but without milk.",
+        "notes": "Use със захар for 'with sugar' and без мляко for 'without milk'. Със is the variant of с used in this expression.",
+        "stage": "lesson-8-with-and-without"
+      },
+      {
+        "id": "l8-prod-002",
+        "bg": "Искам една палачинка с мед и един сок, моля.",
+        "translit": "Iskam edna palachinka s med i edin sok, molya.",
+        "en": "Order one pancake with honey and one juice, please.",
+        "notes": "Use една with the feminine noun палачинка and един with the masculine noun сок. Моля makes the request polite.",
+        "stage": "lesson-8-gendered-ordering"
+      },
+      {
+        "id": "l8-prod-003",
+        "bg": "Извинете, може ли сметката? Ще платя с карта.",
+        "translit": "Izvinete, mozhe li smetkata? Shte platya s karta.",
+        "en": "Ask politely for the bill and say that you will pay by card.",
+        "notes": "Може ли сметката? is the expression taught in the café dialogue. The future form ще платя is included here as a natural supporting expression, not as a new lesson grammar objective.",
+        "stage": "lesson-8-cafe-payment"
+      }
+    ],
+    "cloze": [
+      {
+        "id": "l8-cloze-001",
+        "bg": "Кафето е със захар, а чаят е без захар.",
+        "translit": "Kafeto e sas zahar, a chayat e bez zahar.",
+        "prompt": "The coffee has sugar, while the tea has no sugar.\\nКафето е ___ захар, а чаят е ___ захар.",
+        "answer": "със; без",
+        "en": "The coffee has sugar, while the tea has no sugar.",
+        "notes": "Use със for 'with' in със захар and без for 'without'. The two contrasting clauses make the intended prepositions clear.",
+        "stage": "lesson-8-with-and-without"
+      },
+      {
+        "id": "l8-cloze-002",
+        "bg": "Тя поръчва един сандвич без домати.",
+        "translit": "Tya porachva edin sandvich bez domati.",
+        "prompt": "She orders one sandwich without tomatoes.\\nТя поръчва ___ сандвич без домати.",
+        "answer": "един",
+        "en": "She orders one sandwich without tomatoes.",
+        "notes": "Сандвич is masculine, so use един. The form една would be used with a feminine noun and едно with a neuter noun.",
+        "stage": "lesson-8-gendered-ordering"
+      },
+      {
+        "id": "l8-cloze-003",
+        "bg": "Искам едно яйце и една ябълка.",
+        "translit": "Iskam edno yaytse i edna yabalka.",
+        "prompt": "I want one egg and one apple.\\nИскам ___ яйце и ___ ябълка.",
+        "answer": "едно; една",
+        "en": "I want one egg and one apple.",
+        "notes": "Яйце is neuter, so use едно. Ябълка is feminine, so use една.",
+        "stage": "lesson-8-gendered-ordering"
+      },
+      {
+        "id": "l8-cloze-004",
+        "bg": "Вие поръчвате кафе със захар, а те поръчват чай без захар.",
+        "translit": "Vie porachvate kafe sas zahar, a te porachvat chay bez zahar.",
+        "prompt": "You (formal or plural) order coffee with sugar, while they order tea without sugar.\\nВие ___ кафе със захар, а те ___ чай без захар.",
+        "answer": "поръчвате; поръчват",
+        "en": "You order coffee with sugar, while they order tea without sugar.",
+        "notes": "Поръчвате is the form for вие; поръчват is the form for те. Both are present-tense forms of поръчвам.",
+        "stage": "lesson-8-order-verb"
+      }
+    ],
+    "correction": [
+      {
+        "id": "l8-corr-001",
+        "bg": "Искам едно кафе със захар.",
+        "translit": "Iskam edno kafe sas zahar.",
+        "prompt": "Искам един кафе със захар.",
+        "answer": "Искам едно кафе със захар.",
+        "en": "I want a coffee with sugar.",
+        "notes": "The error is the gender agreement of един/една/едно. Кафе is neuter, so the correct form is едно кафе, not един кафе.",
+        "stage": "lesson-8-gender-agreement"
+      },
+      {
+        "id": "l8-corr-002",
+        "bg": "Те поръчват две кафета.",
+        "translit": "Te porachvat dve kafeta.",
+        "prompt": "Те поръчва две кафета.",
+        "answer": "Те поръчват две кафета.",
+        "en": "They order two coffees.",
+        "notes": "The subject те requires the third-person plural verb form поръчват. Поръчва is third-person singular, used with той, тя or то.",
+        "stage": "lesson-8-order-verb"
+      },
+      {
+        "id": "l8-corr-003",
+        "bg": "Искам кроасан с шоколад.",
+        "translit": "Iskam kroasan s shokolad.",
+        "prompt": "Искам кроасан без шоколад.",
+        "answer": "Искам кроасан с шоколад.",
+        "en": "I want a croissant with chocolate.",
+        "notes": "The intended meaning is 'with chocolate'. Без means 'without', so it reverses the meaning. The correct preposition is с.",
+        "stage": "lesson-8-with-and-without"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "l8-dialogue-001",
+        "bg": "Сервитьор: Добър ден! Искате ли меню?\nКлиент: Да, благодаря.\nСервитьор: Готова ли сте?\nКлиент: Да. Може ли едно кафе с мляко и една палачинка с мед?\nСервитьор: Разбира се.\nКлиент: Благодаря.",
+        "translit": "Servityor: Dob ar den! Iskate li menyu?\nKlient: Da, blagodarya.\nServityor: Gotova li ste?\nKlient: Da. Mozhe li edno kafe s mlyako i edna palachinka s med?\nServityor: Razbira se.\nKlient: Blagodarya.",
+        "en": "Waiter: Good afternoon! Would you like a menu?\nCustomer: Yes, thank you.\nWaiter: Are you ready?\nCustomer: Yes. Could I have a coffee with milk and a pancake with honey?\nWaiter: Of course.\nCustomer: Thank you.",
+        "prompt": "Waiter: Good afternoon! Would you like a menu?\nCustomer: Yes, thank you.\nWaiter: Are you ready?\nCustomer: Yes. Could I have a coffee with milk and a pancake with honey?\nWaiter: Of course.\nCustomer: Thank you.",
+        "answer": "Сервитьор: Добър ден! Искате ли меню?\nКлиент: Да, благодаря.\nСервитьор: Готова ли сте?\nКлиент: Да. Може ли едно кафе с мляко и една палачинка с мед?\nСервитьор: Разбира се.\nКлиент: Благодаря.",
+        "notes": "This dialogue follows the service sequence in the lesson. Use the polite form искате ли when addressing a customer. Едно agrees with кафе (neuter), while една agrees with палачинка (feminine). Готова ли сте is the feminine form used when addressing a woman formally.",
+        "stage": "lesson-8-cafe-dialogue"
+      },
+      {
+        "id": "l8-dialogue-002",
+        "bg": "Клиент: Извинете, може ли сметката?\nСервитьор: Разбира се. В брой или с карта?\nКлиент: С карта, моля.\nСервитьор: Заповядайте!\nКлиент: Благодаря. Приятен ден!\nСервитьор: Довиждане!",
+        "translit": "Klient: Izvinete, mozhe li smetkata?\nServityor: Razbira se. V broy ili s karta?\nKlient: S karta, molya.\nServityor: Zapovyadayte!\nKlient: Blagodarya. Priyaten den!\nServityor: Dovizhdane!",
+        "en": "Customer: Excuse me, could I have the bill?\nWaiter: Of course. Cash or card?\nCustomer: By card, please.\nWaiter: Here you are!\nCustomer: Thank you. Have a nice day!\nWaiter: Goodbye!",
+        "prompt": "Customer: Excuse me, could I have the bill?\nWaiter: Of course. Cash or card?\nCustomer: By card, please.\nWaiter: Here you are!\nCustomer: Thank you. Have a nice day!\nWaiter: Goodbye!",
+        "answer": "Клиент: Извинете, може ли сметката?\nСервитьор: Разбира се. В брой или с карта?\nКлиент: С карта, моля.\nСервитьор: Заповядайте!\nКлиент: Благодаря. Приятен ден!\nСервитьор: Довиждане!",
+        "notes": "The payment exchange follows the coursebook dialogue. В брой means 'in cash'; с карта means 'by card'. Заповядайте is a polite way to say 'Here you are' when handing something to a customer.",
+        "stage": "lesson-8-cafe-payment"
+      },
+      {
+        "id": "l8-dialogue-003",
+        "bg": "Клиент: Добър ден! Може ли един сандвич без домати?\nСервитьор: Разбира се. Искате ли нещо за пиене?\nКлиент: Да, едно кафе със захар, моля.\nСервитьор: Заповядайте!\nКлиент: Благодаря.",
+        "translit": "Klient: Dob ar den! Mozhe li edin sandvich bez domati?\nServityor: Razbira se. Iskate li neshto za piyene?\nKlient: Da, edno kafe sas zahar, molya.\nServityor: Zapovyadayte!\nKlient: Blagodarya.",
+        "en": "Customer: Good afternoon! Could I have a sandwich without tomatoes?\nWaiter: Of course. Would you like something to drink?\nCustomer: Yes, a coffee with sugar, please.\nWaiter: Here you are!\nCustomer: Thank you.",
+        "prompt": "Customer: Good afternoon! Could I have a sandwich without tomatoes?\nWaiter: Of course. Would you like something to drink?\nCustomer: Yes, a coffee with sugar, please.\nWaiter: Here you are!\nCustomer: Thank you.",
+        "answer": "Клиент: Добър ден! Може ли един сандвич без домати?\nСервитьор: Разбира се. Искате ли нещо за пиене?\nКлиент: Да, едно кафе със захар, моля.\nСервитьор: Заповядайте!\nКлиент: Благодаря.",
+        "notes": "This exchange combines the new food combinations with familiar café vocabulary. Един agrees with masculine сандвич; едно agrees with neuter кафе. Без домати specifies what the sandwich should not contain.",
+        "stage": "lesson-8-cafe-ordering"
+      }
+    ],
+    "translation_cloze": [
+      {
+        "id": "l8-tcloze-001",
+        "bg": "Предпочитам кафе без захар.",
+        "translit": "Predpochitam kafe bez zahar.",
+        "en": "I prefer coffee without sugar.",
+        "prompt": "I prefer coffee without sugar.\nПредпочитам кафе ___ захар.",
+        "answer": "без",
+        "notes": "Без means 'without'. It is the correct choice when saying that an ingredient is absent.",
+        "stage": "lesson-8-with-and-without"
+      },
+      {
+        "id": "l8-tcloze-002",
+        "bg": "Тя поръчва една риба с ориз.",
+        "translit": "Tya porachva edna riba s oriz.",
+        "en": "She orders one fish with rice.",
+        "prompt": "She orders one fish with rice.\nТя поръчва ___ риба с ориз.",
+        "answer": "една",
+        "notes": "Риба is feminine, so use една. The masculine form един and neuter form едно would not agree with this noun.",
+        "stage": "lesson-8-gendered-ordering"
+      },
+      {
+        "id": "l8-tcloze-003",
+        "bg": "Искате ли кафе със захар?",
+        "translit": "Iskate li kafe sas zahar?",
+        "en": "Would you like coffee with sugar?",
+        "prompt": "Would you like coffee with sugar?\n___ ли кафе със захар?",
+        "answer": "Искате",
+        "notes": "Искате is the polite or plural form of искам. The question particle ли follows the verb to form a yes/no question.",
+        "stage": "lesson-8-cafe-service"
+      }
+    ]
+  },
+  "design_notes": [
+    "The Lesson 8 coursebook and worksheet define the new learning objectives: food and drink vocabulary, describing items with с/със/без, gender agreement with един/една/едно, and practical café ordering and payment.",
+    "The coursebook's pages 13–26 provide the main с/със/без examples, including coffee with or without milk and sugar, banitsa with cheese, croissants with butter or chocolate, pancakes with honey, pasta without egg, pizza without meat, fish with rice, salad without tomatoes, salad with fish, sandwiches with meat or ham, and bread with jam.",
+    "The gender forms are practised using the exact noun set from coursebook pages 27–28: хляб, масло, мляко, сок, ябълка, яйце, ориз, мед, сладко, палачинка, месо and риба. The vocabulary entry explains the gender rule rather than treating each item as a separate grammatical objective.",
+    "The café sequence follows coursebook pages 29–33: ordering, asking whether the customer wants a menu, checking whether the customer is ready, requesting the bill, choosing cash or card, and using Заповядайте.",
+    "The verb поръчвам is included with the three forms explicitly shown in the lesson: поръчвам, поръчваш and поръчва. The practice also uses the third-person plural and formal/plural forms where the subject requires them.",
+    "Lesson 7 vocabulary and grammar are reused as cumulative context, including meal verbs, eating and drinking, coffee, milk, sandwiches, pizza, pasta, present-tense conjugation and familiar café-related expressions. Existing Lesson 7 vocabulary entries and practice IDs are not reproduced.",
+    "The new batch uses the Lesson 8 ID prefix l8 and sequential numbering within each practice category. All IDs are distinct from the supplied Lesson 7 IDs.",
+    "The dialogue exercises are English-to-Bulgarian translation tasks, as required by the existing Anki generator. The complete Bulgarian dialogue is retained in bg and answer; only the prompt is in English.",
+    "The coursebook contains a listening activity whose audio transcript is not fully supplied as text. The generated material uses the written dialogue and answers visible in the coursebook rather than inventing missing audio content.",
+    "The batch prioritises contextual practice over isolated vocabulary recall. The new structures appear in short passages, café exchanges, production prompts and focused grammar exercises."
+  ]
+}

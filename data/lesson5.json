@@ -1,0 +1,258 @@
+{
+  "schema_version": 3,
+  "description": "Edno School Level 1, Lesson 5: formal introductions and questions, choosing between от and в/във to describe origin and location, expressing duration with от, and using с/със in simple phrases.",
+  "vocabulary": [
+    {
+      "bg": "Как се казвате? / Откъде сте? / Какво работите?",
+      "translit": "Kak se kazvate? / Otkade ste? / Kakvo rabotite?",
+      "en": "What is your name? / Where are you from? / What do you do for work? (formal)",
+      "bg_sentence": "Здравейте! Как се казвате? Откъде сте?",
+      "en_sentence": "Hello! What is your name? Where are you from?",
+      "notes": "These are polite questions for addressing one person with вие, and they can also address a group. The verbs take the second-person plural forms: казвате, сте and работите. Compare the informal forms казваш, си and работиш learned earlier. Здравейте is reused from an earlier lesson.",
+      "topic": "formal-introductions"
+    },
+    {
+      "bg": "Обичате ли ...? / А вие?",
+      "translit": "Obichate li ...? / A vie?",
+      "en": "Do you like ...? / And you? (formal)",
+      "bg_sentence": "Обичате ли чай? А вие?",
+      "en_sentence": "Do you like tea? And you?",
+      "notes": "Обичате is the polite second-person plural form used when addressing one person as вие. Place ли after the verb to form a yes/no question. А вие? returns the question politely. Compare the informal Обичаш ли ...? and А ти? learned earlier.",
+      "topic": "formal-preference-questions"
+    },
+    {
+      "bg": "От / в / във",
+      "translit": "Ot / v / vav",
+      "en": "From / in, at, to",
+      "bg_sentence": "Той е от Русия, но живее в Китай.",
+      "en_sentence": "He is from Russia, but he lives in China.",
+      "notes": "От identifies origin or source: a person is from a country, or a product comes from somewhere. В/във marks a place where someone lives or works and can also mark a destination. The lesson uses в Китай and в компанията, but във Варна and във Франция. Learn the choice from the natural sound combination in each phrase rather than translating English prepositions word for word.",
+      "topic": "prepositions-origin-and-location"
+    },
+    {
+      "bg": "От + период от време",
+      "translit": "Ot + period ot vreme",
+      "en": "For (a period of time, continuing until now)",
+      "bg_sentence": "Живея в Пловдив от една седмица.",
+      "en_sentence": "I have been living in Plovdiv for one week.",
+      "notes": "The present tense verb живея combines with от + a period of time to describe something that began in the past and continues now. The lesson examples are от три години and от една седмица. This is not the same use as от for a person's or product's origin.",
+      "topic": "duration-with-ot"
+    },
+    {
+      "bg": "С / със",
+      "translit": "S / sas",
+      "en": "With",
+      "bg_sentence": "Кафе с мляко или със сметана?",
+      "en_sentence": "Coffee with milk or with cream?",
+      "notes": "Both forms mean with. The lesson gives с мляко and със сметана, as well as мляко със захар. Retain the form used in these natural sound combinations; do not translate with as в or от.",
+      "topic": "prepositions-with"
+    },
+    {
+      "bg": "С карта / в брой",
+      "translit": "S karta / v broy",
+      "en": "By card / in cash",
+      "bg_sentence": "С карта или в брой?",
+      "en_sentence": "By card or in cash?",
+      "notes": "A common question at the point of payment. С карта means paying by card; в брой means paying in cash. The expression is used as a short, natural question without an explicit verb.",
+      "topic": "payment-methods"
+    },
+    {
+      "bg": "Русия / руснак",
+      "translit": "Rusiya / rusnak",
+      "en": "Russia / Russian man",
+      "bg_sentence": "Той е от Русия. Той е руснак.",
+      "en_sentence": "He is from Russia. He is Russian.",
+      "notes": "The lesson gives Русия and the masculine nationality noun руснак. It does not provide a feminine form in this lesson.",
+      "topic": "russia-and-nationality"
+    },
+    {
+      "bg": "Сирия / сириец / сирийка",
+      "translit": "Siriya / siriets / siriyska",
+      "en": "Syria / Syrian man / Syrian woman",
+      "bg_sentence": "Рана е от Сирия. Тя е сирийка.",
+      "en_sentence": "Rana is from Syria. She is Syrian.",
+      "notes": "The lesson gives сириец as the masculine form and сирийка as the feminine form.",
+      "topic": "syria-and-nationality"
+    },
+    {
+      "bg": "Южна Корея / кореец",
+      "translit": "Yuzhna Koreya / koreets",
+      "en": "South Korea / Korean man",
+      "bg_sentence": "Той е от Южна Корея. Той е кореец.",
+      "en_sentence": "He is from South Korea. He is Korean.",
+      "notes": "The lesson gives Южна Корея and the masculine nationality noun кореец. It does not provide a feminine form in this lesson.",
+      "topic": "south-korea-and-nationality"
+    }
+  ],
+  "practice": {
+    "comprehension": [
+      {
+        "id": "l5-comp-001",
+        "bg": "Алексей е от Русия. Той живее в Китай от три години.",
+        "translit": "Aleksey e ot Rusiya. Toy zhivee v Kitay ot tri godini.",
+        "en": "Alexey is from Russia. He has been living in China for three years.",
+        "notes": "От Русия gives Alexey’s origin. В Китай gives the place where he lives. От три години describes a period that began in the past and continues now.",
+        "stage": "lesson-5-origin-location-and-duration"
+      },
+      {
+        "id": "l5-comp-002",
+        "bg": "Асен живее в град Пловдив от една седмица. Много българи ходят във Франция на екскурзия.",
+        "translit": "Asen zhivee v grad Plovdiv ot edna sedmitsa. Mnogo balgari hodyat vav Frantsiya na ekskurziya.",
+        "en": "Asen has been living in the city of Plovdiv for one week. Many Bulgarians go to France on holiday.",
+        "notes": "В град Пловдив marks where Asen lives; от една седмица gives the duration. Във Франция marks the destination in the expression ходят ... на екскурзия.",
+        "stage": "lesson-5-location-duration-and-destination"
+      }
+    ],
+    "production": [
+      {
+        "id": "l5-prod-001",
+        "bg": "Обичате ли чай?",
+        "translit": "Obichate li chai?",
+        "en": "Ask one person politely whether they like tea.",
+        "notes": "Use the polite second-person plural form обичате with one person when addressing them as вие. Place ли after the verb to form the yes/no question. The informal form is обичаш ли.",
+        "stage": "lesson-5-formal-questions"
+      },
+      {
+        "id": "l5-prod-002",
+        "bg": "Какво работите?",
+        "translit": "Kakvo rabotite?",
+        "en": "Ask one person politely what they do for work.",
+        "notes": "Работите is the polite/plural form used with вие. Compare the informal Какво работиш? from Lesson 1.",
+        "stage": "lesson-5-formal-register"
+      },
+      {
+        "id": "l5-prod-003",
+        "bg": "Аз съм от Русия. Живея в Китай.",
+        "translit": "Az sam ot Rusiya. Zhiveya v Kitay.",
+        "en": "Say that you are from Russia and live in China.",
+        "notes": "Use от for origin and в for the place where you live. Keep the two meanings distinct: от Русия answers where you are from; в Китай answers where you live.",
+        "stage": "lesson-5-origin-versus-location"
+      },
+      {
+        "id": "l5-prod-004",
+        "bg": "Живея в Пловдив от една седмица.",
+        "translit": "Zhiveya v Plovdiv ot edna sedmitsa.",
+        "en": "Say that you have been living in Plovdiv for one week.",
+        "notes": "Use the present-tense verb живея with от + a period of time to describe a situation that began in the past and continues now.",
+        "stage": "lesson-5-duration-with-ot"
+      }
+    ],
+    "cloze": [
+      {
+        "id": "l5-cloze-001",
+        "bg": "Рана е от Сирия. Тя е сирийка.",
+        "translit": "Rana e ot Siriya. Tya e siriyka.",
+        "prompt": "Рана е ___ Сирия. Тя е сирийка.",
+        "answer": "от",
+        "en": "Rana is from Syria. She is Syrian.",
+        "notes": "Use от to identify a person’s country of origin. The nationality clue тя е сирийка confirms that the sentence is about where Rana comes from.",
+        "stage": "lesson-5-origin-with-ot"
+      },
+      {
+        "id": "l5-cloze-002",
+        "bg": "Клаудия живее във Варна в момента.",
+        "translit": "Klaudiya zhivee vav Varna v momenta.",
+        "prompt": "Клаудия живее ___ Варна в момента.",
+        "answer": "във",
+        "en": "Claudia is living in Varna at the moment.",
+        "notes": "The lesson’s model sentence uses във Варна. Both в and във mean in here, but follow the natural form used with the place name.",
+        "stage": "lesson-5-v-and-vav"
+      },
+      {
+        "id": "l5-cloze-003",
+        "bg": "Минджун работи в компанията Самсунг.",
+        "translit": "Mindzhun raboti v kompaniyata Samsung.",
+        "prompt": "Минджун работи ___ компанията Самсунг.",
+        "answer": "в",
+        "en": "Minjun works at the Samsung company.",
+        "notes": "Use в to identify the place or organisation where someone works. The lesson gives the same pattern in Той работи в компанията Самсунг.",
+        "stage": "lesson-5-location-with-v"
+      },
+      {
+        "id": "l5-cloze-004",
+        "bg": "В менюто има кафе с мляко и кафе със сметана.",
+        "translit": "V menyuto ima kafe s mlyako i kafe sas smetana.",
+        "prompt": "В менюто има кафе ___ мляко и кафе ___ сметана.",
+        "answer": "с; със",
+        "en": "The menu has coffee with milk and coffee with cream.",
+        "notes": "The lesson gives the expressions кафе с мляко and кафе със сметана. Both prepositions mean with; use the form shown in each natural combination.",
+        "stage": "lesson-5-s-and-sas"
+      }
+    ],
+    "correction": [
+      {
+        "id": "l5-corr-001",
+        "bg": "Той е във Франция.",
+        "translit": "Toy e vav Frantsiya.",
+        "prompt": "Той е в Франция.",
+        "answer": "Той е във Франция.",
+        "en": "He is in France.",
+        "notes": "The lesson uses във Франция, not в Франция. The form във is the natural variant in this place name.",
+        "stage": "lesson-5-v-and-vav"
+      },
+      {
+        "id": "l5-corr-002",
+        "bg": "Млякото е със захар.",
+        "translit": "Mlyakoto e sas zahar.",
+        "prompt": "Млякото е с захар.",
+        "answer": "Млякото е със захар.",
+        "en": "The milk is with sugar.",
+        "notes": "The source gives the phrase мляко със захар. In this expression use със, while с appears in кафе с мляко and с карта.",
+        "stage": "lesson-5-s-and-sas"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "l5-dialogue-001",
+        "bg": "А: Добър ден! Как се казвате?\nБ: Казвам се Минджун Парк.\nА: Откъде сте?\nБ: От Южна Корея съм.\nА: Приятно ми е!\nБ: Приятно ми е! Довиждане!",
+        "translit": "A: Dobar den! Kak se kazvate?\nB: Kazvam se Mindzhun Park.\nA: Otkade ste?\nB: Ot Yuzhna Koreya sam.\nA: Priyatno mi e!\nB: Priyatno mi e! Dovizhdane!",
+        "en": "A: Good afternoon! What is your name?\nB: My name is Minjun Park.\nA: Where are you from?\nB: I am from South Korea.\nA: Nice to meet you!\nB: Nice to meet you! Goodbye!",
+        "prompt": "A: Good afternoon! What is your name?\nB: My name is Minjun Park.\nA: Where are you from?\nB: I am from South Korea.\nA: Nice to meet you!\nB: Nice to meet you! Goodbye!",
+        "answer": "А: Добър ден! Как се казвате?\nБ: Казвам се Минджун Парк.\nА: Откъде сте?\nБ: От Южна Корея съм.\nА: Приятно ми е!\nБ: Приятно ми е! Довиждане!",
+        "notes": "This is a polite first meeting. The questions use казвате and сте, the second-person plural forms used when addressing one person formally. The phrase Приятно ми е is used when meeting someone for the first time.",
+        "stage": "lesson-5-formal-first-meeting"
+      },
+      {
+        "id": "l5-dialogue-002",
+        "bg": "А: Това сирене от България ли е?\nБ: Да, сиренето е от България.\nА: Благодаря!\nБ: С карта или в брой?\nА: С карта, моля.",
+        "translit": "A: Tova sirene ot Balgariya li e?\nB: Da, sireneto e ot Balgariya.\nA: Blagodarya!\nB: S karta ili v broy?\nA: S karta, molya.",
+        "en": "A: Is this cheese from Bulgaria?\nB: Yes, the cheese is from Bulgaria.\nA: Thank you!\nB: By card or in cash?\nA: By card, please.",
+        "prompt": "A: Is this cheese from Bulgaria?\nB: Yes, the cheese is from Bulgaria.\nA: Thank you!\nB: By card or in cash?\nA: By card, please.",
+        "answer": "А: Това сирене от България ли е?\nБ: Да, сиренето е от България.\nА: Благодаря!\nБ: С карта или в брой?\nА: С карта, моля.",
+        "notes": "От България identifies the cheese’s origin. The particle ли follows the focused phrase от България in the yes/no question. С карта или в брой? is a short conventional question at the point of payment.",
+        "stage": "lesson-5-product-origin-and-payment"
+      }
+    ],
+    "translation_cloze": [
+      {
+        "id": "l5-tcloze-001",
+        "bg": "А вие?",
+        "translit": "A vie?",
+        "en": "And you? (polite/formal)",
+        "prompt": "And you? (polite/formal)\nА ___?",
+        "answer": "вие",
+        "notes": "Use вие to return a question politely. The informal equivalent is А ти? The polite pronoun takes plural verb forms when used in a full sentence.",
+        "stage": "lesson-5-formal-register"
+      },
+      {
+        "id": "l5-tcloze-002",
+        "bg": "Живея във Франция от две години.",
+        "translit": "Zhiveya vav Frantsiya ot dve godini.",
+        "en": "I have been living in France for two years.",
+        "prompt": "I have been living in France for two years.\nЖивея във Франция от ___ години.",
+        "answer": "две",
+        "notes": "Use от + a period of time for an action that began in the past and continues now. Две agrees with the feminine plural noun години.",
+        "stage": "lesson-5-duration-with-ot"
+      }
+    ]
+  },
+  "design_notes": [
+    "This is a revision-focused lesson. The source states that the aims are to practise formal meetings and describing the origin of a person or thing. The batch therefore concentrates on those objectives and does not force a large amount of new vocabulary.",
+    "Formal introduction questions are grouped together because they form one communicative sequence. The polite preference question and the return question А вие? are kept separate because they serve a different conversational purpose.",
+    "The preposition contrast is based on the examples on Lesson 5 pages 5–8: от for a person's or product's origin; в/във for location or destination; and от + a period of time for duration continuing until now. Exercises contrast origin with location and include production practice.",
+    "The source demonstrates в Китай, в компанията, във Варна and във Франция. It also gives с мляко, със сметана, мляко със захар, с карта and в брой. The exercises use these forms in everyday contexts.",
+    "The country and nationality examples are separated into individual country profiles, matching the granularity used for country profiles in the earlier lessons. The source gives руснак, сириец / сирийка and кореец; no feminine Russian or Korean forms have been added.",
+    "Lessons 1–4 were used as the cumulative reference. Existing vocabulary and grammar such as greetings, introductions, countries, professions, food words, yes/no questions with ли and the verbs съм, живея, работя and обичам are reused as context rather than duplicated as new entries.",
+    "All existing practice IDs are retained. Two new production cards use the l5- prefix to practise origin versus location and duration actively. All six practice categories remain present."
+  ]
+}

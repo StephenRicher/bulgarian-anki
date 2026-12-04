@@ -1,0 +1,391 @@
+{
+  "schema_version": 3,
+  "description": "Edno School Level 1, Lesson 3: plural personal pronouns and forms of to be, nationalities, age, residence, languages spoken, professions, and numbers from 11 to 1,000,000.",
+  "vocabulary": [
+    {
+      "bg": "Единайсет / дванайсет / тринайсет / четиринайсет / петнайсет / шестнайсет / седемнайсет / осемнайсет / деветнайсет",
+      "translit": "Edinayset / dvanayset / trinayset / chetirinayset / petnayset / shestnayset / sedemnayset / osemnayset / devetnayset",
+      "en": "Eleven / twelve / thirteen / fourteen / fifteen / sixteen / seventeen / eighteen / nineteen",
+      "bg_sentence": "Той е на петнайсет години.",
+      "en_sentence": "He is fifteen years old.",
+      "notes": "Common spoken forms for 11–19. The longer forms ending in -надесет are also correct, but the shortened forms shown here are very common in everyday speech. These numbers are used in age expressions such as на петнайсет години.",
+      "topic": "numbers-11-to-19"
+    },
+    {
+      "bg": "Двайсет / трийсет / четиридесет / петдесет / шейсет / седемдесет / осемдесет / деветдесет",
+      "translit": "Dvayset / triyset / chetirideset / petdeset / sheyset / sedemdeset / osemdeset / devetdeset",
+      "en": "Twenty / thirty / forty / fifty / sixty / seventy / eighty / ninety",
+      "bg_sentence": "Тя е на трийсет и две години.",
+      "en_sentence": "She is thirty-two years old.",
+      "notes": "Tens from 20 to 90. Common spoken short forms are двайсет, трийсет and шейсет; the longer forms двадесет, тридесет and шестдесет are also correct. To form numbers such as 32 or 56, join the tens and units with и: трийсет и две, петдесет и шест.",
+      "topic": "tens-and-compound-numbers"
+    },
+    {
+      "bg": "Сто / двеста / триста / четиристотин / петстотин / шестстотин / седемстотин / осемстотин / деветстотин",
+      "translit": "Sto / dvesta / trista / chetiristotin / petstotin / sheststotin / sedemstotin / osemstotin / devetstotin",
+      "en": "One hundred / two hundred / three hundred / four hundred / five hundred / six hundred / seven hundred / eight hundred / nine hundred",
+      "bg_sentence": "Номерът е двеста и девет.",
+      "en_sentence": "The number is two hundred and nine.",
+      "notes": "The hundreds form a sequence: 100 = сто, 200 = двеста, 300 = триста. From 400 to 900, the number ends in -стотин: четиристотин, петстотин, шестстотин, седемстотин, осемстотин, деветстотин.",
+      "topic": "hundreds"
+    },
+    {
+      "bg": "Хиляда / две хиляди / десет хиляди / сто хиляди / един милион",
+      "translit": "Hilyada / dve hilyadi / deset hilyadi / sto hilyadi / edin milion",
+      "en": "One thousand / two thousand / ten thousand / one hundred thousand / one million",
+      "bg_sentence": "Един милион е много.",
+      "en_sentence": "One million is a lot.",
+      "notes": "Хиляда means one thousand. After two or more, use the plural хиляди: две хиляди, десет хиляди, сто хиляди. One million is един милион. The supplementary sheet includes examples such as 1005 = хиляда и пет and 2095 = две хиляди деветдесет и пет.",
+      "topic": "thousands-and-millions"
+    },
+    {
+      "bg": "България / българин / българка / български",
+      "translit": "Balgariya / balgarin / balgarka / balgarski",
+      "en": "Bulgaria / Bulgarian man / Bulgarian woman / Bulgarian (language)",
+      "bg_sentence": "Аз съм българка. Говоря български.",
+      "en_sentence": "I am Bulgarian. I speak Bulgarian.",
+      "notes": "The nationality noun has masculine and feminine forms: българин and българка. The language name is български. България and the origin phrase Аз съм от България were introduced earlier; this entry extends them to nationality and language.",
+      "topic": "countries-nationalities-and-languages"
+    },
+    {
+      "bg": "Гърция / грък / гъркиня / гръцки",
+      "translit": "Gartsiya / grak / garkinya / gratski",
+      "en": "Greece / Greek man / Greek woman / Greek (language)",
+      "bg_sentence": "Аз съм от Гърция. Говоря гръцки.",
+      "en_sentence": "I am from Greece. I speak Greek.",
+      "notes": "The masculine and feminine nationality forms are irregular: грък and гъркиня. The language is гръцки.",
+      "topic": "countries-nationalities-and-languages"
+    },
+    {
+      "bg": "Швеция / швед / шведка / шведски",
+      "translit": "Shvetsiya / shved / shvedka / shvedski",
+      "en": "Sweden / Swedish man / Swedish woman / Swedish (language)",
+      "bg_sentence": "Тя е шведка. Говори шведски.",
+      "en_sentence": "She is Swedish. She speaks Swedish.",
+      "notes": "The masculine nationality form is швед; the feminine form is шведка. The language is шведски.",
+      "topic": "countries-nationalities-and-languages"
+    },
+    {
+      "bg": "Англия / Великобритания / англичанин / англичанка / английски",
+      "translit": "Angliya / Velikobritaniya / anglichanin / anglichanka / angliyski",
+      "en": "England / Great Britain / English man / English woman / English (language)",
+      "bg_sentence": "Аз съм от Англия. Говоря английски.",
+      "en_sentence": "I am from England. I speak English.",
+      "notes": "The lesson table pairs Англия / Великобритания with англичанин (masculine), англичанка (feminine) and английски (the language). България and Англия were already used for origin in earlier lessons; the nationality and language forms are the new focus here.",
+      "topic": "countries-nationalities-and-languages"
+    },
+    {
+      "bg": "Австрия / австриец / австрийка / немски",
+      "translit": "Avstriya / avstriets / avstriyska / nemski",
+      "en": "Austria / Austrian man / Austrian woman / German (language)",
+      "bg_sentence": "Аз съм от Австрия. Говоря немски.",
+      "en_sentence": "I am from Austria. I speak German.",
+      "notes": "The lesson table gives австриец (masculine) and австрийка (feminine) for nationality, and немски for the language spoken in Austria.",
+      "topic": "countries-nationalities-and-languages"
+    },
+    {
+      "bg": "Нидерландия / нидерландец / нидерландка / нидерландски",
+      "translit": "Niderlandiya / niderlandets / niderlandka / niderlandski",
+      "en": "The Netherlands / Dutch man / Dutch woman / Dutch (language)",
+      "bg_sentence": "Аз съм от Нидерландия. Говоря нидерландски.",
+      "en_sentence": "I am from the Netherlands. I speak Dutch.",
+      "notes": "The masculine nationality form is нидерландец; the feminine form is нидерландка. The language is нидерландски.",
+      "topic": "countries-nationalities-and-languages"
+    },
+    {
+      "bg": "Ние сме / Вие сте / Те са",
+      "translit": "Nie sme / Vie ste / Te sa",
+      "en": "We are / You are (plural or formal) / They are",
+      "bg_sentence": "Ние сме приятели. Вие сте колеги. Те са студенти.",
+      "en_sentence": "We are friends. You are colleagues. They are students.",
+      "notes": "Learn the pronouns together with their matching forms of съм: ние (we) takes сме; вие (you plural, or one person addressed politely) takes сте; те (they) takes са. The singular forms аз съм, ти си and той/тя/то е were introduced earlier.",
+      "topic": "plural-pronouns-and-to-be"
+    },
+    {
+      "bg": "На колко години си? / Аз съм на ... години.",
+      "translit": "Na kolko godini si? / Az sam na ... godini.",
+      "en": "How old are you? / I am ... years old.",
+      "bg_sentence": "На колко години си? Аз съм на трийсет и три години.",
+      "en_sentence": "How old are you? I am thirty-three years old.",
+      "notes": "Bulgarian expresses age with съм на + number + години. This differs from English 'I am X years old' only in the added preposition на. Use години, the plural of година, after ages such as 28 or 33.",
+      "topic": "age-and-numbers"
+    },
+    {
+      "bg": "Къде живееш? / Живея в ...",
+      "translit": "Kade zhiveesh? / Zhiveya v ...",
+      "en": "Where do you live? / I live in ...",
+      "bg_sentence": "Къде живееш? Живея в България.",
+      "en_sentence": "Where do you live? I live in Bulgaria.",
+      "notes": "Къде asks where. Живееш is the informal singular form 'you live'; живея is 'I live'. The preposition в introduces the place where someone lives.",
+      "topic": "residence-and-places"
+    },
+    {
+      "bg": "Какви езици говориш? / Говоря ...",
+      "translit": "Kakvi ezitsi govorish? / Govorya ...",
+      "en": "Which languages do you speak? / I speak ...",
+      "bg_sentence": "Какви езици говориш? Говоря български и английски.",
+      "en_sentence": "Which languages do you speak? I speak Bulgarian and English.",
+      "notes": "Език means 'language'; its plural is езици. Какви agrees with the plural noun езици. Говориш is the informal singular 'you speak'; говоря is 'I speak'. Language names take forms such as български, английски and немски.",
+      "topic": "languages-and-speaking"
+    },
+    {
+      "bg": "Лекар",
+      "translit": "Lekar",
+      "en": "Doctor",
+      "bg_sentence": "Той е лекар.",
+      "en_sentence": "He is a doctor.",
+      "notes": "Profession noun as listed in the lesson. After съм/е, a profession is normally used without an indefinite article.",
+      "topic": "professions"
+    },
+    {
+      "bg": "Архитект",
+      "translit": "Arhitekt",
+      "en": "Architect",
+      "bg_sentence": "Тя е архитект.",
+      "en_sentence": "She is an architect.",
+      "notes": "Profession noun as used in the lesson, including with a female subject. After съм/е, a profession is normally used without an indefinite article.",
+      "topic": "professions"
+    },
+    {
+      "bg": "Полицай",
+      "translit": "Politsay",
+      "en": "Police officer",
+      "bg_sentence": "Той е полицай.",
+      "en_sentence": "He is a police officer.",
+      "notes": "Masculine profession noun as listed in the lesson. After съм/е, a profession is normally used without an indefinite article.",
+      "topic": "professions"
+    },
+    {
+      "bg": "Готвач",
+      "translit": "Gotvach",
+      "en": "Cook; chef",
+      "bg_sentence": "Той е готвач.",
+      "en_sentence": "He is a cook.",
+      "notes": "Masculine profession noun as listed in the lesson. After съм/е, a profession is normally used without an indefinite article.",
+      "topic": "professions"
+    }
+  ],
+  "practice": {
+    "comprehension": [
+      {
+        "id": "l3-comp-001",
+        "bg": "Аз съм Елена. Аз съм шведка. Аз съм на двайсет и осем години. Живея в Швеция. Говоря шведски и английски.",
+        "translit": "Az sam Elena. Az sam shvedka. Az sam na dvayset i osem godini. Zhiveya v Shvetsiya. Govorya shvedski i angliyski.",
+        "en": "I am Elena. I am Swedish. I am twenty-eight years old. I live in Sweden. I speak Swedish and English.",
+        "notes": "This short introduction combines a feminine nationality form with age, place of residence and languages. The age construction is съм на + number + години. Живея and говоря are first-person singular forms.",
+        "stage": "lesson-3-nationality-age-residence-and-languages"
+      },
+      {
+        "id": "l3-comp-002",
+        "bg": "Това е Петър. Той е грък. Той е на четиридесет и две години. Това е Мария. Тя е гъркиня. Тя е на трийсет и девет години.",
+        "translit": "Tova e Petar. Toy e grak. Toy e na chetirideset i dve godini. Tova e Maria. Tya e garkinya. Tya e na triyset i devet godini.",
+        "en": "This is Petar. He is Greek. He is forty-two years old. This is Maria. She is Greek. She is thirty-nine years old.",
+        "notes": "Compare the masculine nationality грък with the feminine form гъркиня. The pronouns той and тя take the same singular form of 'to be': е.",
+        "stage": "lesson-3-nationality-and-age"
+      },
+      {
+        "id": "l3-comp-003",
+        "bg": "Аз съм Мария, а Иван е от България. Ние сме приятели. Ларс и Ева са колеги. А вие? Вие сте от Гърция?",
+        "translit": "Az sam Maria, a Ivan e ot Balgariya. Nie sme priyateli. Lars i Eva sa kolegi. A vie? Vie ste ot Gartsiya?",
+        "en": "I am Maria, and Ivan is from Bulgaria. We are friends. Lars and Eva are colleagues. And you? Are you from Greece?",
+        "notes": "The passage uses the first-person plural form сме with ние and the second-person plural or polite form сте with вие. The named pair Ларс и Ева takes the third-person plural form са.",
+        "stage": "lesson-3-plural-pronouns-and-to-be"
+      }
+    ],
+    "production": [
+      {
+        "id": "l3-prod-001",
+        "bg": "Това е Анна. Тя е от Австрия. Тя е лекар. Това е Иван. Той е от България. Той е учител.",
+        "translit": "Tova e Anna. Tya e ot Avstriya. Tya e lekar. Tova e Ivan. Toy e ot Balgariya. Toy e uchitel.",
+        "en": "Introduce Anna and Ivan. Anna is from Austria and is a doctor. Ivan is from Bulgaria and is a teacher.",
+        "notes": "Use това е to introduce each person, then choose тя or той to refer back to them. The form е is used with both singular pronouns. The profession words лекар and учител follow the forms used in the lesson.",
+        "stage": "lesson-3-introducing-other-people"
+      },
+      {
+        "id": "l3-prod-002",
+        "bg": "Аз съм на трийсет и три години.",
+        "translit": "Az sam na triyset i tri godini.",
+        "en": "Say that you are thirty-three years old.",
+        "notes": "Use съм на + number + години to give your age. The supplementary number sheet uses трийсет for 30; the full form тридесет is also used. Keep години plural.",
+        "stage": "lesson-3-age-and-numbers"
+      },
+      {
+        "id": "l3-prod-003",
+        "bg": "Говоря български, английски и немски. А ти какви езици говориш?",
+        "translit": "Govorya balgarski, angliyski i nemski. A ti kakvi ezitsi govorish?",
+        "en": "Say that you speak Bulgarian, English and German, then ask your friend which languages they speak.",
+        "notes": "Говоря is the first-person singular form 'I speak'; говориш is the informal second-person singular 'you speak'. Use какви езици because езици is plural.",
+        "stage": "lesson-3-languages-and-speaking"
+      },
+      {
+        "id": "l3-prod-004",
+        "bg": "Ние сме от Гърция. Петър и Сара са от Англия.",
+        "translit": "Nie sme ot Gartsiya. Petar i Sara sa ot Angliya.",
+        "en": "Say that you and a friend are from Greece, and that Peter and Sara are from England.",
+        "notes": "Use сме for the group that includes the speaker (ние). For a separate group, use са; the subject may be named directly instead of repeating те.",
+        "stage": "lesson-3-plural-forms-of-to-be"
+      }
+    ],
+    "cloze": [
+      {
+        "id": "l3-cloze-001",
+        "bg": "Това са Ларс и Ева. Те са от Швеция.",
+        "translit": "Tova sa Lars i Eva. Te sa ot Shvetsiya.",
+        "prompt": "Това са Ларс и Ева. ___ са от Швеция.",
+        "answer": "Те",
+        "en": "These are Lars and Eva. They are from Sweden.",
+        "notes": "Те is the third-person plural pronoun 'they'. It refers to Lars and Eva, so the plural verb form са is required.",
+        "stage": "lesson-3-plural-pronouns"
+      },
+      {
+        "id": "l3-cloze-002",
+        "bg": "Аз и Мария сме от България.",
+        "translit": "Az i Maria sme ot Balgariya.",
+        "prompt": "Аз и Мария ___ от България.",
+        "answer": "сме",
+        "en": "Maria and I are from Bulgaria.",
+        "notes": "When the speaker is included in the subject, use the first-person plural form сме. The pronoun ние can be omitted when the subject is already clear.",
+        "stage": "lesson-3-plural-forms-of-to-be"
+      },
+      {
+        "id": "l3-cloze-003",
+        "bg": "Ти и Иван сте от Англия.",
+        "translit": "Ti i Ivan ste ot Angliya.",
+        "prompt": "Ти и Иван ___ от Англия.",
+        "answer": "сте",
+        "en": "You and Ivan are from England.",
+        "notes": "The person being addressed is part of a group, so use the second-person plural form сте. This form is also used when addressing several people as вие.",
+        "stage": "lesson-3-plural-forms-of-to-be"
+      },
+      {
+        "id": "l3-cloze-004",
+        "bg": "34 = трийсет и четири.",
+        "translit": "Triyset i chetiri.",
+        "prompt": "34 = трийсет и ___.",
+        "answer": "четири",
+        "en": "Thirty-four.",
+        "notes": "The lesson's number chart forms 34 from трийсет (30), и (and) and четири (4). The full form тридесет may also be used for 30.",
+        "stage": "lesson-3-compound-numbers"
+      },
+      {
+        "id": "l3-cloze-005",
+        "bg": "2095 = две хиляди деветдесет и пет.",
+        "translit": "Dve hilyadi devetdeset i pet.",
+        "prompt": "2095 = две хиляди деветдесет и ___.",
+        "answer": "пет",
+        "en": "Two thousand and ninety-five.",
+        "notes": "The supplementary chart gives this number as две хиляди деветдесет и пет. Notice хиляди after две and и before the final units digit.",
+        "stage": "lesson-3-large-numbers"
+      }
+    ],
+    "correction": [
+      {
+        "id": "l3-corr-001",
+        "bg": "Ние сме колеги.",
+        "translit": "Nie sme kolegi.",
+        "prompt": "Ние е колеги.",
+        "answer": "Ние сме колеги.",
+        "en": "We are colleagues.",
+        "notes": "The verb form е is third-person singular. With ние (we), use the first-person plural form сме.",
+        "stage": "lesson-3-plural-forms-of-to-be"
+      },
+      {
+        "id": "l3-corr-002",
+        "bg": "Вие сте от Гърция.",
+        "translit": "Vie ste ot Gartsiya.",
+        "prompt": "Вие са от Гърция.",
+        "answer": "Вие сте от Гърция.",
+        "en": "You are from Greece.",
+        "notes": "Са is used with те (they), not вие. The correct second-person plural or polite form is сте.",
+        "stage": "lesson-3-plural-forms-of-to-be"
+      },
+      {
+        "id": "l3-corr-003",
+        "bg": "Тя е на 30 години.",
+        "translit": "Tya e na triyset godini.",
+        "prompt": "Тя е на 30 година.",
+        "answer": "Тя е на 30 години.",
+        "en": "She is thirty years old.",
+        "notes": "Година is singular; години is plural. An age such as 30 requires the plural form години.",
+        "stage": "lesson-3-age-and-number-agreement"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "l3-dialogue-001",
+        "bg": "А: Здравей! Това е Ева. Тя е от Нидерландия. Тя е архитект.\nБ: Приятно ми е, Ева! Какви езици говориш?\nВ: Говоря нидерландски и английски.",
+        "translit": "A: Zdravey! Tova e Eva. Tya e ot Niderlandiya. Tya e arhitekt.\nB: Priyatno mi e, Eva! Kakvi ezitsi govorish?\nV: Govorya niderlandski i angliyski.",
+        "en": "A: Hi! This is Eva. She is from the Netherlands. She is an architect.\nB: Nice to meet you, Eva! Which languages do you speak?\nC: I speak Dutch and English.",
+        "prompt": "A: Hi! This is Eva. She is from the Netherlands. She is an architect.\nB: Nice to meet you, Eva! Which languages do you speak?\nC: I speak Dutch and English.",
+        "answer": "А: Здравей! Това е Ева. Тя е от Нидерландия. Тя е архитект.\nБ: Приятно ми е, Ева! Какви езици говориш?\nВ: Говоря нидерландски и английски.",
+        "notes": "This exchange introduces a third person, then addresses her directly using говориш. Keep the distinction between talking about someone (тя е) and speaking to them (ти/говориш). Bulgarian dialogue labels commonly use А, Б and В.",
+        "stage": "lesson-3-introducing-people-and-languages"
+      },
+      {
+        "id": "l3-dialogue-002",
+        "bg": "А: На колко години си?\nБ: На двайсет и шест години съм. А ти?\nА: На трийсет години съм.\nБ: Къде живееш?\nА: Живея в Англия.\nБ: Какви езици говориш?\nА: Говоря английски и български.",
+        "translit": "A: Na kolko godini si?\nB: Na dvayset i shest godini sam. A ti?\nA: Na triyset godini sam.\nB: Kade zhiveesh?\nA: Zhiveya v Angliya.\nB: Kakvi ezitsi govorish?\nA: Govorya angliyski i balgarski.",
+        "en": "A: How old are you?\nB: I am twenty-six years old. And you?\nA: I am thirty.\nB: Where do you live?\nA: I live in England.\nB: Which languages do you speak?\nA: I speak English and Bulgarian.",
+        "prompt": "A: How old are you?\nB: I am twenty-six years old. And you?\nA: I am thirty.\nB: Where do you live?\nA: I live in England.\nB: Which languages do you speak?\nA: I speak English and Bulgarian.",
+        "answer": "А: На колко години си?\nБ: На двайсет и шест години съм. А ти?\nА: На трийсет години съм.\nБ: Къде живееш?\nА: Живея в Англия.\nБ: Какви езици говориш?\nА: Говоря английски и български.",
+        "notes": "Age uses на + number + години. Къде живееш asks where someone lives, and Живея в ... gives the answer. Use говориш when addressing one person informally and говоря when speaking about yourself.",
+        "stage": "lesson-3-age-residence-and-languages"
+      }
+    ],
+    "translation_cloze": [
+      {
+        "id": "l3-tcloze-001",
+        "bg": "Тя е шведка.",
+        "translit": "Tya e shvedka.",
+        "prompt": "She is Swedish.\nТя е ___.",
+        "answer": "шведка",
+        "en": "She is Swedish.",
+        "notes": "Use the feminine nationality form шведка with тя. The masculine form is швед.",
+        "stage": "lesson-3-nationalities-and-gender"
+      },
+      {
+        "id": "l3-tcloze-002",
+        "bg": "Живея в Нидерландия.",
+        "translit": "Zhiveya v Niderlandiya.",
+        "prompt": "I live in the Netherlands (use the country name from the lesson table).\\nЖивея в ___.",
+        "answer": "Нидерландия",
+        "en": "I live in the Netherlands.",
+        "notes": "Use the country form taught in the lesson table: Нидерландия. The preposition в introduces the place where someone lives. The related forms are нидерландец (masculine nationality), нидерландка (feminine nationality) and нидерландски (language).",
+        "stage": "lesson-3-residence-and-countries"
+      },
+      {
+        "id": "l3-tcloze-003",
+        "bg": "Той е полицай.",
+        "translit": "Toy e politsay.",
+        "prompt": "He is a police officer.\nТой е ___.",
+        "answer": "полицай",
+        "en": "He is a police officer.",
+        "notes": "Полицай is one of the professions shown in the Lesson 3 vocabulary list. Use е with the singular pronoun той.",
+        "stage": "lesson-3-professions"
+      },
+      {
+        "id": "l3-tcloze-004",
+        "bg": "1325 = хиляда триста двайсет и пет.",
+        "translit": "Hilyada trista dvayset i pet.",
+        "prompt": "One thousand three hundred and twenty-five.\n1325 = хиляда триста ___ и пет.",
+        "answer": "двайсет",
+        "en": "One thousand three hundred and twenty-five.",
+        "notes": "The supplementary number sheet gives 1325 as хиляда триста двайсет и пет. The final part is 20 + 5, joined by и.",
+        "stage": "lesson-3-large-numbers"
+      }
+    ]
+  },
+  "design_notes": [
+    "This reviewed batch builds on the reviewed Lessons 1 and 2. Previously introduced greetings, informal introductions, singular pronouns and forms of съм, numbers 0–10, classroom vocabulary, basic professions and preferences are reused as supporting knowledge rather than reintroduced as new vocabulary.",
+    "Vocabulary entries have been adjusted to represent coherent individual learning units. The plural pronouns ние/вие/те are grouped with their matching forms сме/сте/са because together they form one subject–verb agreement paradigm. Separate verb conjugation paradigms are not combined.",
+    "The number vocabulary is organised into coherent ranges: 11–19, tens, hundreds, and thousands/millions. Common spoken forms are used for 11–19, двайсет, трийсет and шейсет where appropriate; longer variants remain correct. Compound numbers use и between tens and units.",
+    "The country, nationality and language forms are kept together in one entry per country because they form a coherent country profile. The six sets follow the Lesson 3 country table, including Австрия with немски and Англия/Великобритания with англичанин/англичанка and английски.",
+    "The four professions introduced in the lesson (лекар, архитект, полицай and готвач) are separate vocabulary entries because they are independent lexical items, not one grammatical paradigm. The lesson's own examples are retained, including Тя е архитект.",
+    "The core grammar focus is plural personal pronouns and the corresponding forms of съм: ние сме, вие сте and те са. Practice contrasts these with singular forms and includes both pronouns and named groups as subjects.",
+    "The age pattern is съм на + number + години. Residence uses в + place, and the language pattern uses говоря/говориш with language names. Familiar words support practice of these new structures.",
+    "The supplementary number sheet extends the previously covered 0–10 to 11–19, tens, hundreds, thousands and one million. Representative compound-number patterns are practised rather than making a separate vocabulary card for every possible number.",
+    "The source number sheet appears to have a vertical alignment issue in the right-hand number column from the hundreds onward. This file uses the standard pairings: 100 = сто, 200 = двеста, 1000 = хиляда and 1,000,000 = един милион. Examples such as 1005, 1325 and 2095 follow the supplied sheet.",
+    "Lesson 3's aims mention discussing Bulgarian food and drinks, but the supplied lesson pages do not provide a food/drink list or examples. No new food vocabulary has therefore been invented; the Lesson 2 food and preference material remains available for cumulative revision.",
+    "Practice IDs retain the original l3- sequence and all six practice categories. The review preserves the original exercises except for consistent use of common spoken number forms and a more specific cue for the Netherlands translation-cloze item."
+  ]
+}

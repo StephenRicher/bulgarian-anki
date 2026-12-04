@@ -1,0 +1,527 @@
+{
+  "schema_version": 3,
+  "description": "Edno School Level 1, Lesson 7: daily routines, meals, eating and drinking, present-tense verb conjugations, and telling the time, with supplementary classroom expressions.",
+  "vocabulary": [
+    {
+      "bg": "Сутрин / по обед / вечер",
+      "translit": "Sutrin / po obed / vecher",
+      "en": "In the morning / around midday / in the evening",
+      "bg_sentence": "Сутрин уча, по обед обядвам, а вечер чета.",
+      "en_sentence": "I study in the morning, have lunch around midday and read in the evening.",
+      "notes": "These expressions identify parts of the day. По обед means around midday. Distinguish обед (midday/noon, a time of day) from обяд (lunch, the meal).",
+      "topic": "parts-of-the-day"
+    },
+    {
+      "bg": "Закуска / обяд / вечеря",
+      "translit": "Zakuska / obyad / vecherya",
+      "en": "Breakfast / lunch / dinner",
+      "bg_sentence": "За закуска ям банан, на обяд ям салата, а за вечеря ям супа.",
+      "en_sentence": "I eat a banana for breakfast, salad for lunch and soup for dinner.",
+      "notes": "These are the names of the meals. Закуска is feminine, обяд is masculine and вечеря is feminine. Обяд (the meal) is distinct from обед (midday).",
+      "topic": "meals"
+    },
+    {
+      "bg": "Ям / ядеш / яде / ядем / ядете / ядат",
+      "translit": "Yam / yadesh / yade / yadem / yadete / yadat",
+      "en": "I eat / you eat / he, she or it eats / we eat / you (plural or formal) eat / they eat",
+      "bg_sentence": "Сутрин ям бисквити.",
+      "en_sentence": "I eat biscuits in the morning.",
+      "notes": "Present-tense forms in order: аз, ти, той/тя/то, ние, вие, те. The stem changes: ям, но ти ядеш and те ядат. The pronoun is often omitted when the verb ending makes the subject clear.",
+      "topic": "verb-eat"
+    },
+    {
+      "bg": "Пия / пиеш / пие / пием / пиете / пият",
+      "translit": "Piya / piesh / pie / piem / piete / piyat",
+      "en": "I drink / you drink / he, she or it drinks / we drink / you (plural or formal) drink / they drink",
+      "bg_sentence": "Сутрин пия кафе.",
+      "en_sentence": "I drink coffee in the morning.",
+      "notes": "Present-tense forms in order: аз, ти, той/тя/то, ние, вие, те. Notice the forms пия, пиеш, пие and пият. The pronoun is often omitted when the verb ending makes the subject clear.",
+      "topic": "verb-drink"
+    },
+    {
+      "bg": "Закусвам / закусваш / закусва / закусваме / закусвате / закусват",
+      "translit": "Zakusvam / zakusvash / zakusva / zakusvame / zakusvate / zakusvat",
+      "en": "I have breakfast / you have breakfast / he, she or it has breakfast / we have breakfast / you (plural or formal) have breakfast / they have breakfast",
+      "bg_sentence": "Мария закусва в осем часа.",
+      "en_sentence": "Maria has breakfast at eight.",
+      "notes": "The six forms follow the subject order аз, ти, той/тя/то, ние, вие, те. The endings are -вам, -ваш, -ва, -ваме, -вате, -ват.",
+      "topic": "verb-have-breakfast"
+    },
+    {
+      "bg": "Обядвам / обядваш / обядва / обядваме / обядвате / обядват",
+      "translit": "Obyadvam / obyadvash / obyadva / obyadvame / obyadvate / obyadvat",
+      "en": "I have lunch / you have lunch / he, she or it has lunch / we have lunch / you (plural or formal) have lunch / they have lunch",
+      "bg_sentence": "Мария обядва в дванайсет часа.",
+      "en_sentence": "Maria has lunch at twelve.",
+      "notes": "The six forms follow the subject order аз, ти, той/тя/то, ние, вие, те. The endings are -вам, -ваш, -ва, -ваме, -вате, -ват.",
+      "topic": "verb-have-lunch"
+    },
+    {
+      "bg": "Вечерям / вечеряш / вечеря / вечеряме / вечеряте / вечерят",
+      "translit": "Vecheryam / vecheryash / vecherya / vecheryame / vecheryate / vecheryat",
+      "en": "I have dinner / you have dinner / he, she or it has dinner / we have dinner / you (plural or formal) have dinner / they have dinner",
+      "bg_sentence": "Мария вечеря в седем часа.",
+      "en_sentence": "Maria has dinner at seven.",
+      "notes": "The six forms follow the subject order аз, ти, той/тя/то, ние, вие, те. The endings are -ям, -яш, -я, -яме, -ят.",
+      "topic": "verb-have-dinner"
+    },
+    {
+      "bg": "Уча / учиш / учи / учим / учите / учат",
+      "translit": "Ucha / uchish / uchi / uchim / uchite / uchat",
+      "en": "I study or learn / you study or learn / he, she or it studies or learns / we study or learn / you (plural or formal) study or learn / they study or learn",
+      "bg_sentence": "Аз уча български.",
+      "en_sentence": "I study Bulgarian.",
+      "notes": "The six forms follow the subject order аз, ти, той/тя/то, ние, вие, те. Notice the stem change between уча and учиш.",
+      "topic": "verb-study"
+    },
+    {
+      "bg": "Пиша / пишеш / пише / пишем / пишете / пишат",
+      "translit": "Pisha / pishesh / pishe / pishem / pishete / pishat",
+      "en": "I write / you write / he, she or it writes / we write / you (plural or formal) write / they write",
+      "bg_sentence": "Пиша нови думи.",
+      "en_sentence": "I write new words.",
+      "notes": "The six forms follow the subject order аз, ти, той/тя/то, ние, вие, те. Notice the stem change between пиша and пишеш.",
+      "topic": "verb-write"
+    },
+    {
+      "bg": "Чета / четеш / чете / четем / четете / четат",
+      "translit": "Cheta / chetesh / chete / chetem / chetete / chetat",
+      "en": "I read / you read / he, she or it reads / we read / you (plural or formal) read / they read",
+      "bg_sentence": "Чета книга.",
+      "en_sentence": "I read a book.",
+      "notes": "The six forms follow the subject order аз, ти, той/тя/то, ние, вие, те. Notice the stem change between чета and четеш.",
+      "topic": "verb-read"
+    },
+    {
+      "bg": "Искам / искаш / иска / искаме / искате / искат",
+      "translit": "Iskam / iskash / iska / iskame / iskate / iskat",
+      "en": "I want / you want / he, she or it wants / we want / you (plural or formal) want / they want",
+      "bg_sentence": "Искам чай, а Мария иска кафе.",
+      "en_sentence": "I want tea, and Maria wants coffee.",
+      "notes": "Present-tense forms in order: аз, ти, той/тя/то, ние, вие, те. The verb ending changes with the subject: аз искам, ти искаш, той/тя/то иска, ние искаме, вие искате, те искат.",
+      "topic": "verb-want"
+    },
+    {
+      "bg": "Час / минута / часовник",
+      "translit": "Chas / minuta / chasovnik",
+      "en": "Hour; time on the clock / minute / clock or watch",
+      "bg_sentence": "Часовникът показва осем часа и пет минути.",
+      "en_sentence": "The clock shows eight o'clock and five minutes.",
+      "notes": "Час is masculine; its plural is часове. Минута is feminine; its plural is минути. Часовник is masculine; its plural is часовници. In expressions for clock time, use часа after most numbers, e.g. осем часа.",
+      "topic": "telling-the-time-vocabulary"
+    },
+    {
+      "bg": "Колко е часът? / В колко часа ...?",
+      "translit": "Kolko e chasat? / V kolko chasa ...?",
+      "en": "What time is it? / At what time ...?",
+      "bg_sentence": "Колко е часът? В колко часа закусваш?",
+      "en_sentence": "What time is it? At what time do you have breakfast?",
+      "notes": "Use Колко е часът? to ask for the current time. Use В колко часа + verb? to ask when an activity takes place. A reply can begin В ... часа, e.g. Закусвам в осем часа.",
+      "topic": "telling-the-time-questions"
+    },
+    {
+      "bg": "И половина / без",
+      "translit": "I polovina / bez",
+      "en": "Half past / to (used when giving the time)",
+      "bg_sentence": "Сега е дванайсет и половина. В три и трийсет и пет е четири без двайсет и пет.",
+      "en_sentence": "It is half past twelve. At 3:35, it is twenty-five to four.",
+      "notes": "И половина means half past the stated hour: дванайсет и половина = 12:30. Без counts back from the next hour: четири без двайсет и пет = 3:35. The Lesson 7 clock exercise also models един без двайсет (12:40).",
+      "topic": "telling-the-time-expressions"
+    },
+    {
+      "bg": "Бисквита / бисквити",
+      "translit": "Biskvita / biskviti",
+      "en": "Biscuit; cookie / biscuits; cookies",
+      "bg_sentence": "За закуска ям бисквити.",
+      "en_sentence": "I eat biscuits for breakfast.",
+      "notes": "Бисквита is feminine; бисквити is its plural. The lesson reading uses the plural form with coffee and milk.",
+      "topic": "food-and-meals"
+    },
+    {
+      "bg": "Ветеринар / ветеринари",
+      "translit": "Veterinar / veterinari",
+      "en": "Veterinarian / veterinarians",
+      "bg_sentence": "Мария и Иван са ветеринари.",
+      "en_sentence": "Maria and Ivan are veterinarians.",
+      "notes": "Ветеринар is a masculine profession noun; ветеринари is the plural used for a mixed or masculine group.",
+      "topic": "professions-and-people"
+    },
+    {
+      "bg": "Вила",
+      "translit": "Vila",
+      "en": "Villa; country house",
+      "bg_sentence": "Те имат вила в Пловдив.",
+      "en_sentence": "They have a country house in Plovdiv.",
+      "notes": "Feminine noun. The plural is вили. In the lesson text, имаме вила means 'we have a villa/country house'.",
+      "topic": "places-and-home"
+    },
+    {
+      "bg": "Животно / животни",
+      "translit": "Zhivotno / zhivotni",
+      "en": "Animal / animals",
+      "bg_sentence": "Мария и Иван много обичат животни.",
+      "en_sentence": "Maria and Ivan like animals very much.",
+      "notes": "Животно is neuter; животни is its plural. Обичат is the third-person plural form of обичам, used with Мария и Иван.",
+      "topic": "animals"
+    },
+    {
+      "bg": "Вегетарианец / вегетарианка / вегетарианци",
+      "translit": "Vegetarianets / vegetarianka / vegetariantsi",
+      "en": "Vegetarian man / vegetarian woman / vegetarians",
+      "bg_sentence": "Мария и Иван са вегетарианци.",
+      "en_sentence": "Maria and Ivan are vegetarians.",
+      "notes": "Вегетарианец is masculine singular, вегетарианка is feminine singular, and вегетарианци is the masculine or mixed-group plural.",
+      "topic": "food-and-diet"
+    },
+    {
+      "bg": "Отивам",
+      "translit": "Otivam",
+      "en": "I am going; I go",
+      "bg_sentence": "Утре отивам в Гърция.",
+      "en_sentence": "Tomorrow I am going to Greece.",
+      "notes": "First-person singular present form of отивам (to go). The supplementary class notes use it in the expression Утре отивам в Гърция.",
+      "topic": "movement-and-plans"
+    },
+    {
+      "bg": "Днес / утре",
+      "translit": "Dnes / utre",
+      "en": "Today / tomorrow",
+      "bg_sentence": "Днес имам много работа, но утре отивам в Гърция.",
+      "en_sentence": "I have a lot of work today, but tomorrow I am going to Greece.",
+      "notes": "Днес means today; утре means tomorrow. These time adverbs can be used with present-tense verbs to describe current or planned activities.",
+      "topic": "everyday-conversation"
+    },
+    {
+      "bg": "Много работа",
+      "translit": "Mnogo rabota",
+      "en": "A lot of work; very busy at work",
+      "bg_sentence": "Днес имам много работа.",
+      "en_sentence": "I have a lot of work today.",
+      "notes": "Много работа is a natural expression for having a lot of work or being very busy at work.",
+      "topic": "everyday-conversation"
+    },
+    {
+      "bg": "Нещо интересно? / Нищо интересно. / Всичко е нормално.",
+      "translit": "Neshto interesno? / Nishto interesno. / Vsichko e normalno.",
+      "en": "Anything interesting? / Nothing interesting. / Everything is normal.",
+      "bg_sentence": "Нещо интересно? Не, нищо интересно. Всичко е нормално.",
+      "en_sentence": "Anything interesting? No, nothing interesting. Everything is normal.",
+      "notes": "These are short conversational expressions from the supplementary lesson notes. Нещо, нищо and всичко are neuter pronouns; the adjective or predicate appears in the neuter form: интересно, нормално.",
+      "topic": "everyday-conversation"
+    },
+    {
+      "bg": "Уморен / уморена; изморен / изморена",
+      "translit": "Umoren / umorena; izmoren / izmorena",
+      "en": "Tired (masculine / feminine; two common variants)",
+      "bg_sentence": "Днес съм много уморен.",
+      "en_sentence": "I am very tired today.",
+      "notes": "Use уморен or изморен for a masculine speaker and уморена or изморена for a feminine speaker. The adjective agrees with the person being described.",
+      "topic": "describing-how-you-feel"
+    },
+    {
+      "bg": "Живея / живееш / живее / живеете",
+      "translit": "Zhiveya / zhiveesh / zhivee / zhiveete",
+      "en": "I / you / he, she or it / you (formal or plural) live",
+      "bg_sentence": "Вие живеете в София.",
+      "en_sentence": "You live in Sofia.",
+      "notes": "The forms are shown in the order аз, ти, той/тя/то, вие. The singular forms were introduced earlier; this entry adds the formal or plural form живеете. Вие can address one person politely or a group.",
+      "topic": "verb-live-cumulative"
+    },
+    {
+      "bg": "Работя / работиш / работи / работите",
+      "translit": "Rabotya / rabotish / raboti / rabotite",
+      "en": "I / you / he, she or it / you (formal or plural) work",
+      "bg_sentence": "Вие работите тук.",
+      "en_sentence": "You work here.",
+      "notes": "The forms are shown in the order аз, ти, той/тя/то, вие. The singular forms were introduced earlier; this entry adds the formal or plural form работите. Вие can address one person politely or a group.",
+      "topic": "verb-work-cumulative"
+    },
+    {
+      "bg": "Говоря / говориш / говори / говорите",
+      "translit": "Govorya / govorish / govori / govorite",
+      "en": "I / you / he, she or it / you (formal or plural) speak",
+      "bg_sentence": "Вие говорите английски.",
+      "en_sentence": "You speak English.",
+      "notes": "The forms are shown in the order аз, ти, той/тя/то, вие. The singular forms were introduced earlier; this entry adds the formal or plural form говорите. Вие can address one person politely or a group.",
+      "topic": "verb-speak-cumulative"
+    },
+    {
+      "bg": "Имам / имаш / има / имате",
+      "translit": "Imam / imash / ima / imate",
+      "en": "I / you / he, she or it / you (formal or plural) have",
+      "bg_sentence": "Вие имате куче.",
+      "en_sentence": "You have a dog.",
+      "notes": "The forms are shown in the order аз, ти, той/тя/то, вие. Имам was introduced earlier; this entry records the formal or plural form имате. Вие can address one person politely or a group.",
+      "topic": "verb-have-cumulative"
+    },
+    {
+      "bg": "Нямам / нямаш / няма / нямате",
+      "translit": "Nyamam / nyamash / nyama / nyamate",
+      "en": "I / you / he, she or it / you (formal or plural) do not have",
+      "bg_sentence": "Вие нямате котка.",
+      "en_sentence": "You do not have a cat.",
+      "notes": "The forms are shown in the order аз, ти, той/тя/то, вие. Нямам was introduced earlier; this entry records the formal or plural form нямате. Вие can address one person politely or a group.",
+      "topic": "verb-not-have-cumulative"
+    }
+  ],
+  "practice": {
+    "comprehension": [
+      {
+        "id": "l7-comp-001",
+        "bg": "Ирина и Павел са ветеринари. Те живеят във Варна и много обичат животни. Ирина закусва в осем часа. Тя пие кафе с мляко и яде бисквити. Павел не закусва. На обяд той яде сандвич, а Ирина яде салата. Вечерят в седем часа.",
+        "translit": "Irina i Pavel sa veterinari. Te zhiveyat vav Varna i mnogo obichat zhivotni. Irina zakusva v osem chasa. Tya pie kafe s mlyako i yade biskviti. Pavel ne zakusva. Na obyad toy yade sandvich, a Irina yade salata. Vecheryat v sedem chasa.",
+        "en": "Irina and Pavel are veterinarians. They live in Varna and like animals very much. Irina has breakfast at eight. She drinks coffee with milk and eats biscuits. Pavel does not have breakfast. At lunch he eats a sandwich, while Irina eats salad. They have dinner at seven.",
+        "notes": "This passage combines the meal verbs with time expressions and third-person forms. Закусва and пие refer to Irina; яде is used for both singular people; вечерят refers to the pair. На обяд means at lunchtime.",
+        "stage": "lesson-7-meal-routines"
+      },
+      {
+        "id": "l7-comp-002",
+        "bg": "Петър закусва в седем и половина. Той яде банан и пие вода. След това чете книга. В дванайсет и половина обядва. Вечеря в осем часа.",
+        "translit": "Petar zakusva v sedem i polovina. Toy yade banan i pie voda. Sled tova chete kniga. V dvanayset i polovina obyadva. Vecherya v osem chasa.",
+        "en": "Petar has breakfast at half past seven. He eats a banana and drinks water. After that he reads a book. He has lunch at half past twelve. He has dinner at eight.",
+        "notes": "Седем и половина and дванайсет и половина express half past seven and half past twelve. Чете is the third-person singular form of чета; обядва is the third-person singular form of обядвам.",
+        "stage": "lesson-7-daily-routine-and-time"
+      },
+      {
+        "id": "l7-comp-003",
+        "bg": "А: Как сте днес? Б: Много работа, но всичко е нормално. А: Нещо интересно? Б: Нищо интересно. Утре отивам в Гърция.",
+        "translit": "A: Kak ste dnes? B: Mnogo rabota, no vsichko e normalno. A: Neshto interesno? B: Nishto interesno. Utre otivam v Gartsiya.",
+        "en": "A: How are you today? B: A lot of work, but everything is normal. A: Anything interesting? B: Nothing interesting. Tomorrow I am going to Greece.",
+        "notes": "Как сте is formal or plural, using сте with вие (understood). The short expressions Нещо интересно? and Нищо интересно are conversational. Утре means tomorrow.",
+        "stage": "lesson-7-everyday-conversation"
+      }
+    ],
+    "production": [
+      {
+        "id": "l7-prod-001",
+        "bg": "Сутрин закусвам в осем часа. Пия кафе с мляко и ям бисквити. На обяд ям салата. Вечерям в седем часа.",
+        "translit": "Sutrin zakusvam v osem chasa. Piya kafe s mlyako i yam biskviti. Na obyad yam salata. Vecheryam v sedem chasa.",
+        "en": "Describe your meals and their times: you have breakfast at eight and drink coffee with milk and eat biscuits; you eat salad for lunch; you have dinner at seven.",
+        "notes": "Use first-person singular forms: закусвам, пия, ям and вечерям. Use в + time + часа to say at what time an activity happens; на обяд means at lunchtime.",
+        "stage": "lesson-7-describing-your-routine"
+      },
+      {
+        "id": "l7-prod-002",
+        "bg": "Какво закусваш? В колко часа закусваш? Какво обядваш? В колко часа обядваш? Какво вечеряш? В колко часа вечеряш?",
+        "translit": "Kakvo zakusvash? V kolko chasa zakusvash? Kakvo obyadvash? V kolko chasa obyadvash? Kakvo vecheryash? V kolko chasa vecheryash?",
+        "en": "Interview a friend: ask what they eat for breakfast, lunch and dinner, and at what time they have each meal.",
+        "notes": "Use the informal second-person singular forms закусваш, обядваш and вечеряш. В колко часа asks for the time; Какво asks what someone eats.",
+        "stage": "lesson-7-asking-about-routines"
+      },
+      {
+        "id": "l7-prod-003",
+        "bg": "Сега е четири без двайсет и пет.",
+        "translit": "Sega e chetiri bez dvayset i pet.",
+        "en": "Say that it is 3:35, using the Bulgarian 'minutes to' pattern.",
+        "notes": "The next hour is said first, followed by без and the number of minutes remaining. Четири без двайсет и пет means twenty-five minutes to four (3:35).",
+        "stage": "lesson-7-telling-the-time"
+      },
+      {
+        "id": "l7-prod-004",
+        "bg": "Днес съм много уморен. Утре отивам в Гърция.",
+        "translit": "Dnes sam mnogo umoren. Utre otivam v Gartsiya.",
+        "en": "As a male speaker, say that you are very tired today and are going to Greece tomorrow.",
+        "notes": "Уморен is masculine; a female speaker says уморена. Днес means today and утре means tomorrow. Отивам is the first-person singular form used in the supplementary lesson phrase.",
+        "stage": "lesson-7-everyday-conversation"
+      },
+      {
+        "id": "l7-prod-005",
+        "bg": "Аз уча български, пиша думи и чета книга.",
+        "translit": "Az ucha balgarski, pisha dumi i cheta kniga.",
+        "en": "Say that you study Bulgarian, write words and read a book.",
+        "notes": "These are first-person singular forms: уча, пиша and чета. The subject pronoun аз can be omitted, but it is included here to make the first-person forms explicit.",
+        "stage": "lesson-7-present-tense-verbs"
+      }
+    ],
+    "cloze": [
+      {
+        "id": "l7-cloze-001",
+        "bg": "Иван пие кафе с мляко сутрин, а Мария пие чай.",
+        "translit": "Ivan pie kafe s mlyako sutrin, a Mariya pie chay.",
+        "prompt": "Ivan drinks coffee with milk in the morning, while Maria drinks tea.\nИван ___ кафе с мляко сутрин, а Мария пие чай.\nUse the verb „пия“ (to drink).",
+        "answer": "пие",
+        "en": "Ivan drinks coffee with milk in the morning, while Maria drinks tea.",
+        "notes": "Use пие, the third-person singular form of пия, with Иван. The first-person form is пия; the second-person form is пиеш.",
+        "stage": "lesson-7-present-tense-piya"
+      },
+      {
+        "id": "l7-cloze-002",
+        "bg": "В курса по български аз уча нови думи.",
+        "translit": "V kursa po balgarski az ucha novi dumi.",
+        "prompt": "In the Bulgarian course I learn new words.\nВ курса по български аз ___ нови думи.\nUse the verb „уча“ (to study/learn).",
+        "answer": "уча",
+        "en": "In the Bulgarian course I learn new words.",
+        "notes": "The explicit subject аз requires the first-person singular form уча. The other forms include ти учиш, той/тя/то учи and те учат.",
+        "stage": "lesson-7-present-tense-ucha"
+      },
+      {
+        "id": "l7-cloze-003",
+        "bg": "Мария чете книга на български, а Иван пише на български.",
+        "translit": "Mariya chete kniga na balgarski, a Ivan pishe na balgarski.",
+        "prompt": "Maria reads a book in Bulgarian, while Ivan writes in Bulgarian.\nМария ___ книга на български, а Иван пише на български.\nUse the verb „чета“ (to read).",
+        "answer": "чете",
+        "en": "Maria reads a book in Bulgarian, while Ivan writes in Bulgarian.",
+        "notes": "Чете is the third-person singular form of чета, used with Мария. The parallel clause uses пише, the third-person singular of пиша.",
+        "stage": "lesson-7-present-tense-cheta"
+      },
+      {
+        "id": "l7-cloze-004",
+        "bg": "Ние вечеряме в осем часа.",
+        "translit": "Nie vecheryame v osem chasa.",
+        "prompt": "We have dinner at eight o'clock.\nНие ___ в осем часа.\nUse the verb „вечерям“ (to have dinner).",
+        "answer": "вечеряме",
+        "en": "We have dinner at eight o'clock.",
+        "notes": "Ние requires the first-person plural form вечеряме. Compare аз вечерям, ти вечеряш and те вечерят.",
+        "stage": "lesson-7-meal-routine-verbs"
+      },
+      {
+        "id": "l7-cloze-005",
+        "bg": "Сега е дванайсет и половина.",
+        "translit": "Sega e dvanayset i polovina.",
+        "prompt": "It is half past twelve (12:30). Use the expression „и половина“.\nСега е дванайсет и ___.",
+        "answer": "половина",
+        "en": "It is half past twelve.",
+        "notes": "Use половина to complete the expression и половина (half past). Дванайсет и половина means 12:30. The time can also be expressed as дванайсет и трийсет, but that is a different answer pattern.",
+        "stage": "lesson-7-telling-the-time"
+      },
+      {
+        "id": "l7-cloze-006",
+        "bg": "Сега е четири без двайсет и пет. (3:35)",
+        "translit": "Sega e chetiri bez dvayset i pet.",
+        "prompt": "Сега е четири без ___. (3:35)",
+        "answer": "двайсет и пет",
+        "en": "It is twenty-five to four (3:35).",
+        "notes": "Use без to count the minutes remaining until the next hour. Четири без двайсет и пет is 3:35.",
+        "stage": "lesson-7-telling-the-time"
+      },
+      {
+        "id": "l7-cloze-007",
+        "bg": "Вие живеете в Пловдив, работите в София и говорите английски.",
+        "translit": "Vie zhiveete v Plovdiv, rabotite v Sofiya i govorite angliyski.",
+        "prompt": "You (formal or plural) live in Plovdiv, work in Sofia and speak English.\nВие ___ в Пловдив, ___ в София и ___ английски.",
+        "answer": "живеете; работите; говорите",
+        "en": "You live in Plovdiv, work in Sofia and speak English. (formal or plural)",
+        "notes": "Вие requires the corresponding second-person plural or polite forms: живеете, работите and говорите. The sentence context and repeated subject identify all three forms.",
+        "stage": "lesson-7-formal-and-plural-verb-forms"
+      },
+      {
+        "id": "l7-cloze-008",
+        "bg": "Вие имате куче, но нямате котка.",
+        "translit": "Vie imate kuche, no nyamate kotka.",
+        "prompt": "You (formal or plural) have a dog, but do not have a cat.\nВие ___ куче, но ___ котка.",
+        "answer": "имате; нямате",
+        "en": "You have a dog, but you do not have a cat. (formal or plural)",
+        "notes": "With Вие, use имате (you have) and нямате (you do not have). The subject may be omitted in ordinary speech, but it is included here to make the formal or plural agreement explicit.",
+        "stage": "lesson-7-formal-and-plural-verb-forms"
+      }
+    ],
+    "correction": [
+      {
+        "id": "l7-corr-001",
+        "bg": "Ти ядеш банан.",
+        "translit": "Ti yadesh banan.",
+        "prompt": "Ти ям банан.",
+        "answer": "Ти ядеш банан.",
+        "en": "You eat a banana.",
+        "notes": "Ям is the first-person singular form. With ти, the correct form is ядеш.",
+        "stage": "lesson-7-present-tense-yam"
+      },
+      {
+        "id": "l7-corr-002",
+        "bg": "Иван пие вода сутрин.",
+        "translit": "Ivan pie voda sutrin.",
+        "prompt": "Иван пия вода сутрин.",
+        "answer": "Иван пие вода сутрин.",
+        "en": "Ivan drinks water in the morning.",
+        "notes": "Пия is the first-person singular form. With the singular third-person subject Иван, use пие.",
+        "stage": "lesson-7-present-tense-piya"
+      },
+      {
+        "id": "l7-corr-003",
+        "bg": "Ние вечеряме в осем часа.",
+        "translit": "Nie vecheryame v osem chasa.",
+        "prompt": "Ние вечеря в осем часа.",
+        "answer": "Ние вечеряме в осем часа.",
+        "en": "We have dinner at eight o'clock.",
+        "notes": "Вечеря is the third-person singular form used with той/тя/то. With ние, use вечеряме.",
+        "stage": "lesson-7-meal-routine-verbs"
+      },
+      {
+        "id": "l7-corr-004",
+        "bg": "Те четат книги на български.",
+        "translit": "Te chetat knigi na balgarski.",
+        "prompt": "Те чета книги на български.",
+        "answer": "Те четат книги на български.",
+        "en": "They read books in Bulgarian.",
+        "notes": "Чета is the first-person singular form. With те, use the third-person plural form четат.",
+        "stage": "lesson-7-present-tense-cheta"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "l7-dialogue-001",
+        "bg": "А: Какво закусваш? Б: Ям сандвич и пия чай. А: В колко часа закусваш? Б: В седем и половина. А ти? А: Аз закусвам в осем часа.",
+        "translit": "A: Kakvo zakusvash? B: Yam sandvich i piya chay. A: V kolko chasa zakusvash? B: V sedem i polovina. A ti? A: Az zakusvam v osem chasa.",
+        "en": "A: What do you have for breakfast? B: I eat a sandwich and drink tea. A: What time do you have breakfast? B: At half past seven. And you? A: I have breakfast at eight.",
+        "prompt": "A: What do you have for breakfast? B: I eat a sandwich and drink tea. A: What time do you have breakfast? B: At half past seven. And you? A: I have breakfast at eight.",
+        "answer": "А: Какво закусваш? Б: Ям сандвич и пия чай. А: В колко часа закусваш? Б: В седем и половина. А ти? А: Аз закусвам в осем часа.",
+        "notes": "The dialogue contrasts the second-person forms закусваш and the first-person forms ям, пия and закусвам. Седем и половина means 7:30; в осем часа means at eight o'clock.",
+        "stage": "lesson-7-breakfast-conversation"
+      },
+      {
+        "id": "l7-dialogue-002",
+        "bg": "А: Колко е часът? Б: Дванайсет и петнайсет. А: В колко часа обядваш? Б: Обядвам в дванайсет и половина. А: Благодаря! Б: Приятен обяд!",
+        "translit": "A: Kolko e chasat? B: Dvanayset i petnayset. A: V kolko chasa obyadvash? B: Obyadvam v dvanayset i polovina. A: Blagodarya! B: Priyaten obyad!",
+        "en": "A: What time is it? B: 12:15. A: What time do you have lunch? B: I have lunch at 12:30. A: Thank you! B: Enjoy your lunch!",
+        "prompt": "A: What time is it? B: 12:15. A: What time do you have lunch? B: I have lunch at 12:30. A: Thank you! B: Enjoy your lunch!",
+        "answer": "А: Колко е часът? Б: Дванайсет и петнайсет. А: В колко часа обядваш? Б: Обядвам в дванайсет и половина. А: Благодаря! Б: Приятен обяд!",
+        "notes": "Дванайсет и петнайсет is 12:15; дванайсет и половина is 12:30. Обядваш is the informal second-person form; обядвам is first person. Приятен обяд is a natural lunchtime wish.",
+        "stage": "lesson-7-time-and-lunch-dialogue"
+      }
+    ],
+    "translation_cloze": [
+      {
+        "id": "l7-tcloze-001",
+        "bg": "Вечер уча български и чета книга.",
+        "translit": "Vecher ucha balgarski i cheta kniga.",
+        "en": "In the evening I study Bulgarian and read a book.",
+        "prompt": "In the evening I study Bulgarian and read a book.\nВечер ___ български и чета книга.",
+        "answer": "уча",
+        "notes": "The first-person singular of уча is уча. The English cue specifies studying Bulgarian, distinguishing it from the other new verbs in the lesson.",
+        "stage": "lesson-7-study-verbs"
+      },
+      {
+        "id": "l7-tcloze-002",
+        "bg": "На обяд той пие вода.",
+        "translit": "Na obyad toy pie voda.",
+        "en": "At lunch he drinks water.",
+        "prompt": "At lunch he drinks water.\nНа обяд той ___ вода.",
+        "answer": "пие",
+        "notes": "With the third-person singular subject той, use пие, not the first-person form пия. На обяд means at lunchtime.",
+        "stage": "lesson-7-eating-and-drinking"
+      },
+      {
+        "id": "l7-tcloze-003",
+        "bg": "Вечеряме в седем часа.",
+        "translit": "Vecheryame v sedem chasa.",
+        "en": "We have dinner at seven o'clock.",
+        "prompt": "We have dinner at seven o'clock.\n___ в седем часа.",
+        "answer": "Вечеряме",
+        "notes": "Use вечеряме for ние (we). The stem is вечеря-, and the first-person plural ending is -ме. В седем часа means at seven o'clock.",
+        "stage": "lesson-7-meal-routine-verbs"
+      }
+    ]
+  },
+  "design_notes": [
+    "This is the Lesson 7 batch. The main Lesson 7 PDF and supplementary class notes were used together. The main lesson introduces daily routines, meals, the verbs ям and пия, meal verbs, time expressions and present-tense conjugation practice. The supplementary notes add everyday expressions, tiredness, and the question patterns Колко е часът? and В колко часа ...?.",
+    "Previously introduced vocabulary and verbs are not reintroduced as unrelated standalone items. Familiar patterns such as обичам, живея, работя, имам, нямам and говоря are reused cumulatively; where the supplementary table adds a formal/plural form, the corresponding verb paradigm is given its own focused card.",
+    "Each vocabulary card now contains one independent verb paradigm only. The paradigms for ям, пия, закусвам, обядвам, вечерям, уча, пиша, чета, живея, работя, говоря, имам and нямам are separated rather than bundled together. This makes each card a single retrieval target.",
+    "Искам is included because it appears in the Lesson 7 conjugation table and was not included as a vocabulary entry in Lessons 1–6.",
+    "The main reading about Maria and Ivan supplies ветеринари, вила, животни and вегетарианци. These words are included because they are useful for understanding the lesson text, not as unrelated additions.",
+    "The lesson distinguishes time-of-day expressions from meal names: сутрин/по обед/вечер refer to parts of the day, while закуска/обяд/вечеря are meals. Обед (midday) and обяд (lunch) are explained separately to avoid conflating them.",
+    "The clock examples practise both minutes past the hour and minutes to the next hour. И половина expresses half past; без counts back from the next hour. Short spoken number forms such as дванайсет, петнайсет, двайсет and трийсет are used where appropriate, consistent with the earlier number lessons.",
+    "Supplementary expressions included are Как сте днес?, Нещо интересно?, Много работа, Нищо интересно, Всичко е нормално, Утре отивам в Гърция and уморен/уморена or изморен/изморена. The adjective forms are shown with gender agreement.",
+    "Cloze prompts include English meaning or an explicit verb/expression cue where the Bulgarian sentence alone could accept more than one grammatically valid answer. Existing practice IDs are preserved.",
+    "Vocabulary and practice were cross-checked against the supplied Lessons 1–6 reference JSONs. Practice IDs use the lesson-specific l7- prefix. The batch prioritises routines, meal verbs, time-telling and conjugations while recycling familiar food, drink, question and introduction vocabulary."
+  ]
+}

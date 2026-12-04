@@ -1,0 +1,335 @@
+{
+  "schema_version": 3,
+  "description": "Edno School Level 1, Lesson 4: asking and answering questions about prices, using gendered forms of one, forming yes/no questions with ли, and discussing food, drinks, hobbies and pets.",
+  "vocabulary": [
+    {
+      "bg": "Един / една / едно",
+      "translit": "Edin / edna / edno",
+      "en": "One; a/an (masculine / feminine / neuter)",
+      "bg_sentence": "Един кроасан, една баница и едно кафе, моля.",
+      "en_sentence": "One croissant, one banitsa and one coffee, please.",
+      "notes": "Choose the form to agree with the gender of the following noun: един with masculine nouns (един кроасан), една with feminine nouns (една баница), and едно with neuter nouns (едно кафе). These forms can mean 'one' and also function like the English indefinite article 'a/an'.",
+      "topic": "gendered-one-and-indefinite-articles"
+    },
+    {
+      "bg": "Колко струва ...? / ... струва ... евро и ... цента.",
+      "translit": "Kolko struva ...? / ... struva ... evro i ... tsenta.",
+      "en": "How much does ... cost? / ... costs ... euros and ... cents.",
+      "bg_sentence": "Колко струва една пица? Една пица струва пет евро и деветдесет цента.",
+      "en_sentence": "How much does one pizza cost? One pizza costs five euros and ninety cents.",
+      "notes": "Use Колко струва? to ask the price of one item. Струва is third-person singular and stays the same regardless of the item's gender. The form един, една or едно before the item agrees with that item's gender. Евро is invariable; цент has the plural form цента in amounts such as петдесет цента.",
+      "topic": "prices-and-cost"
+    },
+    {
+      "bg": "Обичаш ли ...? / Имаш ли ...? / Говориш ли ...?",
+      "translit": "Obichash li ...? / Imash li ...? / Govorish li ...?",
+      "en": "Do you like ...? / Do you have ...? / Do you speak ...?",
+      "bg_sentence": "Ти обичаш ли футбол? Имаш ли куче? Говориш ли италиански език?",
+      "en_sentence": "Do you like football? Do you have a dog? Do you speak Italian?",
+      "notes": "This extends the yes/no question pattern first introduced in Lesson 2 with Обичаш ли ...? The particle ли follows the conjugated verb: обичаш ли, имаш ли, говориш ли. The verb still agrees with its subject; for example, Мария обича ли ...? uses the third-person form обича.",
+      "topic": "yes-no-questions-and-li"
+    },
+    {
+      "bg": "Кроасан / банан / шоколад",
+      "translit": "Kroasan / banan / shokolad",
+      "en": "Croissant / banana / chocolate",
+      "bg_sentence": "Обичам кроасани и банани, но не обичам шоколад.",
+      "en_sentence": "I like croissants and bananas, but I don't like chocolate.",
+      "notes": "These are masculine food nouns: кроасан, банан and шоколад. The sentence reuses the preference verb обичам from earlier lessons.",
+      "topic": "food-snacks"
+    },
+    {
+      "bg": "Спагети / супа",
+      "translit": "Spageti / supa",
+      "en": "Spaghetti / soup",
+      "bg_sentence": "Обичам спагети, но не обичам супа.",
+      "en_sentence": "I like spaghetti, but I don't like soup.",
+      "notes": "Спагети is a plural-form noun. Супа is feminine.",
+      "topic": "food-meals"
+    },
+    {
+      "bg": "Бургер / пица",
+      "translit": "Burger / pitsa",
+      "en": "Burger / pizza",
+      "bg_sentence": "Предпочитам бургер пред пица.",
+      "en_sentence": "I prefer a burger to pizza.",
+      "notes": "Бургер is masculine and пица is feminine. The example reuses the preference pattern предпочитам ... пред ... from Lesson 2.",
+      "topic": "food-fast-food"
+    },
+    {
+      "bg": "Баница / лютеница / шопска салата",
+      "translit": "Banitsa / lyutenitsa / shopska salata",
+      "en": "Banitsa (Bulgarian pastry) / lyutenitsa (pepper and tomato relish) / Shopska salad",
+      "bg_sentence": "Обичам баница и шопска салата, но не обичам лютеница.",
+      "en_sentence": "I like banitsa and Shopska salad, but I don't like lyutenitsa.",
+      "notes": "These are Bulgarian dishes and foods. Баница, лютеница and салата are feminine; шопска agrees with the feminine noun салата.",
+      "topic": "bulgarian-dishes"
+    },
+    {
+      "bg": "Кисело мляко / сирене",
+      "translit": "Kiselo mlyako / sirene",
+      "en": "Yoghurt / white brined cheese",
+      "bg_sentence": "Обичам кисело мляко и сирене.",
+      "en_sentence": "I like yoghurt and white brined cheese.",
+      "notes": "Both мляко and сирене are neuter. In кисело мляко, the adjective кисело agrees with the neuter noun мляко.",
+      "topic": "dairy-foods"
+    },
+    {
+      "bg": "Капучино / лимонада / фреш портокал",
+      "translit": "Kapuchino / limonada / fresh portokal",
+      "en": "Cappuccino / lemonade / fresh orange juice",
+      "bg_sentence": "Едно капучино, една лимонада и един фреш портокал, моля.",
+      "en_sentence": "One cappuccino, one lemonade and one fresh orange juice, please.",
+      "notes": "Капучино is neuter, лимонада is feminine and фреш is masculine. The menu uses фреш портокал for fresh orange juice.",
+      "topic": "cafe-drinks"
+    },
+    {
+      "bg": "Боза / айран / ракия",
+      "translit": "Boza / ayran / rakiya",
+      "en": "Boza (fermented drink) / ayran (yoghurt drink) / rakia (fruit spirit)",
+      "bg_sentence": "Обичам айран и боза, но не обичам ракия.",
+      "en_sentence": "I like ayran and boza, but I don't like rakia.",
+      "notes": "These are traditional drinks found in the lesson material. Боза and ракия are feminine; айран is masculine.",
+      "topic": "traditional-drinks"
+    },
+    {
+      "bg": "Музика / танци / театър / филми",
+      "translit": "Muzika / tantsi / teatar / filmi",
+      "en": "Music / dancing / theatre / films",
+      "bg_sentence": "Обичам музика и филми, но предпочитам театър.",
+      "en_sentence": "I like music and films, but I prefer theatre.",
+      "notes": "These are arts and entertainment interests. Музика is feminine and театър is masculine; танци and филми are plural-form nouns.",
+      "topic": "arts-and-entertainment"
+    },
+    {
+      "bg": "Футбол / ски / йога / фитнес",
+      "translit": "Futbol / ski / yoga / fitnes",
+      "en": "Football / skiing / yoga / fitness",
+      "bg_sentence": "Обичам футбол и йога, но не обичам ски.",
+      "en_sentence": "I like football and yoga, but I don't like skiing.",
+      "notes": "These are sports and exercise activities. Футбол and фитнес are masculine; йога is feminine; ски is normally used in the plural when referring to skiing or skis.",
+      "topic": "sports-and-exercise"
+    },
+    {
+      "bg": "Куче / котка",
+      "translit": "Kuche / kotka",
+      "en": "Dog / cat",
+      "bg_sentence": "Имам куче, но нямам котка.",
+      "en_sentence": "I have a dog, but I don't have a cat.",
+      "notes": "Куче is neuter; котка is feminine. These nouns appear in the Lesson 4 activity about asking classmates questions and reporting what they have.",
+      "topic": "pets-and-possession"
+    },
+    {
+      "bg": "Евро / цент / цента",
+      "translit": "Evro / tsent / tsenta",
+      "en": "Euro / cent / cents",
+      "bg_sentence": "Едно кафе струва едно евро и петдесет цента.",
+      "en_sentence": "One coffee costs one euro and fifty cents.",
+      "notes": "Евро is neuter and its form does not change after numbers. Цент is masculine; цента is used in the price amounts shown in the lesson, such as петдесет цента. The lesson's coin chart shows one, two, five, ten, twenty and fifty cents.",
+      "topic": "money-and-prices"
+    },
+    {
+      "bg": "Много",
+      "translit": "Mnogo",
+      "en": "A lot; very much",
+      "bg_sentence": "Много обичам кисело мляко.",
+      "en_sentence": "I like yoghurt very much.",
+      "notes": "Много intensifies the verb phrase and commonly appears before the verb: Много обичам ... (I like ... very much).",
+      "topic": "intensity-and-preferences"
+    }
+  ],
+  "practice": {
+    "comprehension": [
+      {
+        "id": "l4-comp-001",
+        "bg": "Една лимонада струва едно евро и четиридесет цента. Една салата струва седем евро и двайсет цента. Една торта струва две евро и деветдесет цента.",
+        "translit": "Edna limonada struva edno evro i chetirideset tsenta. Edna salata struva sedem evro i dvayset tsenta. Edna torta struva dve evro i devetdeset tsenta.",
+        "en": "One lemonade costs one euro and forty cents. One salad costs seven euros and twenty cents. One cake costs two euros and ninety cents.",
+        "notes": "These prices are shown on the completed menu on Lesson 4 page 16. Лимонада, салата and торта are feminine, so each takes една. Евро does not change after the numbers; цента is used for the cents.",
+        "stage": "lesson-4-reading-prices"
+      },
+      {
+        "id": "l4-comp-002",
+        "bg": "Калина обича баница със сирене и кисело мляко. Тя не обича лютеница. Тя има котка.",
+        "translit": "Kalina obicha banitsa sas sirene i kiselo mlyako. Tya ne obicha lyutenitsa. Tya ima kotka.",
+        "en": "Kalina likes banitsa with cheese and yoghurt. She doesn't like lyutenitsa. She has a cat.",
+        "notes": "Обича and има are third-person singular forms used with тя. Не comes immediately before the verb to make the statement negative. The food words are from the Lesson 4 menu and class-survey material.",
+        "stage": "lesson-4-food-and-third-person-verbs"
+      },
+      {
+        "id": "l4-comp-003",
+        "bg": "А: Имаш ли куче? Б: Не, нямам куче. Имам котка. А: А говориш ли френски език? Б: Не, говоря италиански.",
+        "translit": "A: Imash li kuche? B: Ne, nyamam kuche. Imam kotka. A: A govorish li frenski ezik? B: Ne, govorya italianski.",
+        "en": "A: Do you have a dog? B: No, I don't have a dog. I have a cat. A: And do you speak French? B: No, I speak Italian.",
+        "notes": "The yes/no particle ли follows the conjugated verb: имаш ли and говориш ли. The answers use the first-person forms нямам, имам and говоря. The exchange combines the new question pattern with previously introduced verbs and language vocabulary.",
+        "stage": "lesson-4-yes-no-questions-in-context"
+      }
+    ],
+    "production": [
+      {
+        "id": "l4-prod-001",
+        "bg": "Колко струва една пица? Една пица струва пет евро и деветдесет цента.",
+        "translit": "Kolko struva edna pitsa? Edna pitsa struva pet evro i devetdeset tsenta.",
+        "en": "Ask how much one pizza costs, then say that it costs five euros and ninety cents.",
+        "notes": "Use Колко струва + item? to ask the price. Пица is feminine, so use една. In the answer, струва remains third-person singular; the price is пет евро и деветдесет цента.",
+        "stage": "lesson-4-asking-prices"
+      },
+      {
+        "id": "l4-prod-002",
+        "bg": "Ти обичаш ли филми? Обичам филми, но не обичам театър.",
+        "translit": "Ti obichash li filmi? Obicham filmi, no ne obicham teatar.",
+        "en": "Ask a friend whether they like films. Then say that you like films but do not like theatre.",
+        "notes": "For a yes/no question, put ли after the second-person singular verb: обичаш ли. The answer uses first-person обичам; place не immediately before the verb to make it negative.",
+        "stage": "lesson-4-yes-no-questions-with-obicham"
+      },
+      {
+        "id": "l4-prod-003",
+        "bg": "Имаш ли брат или сестра?",
+        "translit": "Imash li brat ili sestra?",
+        "en": "Ask one person informally whether they have a brother or a sister.",
+        "notes": "Имаш is the second-person singular form of имам. Place ли immediately after the verb to make a yes/no question. Брат is masculine and сестра is feminine; both were introduced in Lesson 1 and are reused here for cumulative practice.",
+        "stage": "lesson-4-yes-no-questions-with-imam"
+      },
+      {
+        "id": "l4-prod-004",
+        "bg": "Говориш ли италиански език?",
+        "translit": "Govorish li italianski ezik?",
+        "en": "Ask one person informally whether they speak Italian.",
+        "notes": "Говориш is the second-person singular form of говоря. The question particle ли follows it. Език is masculine; италиански is the language adjective used before it.",
+        "stage": "lesson-4-yes-no-questions-with-govorya"
+      }
+    ],
+    "cloze": [
+      {
+        "id": "l4-cloze-001",
+        "bg": "Една баница със сирене, моля.",
+        "translit": "Edna banitsa sas sirene, molya.",
+        "prompt": "___ баница със сирене, моля.",
+        "answer": "Една",
+        "en": "One banitsa with cheese, please.",
+        "notes": "Баница is feminine, so the correct form is една. Compare един with masculine nouns and едно with neuter nouns.",
+        "stage": "lesson-4-gendered-one"
+      },
+      {
+        "id": "l4-cloze-002",
+        "bg": "На менюто цената е 0.80 €: водата струва осемдесет цента.",
+        "translit": "Na menyuto tsenata e 0.80 evro: vodata struva osemdeset tsenta.",
+        "prompt": "На менюто цената е 0.80 €: водата струва осемдесет ___.",
+        "answer": "цента",
+        "en": "The menu price is €0.80: the water costs eighty cents.",
+        "notes": "The displayed price 0.80 € is eighty cents. The lesson's coin chart uses цент for one cent and цента in amounts such as двайсет цента and петдесет цента.",
+        "stage": "lesson-4-prices-and-cents"
+      },
+      {
+        "id": "l4-cloze-003",
+        "bg": "Ти обичаш ли футбол?",
+        "translit": "Ti obichash li futbol?",
+        "prompt": "Ти обичаш ___ футбол?",
+        "answer": "ли",
+        "en": "Do you like football?",
+        "notes": "Ли is the yes/no question particle. In the pattern taught here, it follows the conjugated verb обичаш rather than appearing before it.",
+        "stage": "lesson-4-yes-no-question-particle"
+      },
+      {
+        "id": "l4-cloze-004",
+        "bg": "Мария обича ли йога?",
+        "translit": "Mariya obicha li yoga?",
+        "prompt": "Using the verb обичам: Мария ___ ли йога?",
+        "answer": "обича",
+        "en": "Does Maria like yoga?",
+        "notes": "Мария is a third-person singular subject, so use обича, not the first-person обичам or second-person обичаш. The question particle ли follows the verb.",
+        "stage": "lesson-4-third-person-yes-no-questions"
+      }
+    ],
+    "correction": [
+      {
+        "id": "l4-corr-001",
+        "bg": "Един кроасан струва едно евро.",
+        "translit": "Edin kroasan struva edno evro.",
+        "prompt": "Една кроасан струва едно евро.",
+        "answer": "Един кроасан струва едно евро.",
+        "en": "One croissant costs one euro.",
+        "notes": "Кроасан is masculine, so it takes един, not една. Евро is neuter, so the amount one euro is едно евро.",
+        "stage": "lesson-4-gender-agreement"
+      },
+      {
+        "id": "l4-corr-002",
+        "bg": "Петър обича ли ракия?",
+        "translit": "Petar obicha li rakiya?",
+        "prompt": "Correct the verb form. Петър is the subject: Петър обичаш ли ракия?",
+        "answer": "Петър обича ли ракия?",
+        "en": "Does Petar like rakia?",
+        "notes": "Петър is a third-person singular subject, so the verb must be обича. Обичаш is the second-person singular form used when speaking directly to one person as ти. Keep ли after the correctly conjugated verb.",
+        "stage": "lesson-4-verb-agreement-in-questions"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "l4-dialogue-001",
+        "bg": "А: Колко струва един хамбургер? Б: Един хамбургер струва шест евро и осемдесет цента. А: Обичаш ли хамбургери? Б: Да, обичам хамбургери, но предпочитам пица.",
+        "translit": "A: Kolko struva edin hamburger? B: Edin hamburger struva shest evro i osemdeset tsenta. A: Obichash li hamburgeri? B: Da, obicham hamburgeri, no predpochitam pitsa.",
+        "en": "A: How much does one hamburger cost? B: One hamburger costs six euros and eighty cents. A: Do you like hamburgers? B: Yes, I like hamburgers, but I prefer pizza.",
+        "prompt": "A: How much does one hamburger cost? B: One hamburger costs six euros and eighty cents. A: Do you like hamburgers? B: Yes, I like hamburgers, but I prefer pizza.",
+        "answer": "А: Колко струва един хамбургер? Б: Един хамбургер струва шест евро и осемдесет цента. А: Обичаш ли хамбургери? Б: Да, обичам хамбургери, но предпочитам пица.",
+        "notes": "The first exchange uses един because хамбургер is masculine. The price is stated with евро and цента. In Обичаш ли хамбургери?, ли follows the second-person singular verb. The answer reuses the preference pattern предпочитам ... from Lesson 2.",
+        "stage": "lesson-4-dialogue-prices-and-preferences"
+      },
+      {
+        "id": "l4-dialogue-002",
+        "bg": "А: Имаш ли котка? Б: Да, имам котка. Нямам куче. А: Говориш ли арабски език? Б: Не, говоря френски.",
+        "translit": "A: Imash li kotka? B: Da, imam kotka. Nyamam kuche. A: Govorish li arabski ezik? B: Ne, govorya frenski.",
+        "en": "A: Do you have a cat? B: Yes, I have a cat. I don't have a dog. A: Do you speak Arabic? B: No, I speak French.",
+        "prompt": "A: Do you have a cat? B: Yes, I have a cat. I don't have a dog. A: Do you speak Arabic? B: No, I speak French.",
+        "answer": "А: Имаш ли котка? Б: Да, имам котка. Нямам куче. А: Говориш ли арабски език? Б: Не, говоря френски.",
+        "notes": "Both questions put ли immediately after the conjugated verb: имаш ли and говориш ли. The replies switch to first-person forms имам, нямам and говоря. Котка is feminine and куче is neuter.",
+        "stage": "lesson-4-dialogue-yes-no-questions"
+      }
+    ],
+    "translation_cloze": [
+      {
+        "id": "l4-tcloze-001",
+        "bg": "Едно капучино струва две евро и двайсет цента.",
+        "translit": "Edno kapuchino struva dve evro i dvayset tsenta.",
+        "en": "One cappuccino costs two euros and twenty cents.",
+        "prompt": "One cappuccino costs two euros and twenty cents.\nЕдно ___ струва две евро и двайсет цента.",
+        "answer": "капучино",
+        "notes": "Капучино is neuter, so the correct form of one is едно. The amount is expressed as две евро и двайсет цента.",
+        "stage": "lesson-4-translation-and-gender-agreement"
+      },
+      {
+        "id": "l4-tcloze-002",
+        "bg": "Не обичам йога.",
+        "translit": "Ne obicham yoga.",
+        "en": "I don't like yoga.",
+        "prompt": "I don't like yoga.\nНе обичам ___.",
+        "answer": "йога",
+        "notes": "Йога is one of the hobbies in the lesson's word list. The negative is formed with не immediately before обичам.",
+        "stage": "lesson-4-translation-hobbies-and-preferences"
+      },
+      {
+        "id": "l4-tcloze-003",
+        "bg": "Елена говори ли италиански език?",
+        "translit": "Elena govori li italianski ezik?",
+        "en": "Does Elena speak Italian?",
+        "prompt": "Does Elena speak Italian?\nЕлена говори ли ___ език?",
+        "answer": "италиански",
+        "notes": "With a third-person singular subject such as Елена, use говори. Ли follows the verb. Италиански is the language adjective and agrees with the masculine noun език.",
+        "stage": "lesson-4-translation-third-person-questions"
+      }
+    ]
+  },
+  "design_notes": [
+    "This is the fourth lesson batch. Lessons 1–3 were used as the cumulative reference for vocabulary and practice IDs. All new practice IDs use the l4- prefix.",
+    "The stated lesson aims are to ask how much something costs and to ask simple yes/no questions. The batch therefore gives priority to Колко струва ...?, the price response pattern, gender agreement in един/една/едно, and the placement of ли after a conjugated verb.",
+    "Едно was introduced as the number one in Lesson 2. This lesson develops the gender contrast един / една / едно and their use before nouns in the sense of a/an.",
+    "Ли was first introduced in the Lesson 2 pattern Обичаш ли ...? The vocabulary entry here treats it as a reusable yes/no question pattern across different verbs, rather than presenting the particle as entirely new vocabulary.",
+    "Long food, drink and hobby lists from the lesson sorting activities have been divided into smaller semantic groups. The groups distinguish snacks, meal foods and fast food; Bulgarian dishes and dairy products; café drinks and traditional drinks; and arts/entertainment and sports/exercise.",
+    "The completed menu on page 16 supplies the practice prices: lemonade €1.40, salad €7.20, cake €2.90, pizza €5.90 and hamburger €6.80. The same page also gives cappuccino at €2.20. These are used as reading and production cues rather than inventing menu prices.",
+    "The coin and banknote illustration on page 14 introduces euro and cent denominations. The practice uses amounts such as осемдесет цента and петдесет цента, following the lesson's currency vocabulary.",
+    "The grammar table on page 23 presents first-, second- and third-person singular forms of обичам, говоря and имам, including negatives and yes/no questions. Exercises practise these in different contexts without reproducing the slide examples verbatim.",
+    "Vocabulary already introduced in earlier batches, including кафе, чай, вода, салата, торта, сандвич, обичам, имам and говориш/говоря, is reused in context rather than added again as standalone entries.",
+    "The transliteration follows the existing deck convention: ж = zh, ч = ch, ш = sh, щ = sht, ц = ts, я = ya, ю = yu and ъ = a. Stress marks are omitted.",
+    "Where a price uses 20 cents, the batch uses the common spoken form двайсет.",
+    "Each vocabulary entry is intended to teach one coherent unit. Related words are grouped by a shared semantic or grammatical feature, while larger unrelated lists are split into smaller cards. One cloze cue specifies the target verb, and one correction cue makes the intended subject explicit, to avoid plausible alternative completions. Existing practice IDs and category structure are preserved."
+  ]
+}

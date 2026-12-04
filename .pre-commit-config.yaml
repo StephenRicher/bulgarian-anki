@@ -1,0 +1,47 @@
+repos:
+- repo: https://github.com/pre-commit/pre-commit-hooks
+  rev: v5.0.0
+  hooks:
+    - id: end-of-file-fixer
+    - id: trailing-whitespace
+    - id: no-commit-to-branch
+      args: [ "--branch", "main" ]
+- repo: local
+  hooks:
+    - id: lint
+      name: lint
+      entry: poetry run ruff check --fix
+      language: system
+      pass_filenames: false
+    - id: format
+      name: format
+      entry: poetry run ruff format
+      language: system
+      pass_filenames: false
+    - id: type
+      name: type
+      entry: poetry run mypy src
+      language: system
+      pass_filenames: false
+    - id: poetry-lock
+      name: poetry-lock
+      entry: poetry check --lock
+      language: system
+      pass_filenames: false
+      # Install dependencies via homebrew - brew install pre-commit kics gitleaks semgrep
+    - id: gitleaks
+      name: gitleaks
+      entry: gitleaks git --staged
+      language: system
+      pass_filenames: false
+    #- id: kics
+    #  name: kics
+    #  # KICS requires a queries database that's bundled with the binary.
+    #  # Find it within the directory where KICS was installed,
+    #  # e.g. /opt/homebrew/Cellar/kics/2.1.18/share/kics/assets/queries
+    #  entry: bash -ceu 'QPATH="${KICS_QUERIES_PATH:-$(brew --prefix kics)/share/kics/assets/queries}"; exec kics scan -p . -q "$QPATH"'
+    #  language: system
+    - id: semgrep
+      name: semgrep
+      entry: semgrep scan
+      language: system

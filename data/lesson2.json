@@ -1,0 +1,416 @@
+{
+  "schema_version": 3,
+  "description": "Edno School Level 1, Lesson 2: introducing other people, personal pronouns, numbers and phone numbers, identifying classroom objects, asking for clarification, and expressing likes and preferences.",
+  "vocabulary": [
+    {
+      "bg": "Учебник / молив / стол",
+      "translit": "Uchebnik / moliv / stol",
+      "en": "Textbook / pencil / chair",
+      "bg_sentence": "Това е учебник. Това е молив. Това е стол.",
+      "en_sentence": "This is a textbook. This is a pencil. This is a chair.",
+      "notes": "Three masculine classroom nouns. Plurals: учебници, моливи, столове.",
+      "topic": "classroom-objects-masculine"
+    },
+    {
+      "bg": "Тетрадка / химикалка / маса",
+      "translit": "Tetradka / himikalka / masa",
+      "en": "Notebook / pen / table",
+      "bg_sentence": "Това е тетрадка. Това е химикалка. Това е маса.",
+      "en_sentence": "This is a notebook. This is a pen. This is a table.",
+      "notes": "Three feminine classroom nouns. Plurals: тетрадки, химикалки, маси.",
+      "topic": "classroom-objects-feminine"
+    },
+    {
+      "bg": "Нула / едно / две / три / четири / пет",
+      "translit": "Nula / edno / dve / tri / chetiri / pet",
+      "en": "Zero / one / two / three / four / five",
+      "bg_sentence": "Нула, едно, две, три, четири, пет.",
+      "en_sentence": "Zero, one, two, three, four, five.",
+      "notes": "The first part of the counting sequence. едно is the standalone form used when counting; the forms един, една and едно used before nouns are a separate gender-agreement pattern introduced later.",
+      "topic": "numbers-zero-to-ten"
+    },
+    {
+      "bg": "Шест / седем / осем / девет / десет",
+      "translit": "Shest / sedem / osem / devet / deset",
+      "en": "Six / seven / eight / nine / ten",
+      "bg_sentence": "Шест, седем, осем, девет, десет.",
+      "en_sentence": "Six, seven, eight, nine, ten.",
+      "notes": "The second part of the counting sequence from zero to ten.",
+      "topic": "numbers-zero-to-ten"
+    },
+    {
+      "bg": "Той / тя / то",
+      "translit": "Toy / tya / to",
+      "en": "He / she / it",
+      "bg_sentence": "Той е от Варна, а тя е от България.",
+      "en_sentence": "He is from Varna, and she is from Bulgaria.",
+      "notes": "Third-person singular personal pronouns: той is masculine, тя feminine and то neuter. The verb form е is the same with all three. Аз and ти were introduced in Lesson 1.",
+      "topic": "personal-pronouns"
+    },
+    {
+      "bg": "Това е ... / Какво е това?",
+      "translit": "Tova e ... / Kakvo e tova?",
+      "en": "This is ... / What is this?",
+      "bg_sentence": "Какво е това? Това е стол.",
+      "en_sentence": "What is this? This is a chair.",
+      "notes": "A question-and-answer pattern for identifying objects. Това е is also used to introduce a person; това stays the same regardless of the person's or object's gender.",
+      "topic": "identifying-people-and-objects"
+    },
+    {
+      "bg": "Какъв е номерът ти? / Номерът ми е ... / Моят номер е ...",
+      "translit": "Kakav e nomerat ti? / Nomerat mi e ... / Moyat nomer e ...",
+      "en": "What's your number? / My number is ...",
+      "bg_sentence": "Номерът ми е 0898 35 76 42.",
+      "en_sentence": "My number is 0898 35 76 42.",
+      "notes": "An informal question and two natural ways to give your number. номерът is masculine singular with the full definite article -ът because it is the subject. Моят agrees with masculine номер; ми is the short possessive form meaning my. Read phone numbers digit by digit.",
+      "topic": "phone-numbers"
+    },
+    {
+      "bg": "Какво значи ...?",
+      "translit": "Kakvo znachi ...?",
+      "en": "What does ... mean?",
+      "bg_sentence": "Какво значи „маса“?",
+      "en_sentence": "What does “маса” mean?",
+      "notes": "A useful question when you hear or read an unfamiliar word. Какво means what; значи is the third-person singular form of the verb meaning to mean.",
+      "topic": "classroom-communication"
+    },
+    {
+      "bg": "Може ли пак? / Повторете, моля!",
+      "translit": "Mozhe li pak? / Povtorete, molya!",
+      "en": "Could you say that again? / Repeat, please!",
+      "bg_sentence": "Може ли пак? Повторете, моля!",
+      "en_sentence": "Could you say that again? Repeat, please!",
+      "notes": "Two ways to ask for repetition. Може ли пак? is a short, broadly useful request; Повторете is the polite/formal or plural imperative of повторя (to repeat). моля means please.",
+      "topic": "classroom-communication"
+    },
+    {
+      "bg": "Как е ... на български?",
+      "translit": "Kak e ... na balgarski?",
+      "en": "How do you say ... in Bulgarian?",
+      "bg_sentence": "Как е „pencil“ на български?",
+      "en_sentence": "How do you say “pencil” in Bulgarian?",
+      "notes": "Use this question to ask for the Bulgarian word for something. The word you are asking about can be inserted in place of the dots.",
+      "topic": "classroom-communication"
+    },
+    {
+      "bg": "Имам въпрос.",
+      "translit": "Imam vapros.",
+      "en": "I have a question.",
+      "bg_sentence": "Имам въпрос.",
+      "en_sentence": "I have a question.",
+      "notes": "A useful classroom phrase. въпрос is a masculine noun meaning question. имам is the first-person singular form of имам, already introduced in Lesson 1.",
+      "topic": "classroom-communication"
+    },
+    {
+      "bg": "Не знам.",
+      "translit": "Ne znam.",
+      "en": "I don't know.",
+      "bg_sentence": "Не знам.",
+      "en_sentence": "I don't know.",
+      "notes": "A useful short expression. Не comes directly before the verb to make the statement negative.",
+      "topic": "classroom-communication"
+    },
+    {
+      "bg": "Вода / горещ шоколад",
+      "translit": "Voda / goresht shokolad",
+      "en": "Water / hot chocolate",
+      "bg_sentence": "Обичам вода и горещ шоколад.",
+      "en_sentence": "I like water and hot chocolate.",
+      "notes": "Two drinks from the lesson. вода is feminine; шоколад is masculine, so the adjective is горещ. Hot chocolate is горещ шоколад.",
+      "topic": "drinks"
+    },
+    {
+      "bg": "Сандвич / салата / торта / паста",
+      "translit": "Sandvich / salata / torta / pasta",
+      "en": "Sandwich / salad / cake / pasta",
+      "bg_sentence": "Обичам сандвич, салата, торта и паста.",
+      "en_sentence": "I like sandwiches, salad, cake and pasta.",
+      "notes": "Food words from the lesson. сандвич is masculine; салата, торта and паста are feminine.",
+      "topic": "food"
+    },
+    {
+      "bg": "Обичаш ли ...? / Той или тя обича ...",
+      "translit": "Obichash li ...? / Toy ili tya obicha ...",
+      "en": "Do you like ...? / He or she likes ...",
+      "bg_sentence": "Обичаш ли горещ шоколад? Тя обича салата.",
+      "en_sentence": "Do you like hot chocolate? She likes salad.",
+      "notes": "The new forms here are обичаш (informal second-person singular) and обича (third-person singular with той, тя or то). обичам was introduced in Lesson 1. In a yes/no question, ли follows the conjugated verb: Обичаш ли ...?",
+      "topic": "preferences-and-verb-conjugation"
+    },
+    {
+      "bg": "Предпочитам ... пред ...",
+      "translit": "Predpochitam ... pred ...",
+      "en": "I prefer ... to ...",
+      "bg_sentence": "Предпочитам кафе пред чай.",
+      "en_sentence": "I prefer coffee to tea.",
+      "notes": "A single preference pattern: предпочитам X пред Y. The preferred option comes first, followed by пред and the alternative.",
+      "topic": "preferences"
+    },
+    {
+      "bg": "Адвокат",
+      "translit": "Advokat",
+      "en": "Lawyer",
+      "bg_sentence": "Ана е адвокат.",
+      "en_sentence": "Ana is a lawyer.",
+      "notes": "Masculine profession noun as listed in the lesson. After съм/е, the profession is normally used without an indefinite article.",
+      "topic": "professions"
+    },
+    {
+      "bg": "Сервитьор / сервитьорка",
+      "translit": "Servityor / servityorka",
+      "en": "Waiter / waitress",
+      "bg_sentence": "Той е сервитьор, а тя е сервитьорка.",
+      "en_sentence": "He is a waiter, and she is a waitress.",
+      "notes": "Masculine and feminine forms of the same profession. Match the form to the person being described.",
+      "topic": "professions-and-gender"
+    },
+    {
+      "bg": "Актриса",
+      "translit": "Aktrisa",
+      "en": "Actress",
+      "bg_sentence": "Мария е актриса.",
+      "en_sentence": "Maria is an actress.",
+      "notes": "Feminine profession noun, as given in the lesson.",
+      "topic": "professions"
+    },
+    {
+      "bg": "Горе-долу",
+      "translit": "Gore-dolu",
+      "en": "So-so; more or less",
+      "bg_sentence": "Как си? Горе-долу.",
+      "en_sentence": "How are you? So-so.",
+      "notes": "A conversational response meaning that things are neither especially good nor especially bad. It is used as a standalone expression.",
+      "topic": "everyday-conversation"
+    },
+    {
+      "bg": "Черно море",
+      "translit": "Cherno more",
+      "en": "The Black Sea",
+      "bg_sentence": "Варна е на Черно море.",
+      "en_sentence": "Varna is on the Black Sea.",
+      "notes": "Fixed geographical name. море is neuter, so the adjective is черно (neuter), not черен or черна.",
+      "topic": "places-and-geography"
+    }
+  ],
+  "practice": {
+    "comprehension": [
+      {
+        "id": "l2-comp-001",
+        "bg": "Това е Петър. Той е от Варна и е адвокат. Това е Мария. Тя е от България и е актриса.",
+        "translit": "Tova e Petar. Toy e ot Varna i e advokat. Tova e Maria. Tya e ot Balgariya i e aktrisa.",
+        "en": "This is Petar. He is from Varna and is a lawyer. This is Maria. She is from Bulgaria and is an actress.",
+        "notes": "Това е introduces a person. Then use the matching pronoun: той for Petar and тя for Maria. The verb е is the same with both pronouns.",
+        "stage": "lesson-2-introducing-other-people"
+      },
+      {
+        "id": "l2-comp-002",
+        "bg": "Какво значи „учебник“? Как е „pencil“ на български?",
+        "translit": "Kakvo znachi \"uchebnik\"? Kak e \"pencil\" na balgarski?",
+        "en": "What does “учебник” mean? How do you say “pencil” in Bulgarian?",
+        "notes": "Both questions are useful when learning a language: Какво значи ...? asks for the meaning of a word, while Как е ... на български? asks for its Bulgarian equivalent.",
+        "stage": "lesson-2-classroom-communication"
+      },
+      {
+        "id": "l2-comp-003",
+        "bg": "А: Обичам торта и салата. Ти обичаш ли паста? Б: Не, не обичам паста. Предпочитам сандвич пред торта.",
+        "translit": "A: Obicham torta i salata. Ti obichash li pasta? B: Ne, ne obicham pasta. Predpochitam sandvich pred torta.",
+        "en": "A: I like cake and salad. Do you like pasta? B: No, I don't like pasta. I prefer a sandwich to cake.",
+        "notes": "обичам is first-person singular; обичаш is second-person singular and is followed by ли in this yes/no question. The answer uses не before обичам. Предпочитам ... пред ... expresses a preference between two things.",
+        "stage": "lesson-2-preferences-and-food"
+      }
+    ],
+    "production": [
+      {
+        "id": "l2-prod-001",
+        "bg": "Това е Георги. Той е от Варна. Той е адвокат.",
+        "translit": "Tova e Georgi. Toy e ot Varna. Toy e advokat.",
+        "en": "Introduce Georgi to someone. Say that he is from Varna and that he is a lawyer.",
+        "notes": "Use Това е + name to introduce someone, then Той е for a masculine person. The verb е remains unchanged with the third-person singular pronoun. The profession follows е without an indefinite article.",
+        "stage": "lesson-2-introducing-other-people"
+      },
+      {
+        "id": "l2-prod-002",
+        "bg": "Какво значи „тетрадка“?",
+        "translit": "Kakvo znachi \"tetradka\"?",
+        "en": "Ask what the Bulgarian word “тетрадка” means.",
+        "notes": "Use Какво значи ...? when you want someone to explain the meaning of a word. Keep the unknown word inside the question.",
+        "stage": "lesson-2-classroom-communication"
+      },
+      {
+        "id": "l2-prod-003",
+        "bg": "Как е „pencil“ на български?",
+        "translit": "Kak e \"pencil\" na balgarski?",
+        "en": "Ask how to say “pencil” in Bulgarian.",
+        "notes": "Use Как е ... на български? to ask for a translation into Bulgarian. The English word is inserted in the gap in the model phrase.",
+        "stage": "lesson-2-classroom-communication"
+      },
+      {
+        "id": "l2-prod-004",
+        "bg": "Може ли пак? Повторете, моля!",
+        "translit": "Mozhe li pak? Povtorete, molya!",
+        "en": "Ask your teacher to repeat an explanation that you did not understand.",
+        "notes": "Може ли пак? is a request to do or say something again. Повторете, моля! is the polite/formal or plural imperative. Both expressions are taught as classroom repair phrases.",
+        "stage": "lesson-2-classroom-communication"
+      },
+      {
+        "id": "l2-prod-005",
+        "bg": "Горе-долу.",
+        "translit": "Gore-dolu.",
+        "en": "Someone asks Как си? Reply that you are so-so, neither particularly well nor badly.",
+        "notes": "Горе-долу is a fixed conversational response meaning so-so or more or less.",
+        "stage": "lesson-2-everyday-conversation"
+      }
+    ],
+    "cloze": [
+      {
+        "id": "l2-cloze-001",
+        "bg": "Това е Ана. Тя е от Варна.",
+        "translit": "Tova e Ana. Tya e ot Varna.",
+        "en": "This is Ana. She is from Varna.",
+        "prompt": "Това е Ана. ___ е от Варна.",
+        "answer": "Тя",
+        "notes": "Ана is a female name, so use the feminine third-person singular pronoun тя. The verb е is the same with той, тя and то.",
+        "stage": "lesson-2-pronouns-and-gender"
+      },
+      {
+        "id": "l2-cloze-002",
+        "bg": "Ти обичаш ли паста?",
+        "translit": "Ti obichash li pasta?",
+        "en": "Do you like pasta?",
+        "prompt": "С глагола „обичам“: Ти ___ ли паста?",
+        "answer": "обичаш",
+        "notes": "The prompt names the target verb, so the intended form is unambiguous. With ти, use обичаш. In a yes/no question, ли follows the conjugated verb: Обичаш ли ...?",
+        "stage": "lesson-2-preferences-and-verb-conjugation"
+      },
+      {
+        "id": "l2-cloze-003",
+        "bg": "Нула, едно, две, три, четири, пет, шест, седем, осем, девет, десет.",
+        "translit": "Nula, edno, dve, tri, chetiri, pet, shest, sedem, osem, devet, deset.",
+        "en": "Zero, one, two, three, four, five, six, seven, eight, nine, ten.",
+        "prompt": "Нула, едно, две, три, четири, пет, шест, седем, осем, девет, ___.",
+        "answer": "десет",
+        "notes": "This is the number sequence from zero to ten. The preceding numbers make the final answer unambiguous.",
+        "stage": "lesson-2-numbers"
+      },
+      {
+        "id": "l2-cloze-004",
+        "bg": "Какво е това? Това е стол.",
+        "translit": "Kakvo e tova? Tova e stol.",
+        "en": "What is this? This is a chair.",
+        "prompt": "Какво ___ това? Това е стол.",
+        "answer": "е",
+        "notes": "The fixed question is Какво е това? The verb е means is; the answer repeats the identifying pattern Това е + noun.",
+        "stage": "lesson-2-identifying-classroom-objects"
+      }
+    ],
+    "correction": [
+      {
+        "id": "l2-corr-001",
+        "bg": "Тя е сервитьорка.",
+        "translit": "Tya e servityorka.",
+        "en": "She is a waitress.",
+        "prompt": "Тя е сервитьор.",
+        "answer": "Тя е сервитьорка.",
+        "notes": "The subject is Тя (she), so use the feminine profession form сервитьорка. сервитьор is the masculine form used with Той.",
+        "stage": "lesson-2-professions-and-gender"
+      },
+      {
+        "id": "l2-corr-002",
+        "bg": "Той обича торта.",
+        "translit": "Toy obicha torta.",
+        "en": "He likes cake.",
+        "prompt": "Той обичам торта.",
+        "answer": "Той обича торта.",
+        "notes": "обичам is first-person singular (I like), whereas той requires the third-person singular form обича. The subject and verb ending must agree.",
+        "stage": "lesson-2-preferences-and-verb-conjugation"
+      },
+      {
+        "id": "l2-corr-003",
+        "bg": "Това е химикалка. Тя е на масата.",
+        "translit": "Tova e himikalka. Tya e na masata.",
+        "en": "This is a pen. It's on the table.",
+        "prompt": "Това е химикалка. Той е на масата.",
+        "answer": "Това е химикалка. Тя е на масата.",
+        "notes": "химикалка is a feminine noun, so the pronoun referring to it is тя, not той. Bulgarian uses grammatical gender for objects as well as people.",
+        "stage": "lesson-2-identifying-classroom-objects"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "l2-dialogue-001",
+        "bg": "А: Какъв е номерът ти? Б: Номерът ми е 0876 99 22 91. А: Може ли пак? Б: Разбира се! 0876 99 22 91.",
+        "translit": "A: Kakav e nomerat ti? B: Nomerat mi e 0876 99 22 91. A: Mozhe li pak? B: Razbira se! 0876 99 22 91.",
+        "en": "A: What's your number? B: My number is 0876 99 22 91. A: Could you say that again? B: Of course! 0876 99 22 91.",
+        "prompt": "A: What's your number? B: My number is 0876 99 22 91. A: Could you say that again? B: Of course! 0876 99 22 91.",
+        "answer": "А: Какъв е номерът ти? Б: Номерът ми е 0876 99 22 91. А: Може ли пак? Б: Разбира се! 0876 99 22 91.",
+        "notes": "Какъв е номерът ти? asks one person informally for their number. Номерът ми is my number; Може ли пак? asks for repetition. Разбира се means of course and appears in the lesson's phone-number listening script. Read the number digit by digit.",
+        "stage": "lesson-2-phone-numbers-and-clarification"
+      },
+      {
+        "id": "l2-dialogue-002",
+        "bg": "А: Какво е това? Б: Това е учебник. А: А това? Б: Това е тетрадка.",
+        "translit": "A: Kakvo e tova? B: Tova e uchebnik. A: A tova? B: Tova e tetradka.",
+        "en": "A: What's this? B: It's a textbook. A: And this one? B: It's a notebook.",
+        "prompt": "A: What's this? B: It's a textbook. A: And this one? B: It's a notebook.",
+        "answer": "А: Какво е това? Б: Това е учебник. А: А това? Б: Това е тетрадка.",
+        "notes": "Какво е това? asks someone to identify an object. А това? is a natural shortened follow-up meaning And this one? учебник is masculine; тетрадка is feminine.",
+        "stage": "lesson-2-classroom-objects"
+      }
+    ],
+    "translation_cloze": [
+      {
+        "id": "l2-tcloze-001",
+        "bg": "Предпочитам сандвич пред паста.",
+        "translit": "Predpochitam sandvich pred pasta.",
+        "en": "I prefer a sandwich to pasta.",
+        "prompt": "I prefer a sandwich to pasta.\n___ сандвич пред паста.",
+        "answer": "Предпочитам",
+        "notes": "The lesson's preference pattern is предпочитам X пред Y. Put the preferred item after предпочитам and the alternative after пред.",
+        "stage": "lesson-2-preferences"
+      },
+      {
+        "id": "l2-tcloze-002",
+        "bg": "Имам въпрос.",
+        "translit": "Imam vapros.",
+        "en": "I have a question.",
+        "prompt": "I have a question.\nИмам ___.",
+        "answer": "въпрос",
+        "notes": "въпрос means question and is masculine. The complete classroom phrase is Имам въпрос.",
+        "stage": "lesson-2-classroom-communication"
+      },
+      {
+        "id": "l2-tcloze-003",
+        "bg": "Тя не обича торта.",
+        "translit": "Tya ne obicha torta.",
+        "en": "She doesn't like cake.",
+        "prompt": "She doesn't like cake.\nТя не ___ торта.",
+        "answer": "обича",
+        "notes": "With тя, use the third-person singular form обича. Place не immediately before the verb for the negative form не обича.",
+        "stage": "lesson-2-preferences-and-verb-conjugation"
+      },
+      {
+        "id": "l2-tcloze-004",
+        "bg": "Не знам.",
+        "translit": "Ne znam.",
+        "en": "I don't know.",
+        "prompt": "I don't know.\nНе ___.",
+        "answer": "знам",
+        "notes": "знам means I know; не before the verb makes it negative. Не знам is one of the short classroom expressions in the lesson.",
+        "stage": "lesson-2-classroom-communication"
+      }
+    ]
+  },
+  "design_notes": [
+    "This is the second lesson batch, reviewed against the revised Lesson 1 JSON. Familiar material such as greetings, the first-person forms обичам and имам, and кафе/чай is reused in context rather than reintroduced as new vocabulary.",
+    "The batch covers the Lesson 2 objectives: introducing other people, using той/тя/то, counting from zero to ten, asking for and giving a telephone number, identifying classroom objects, asking for clarification, and expressing preferences.",
+    "Vocabulary groupings were revised to keep each entry to one coherent learning unit. Classroom objects are divided into masculine and feminine groups; the number sequence is divided into two manageable consecutive chunks; drinks and food are separated; and Имам въпрос and Не знам are separate expressions because they serve different communicative functions.",
+    "The two classroom-object entries group three nouns each by grammatical gender, making gender the shared learning point rather than presenting six unrelated items on one card. The number entries are two parts of the single counting sequence from zero to ten.",
+    "The food and drink vocabulary is separated into two small semantic groups. The food items are a four-word set; they are introduced here and should be treated as revision rather than new vocabulary if they recur in later lessons.",
+    "The обичам entry focuses only on the new forms обичаш and обича, plus the yes/no question pattern with ли. The first-person form обичам was introduced in Lesson 1 and is not duplicated here as a separate vocabulary target.",
+    "The question-and-answer expressions Какъв е номерът ти? / Номерът ми е ... / Моят номер е ... remain grouped because they form one practical exchange. Може ли пак? and Повторете, моля! remain grouped as two related ways to request repetition, with their register difference explained.",
+    "Profession vocabulary is grouped only when the forms are masculine and feminine versions of the same occupation: сервитьор / сервитьорка. Адвокат and актриса remain separate entries because they are different lexical items, not one grammatical paradigm.",
+    "The cloze exercise for обичам explicitly identifies the verb being tested. This prevents other semantically plausible verbs from also completing the sentence. The third-person form обича is tested separately in translation_cloze.",
+    "Practice IDs and all existing practice content have been retained except for the revised l2-cloze-002 prompt, which now tests обичаш and ли in a clearly cued context. IDs follow the l2 prefix and remain unique within the supplied lesson batches.",
+    "Transliteration follows the Lesson 1 convention: ж = zh, ч = ch, ш = sh, щ = sht, ц = ts, я = ya, ю = yu, й = y and ъ = a. Stress marks are omitted."
+  ]
+}

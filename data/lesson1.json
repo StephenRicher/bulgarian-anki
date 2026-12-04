@@ -1,0 +1,314 @@
+{
+  "schema_version": 3,
+  "description": "Edno School Level 1, Lesson 1: greetings, informal introductions, asking about name, origin and work, expressing preferences, and talking about siblings.",
+  "vocabulary": [
+    {
+      "bg": "Здравей! / Здрасти!",
+      "translit": "Zdravey! / Zdrasti!",
+      "en": "Hello! / Hi! (informal)",
+      "bg_sentence": "Здрасти, аз съм Мая.",
+      "en_sentence": "Hi, I'm Maya.",
+      "notes": "Both are informal greetings for one person. Здрасти is also used informally when greeting a group.",
+      "topic": "greetings"
+    },
+    {
+      "bg": "Здравейте!",
+      "translit": "Zdraveyte!",
+      "en": "Hello! (formal to one person or when addressing a group)",
+      "bg_sentence": "Здравейте! Аз съм Анна.",
+      "en_sentence": "Hello! I'm Anna.",
+      "notes": "Use this polite form when addressing one person formally, or the plural form when greeting several people.",
+      "topic": "greetings-and-register"
+    },
+    {
+      "bg": "Добро утро! / Добър ден! / Добър вечер!",
+      "translit": "Dobro utro! / Dobar den! / Dobar vecher!",
+      "en": "Good morning! / Good day! or Good afternoon! / Good evening!",
+      "bg_sentence": "Добър ден! Аз съм Ива.",
+      "en_sentence": "Good afternoon! I'm Iva.",
+      "notes": "These time-of-day greetings are suitable regardless of whether the situation is formal or informal. Learn each expression as a fixed greeting.",
+      "topic": "greetings"
+    },
+    {
+      "bg": "Довиждане! / До скоро! / Чао!",
+      "translit": "Dovizhdane! / Do skoro! / Chao!",
+      "en": "Goodbye! / See you soon! / Bye!",
+      "bg_sentence": "Чао! До скоро!",
+      "en_sentence": "Bye! See you soon!",
+      "notes": "Довиждане is a neutral or polite way to say goodbye. До скоро and Чао are more informal and conversational.",
+      "topic": "farewells"
+    },
+    {
+      "bg": "Приятно ми е!",
+      "translit": "Priyatno mi e!",
+      "en": "Nice to meet you!",
+      "bg_sentence": "Аз съм Николай. Приятно ми е!",
+      "en_sentence": "I'm Nikolay. Nice to meet you!",
+      "notes": "A standard expression used when meeting someone for the first time.",
+      "topic": "introductions"
+    },
+    {
+      "bg": "Лека вечер! / Лека нощ! / Хубав ден!",
+      "translit": "Leka vecher! / Leka nosht! / Hubav den!",
+      "en": "Have a nice evening! / Good night! / Have a good day!",
+      "bg_sentence": "Лека нощ!",
+      "en_sentence": "Good night!",
+      "notes": "Лека нощ is said when someone is going to sleep. Лека вечер wishes someone a pleasant evening; Хубав ден wishes someone a good day.",
+      "topic": "farewells-and-well-wishes"
+    },
+    {
+      "bg": "Как се казваш?",
+      "translit": "Kak se kazvash?",
+      "en": "What's your name? (informal)",
+      "bg_sentence": "Здравей! Как се казваш?",
+      "en_sentence": "Hi! What's your name?",
+      "notes": "An informal question addressed to one person. The lesson's model answer is Аз съм + name.",
+      "topic": "introductions"
+    },
+    {
+      "bg": "Откъде си?",
+      "translit": "Otkade si?",
+      "en": "Where are you from? (informal)",
+      "bg_sentence": "Аз съм от Англия. Откъде си?",
+      "en_sentence": "I'm from England. Where are you from?",
+      "notes": "Откъде means 'from where'. си is the second-person singular form of съм (to be). The question is informal.",
+      "topic": "introductions"
+    },
+    {
+      "bg": "Какво работиш?",
+      "translit": "Kakvo rabotish?",
+      "en": "What do you do for work? (informal)",
+      "bg_sentence": "Аз съм фотограф. Какво работиш?",
+      "en_sentence": "I'm a photographer. What do you do for work?",
+      "notes": "An informal question about someone's occupation. работиш is the second-person singular form of работя (to work).",
+      "topic": "introductions-and-professions"
+    },
+    {
+      "bg": "А ти?",
+      "translit": "A ti?",
+      "en": "And you?",
+      "bg_sentence": "Аз съм студент. А ти?",
+      "en_sentence": "I'm a student. And you?",
+      "notes": "A short, natural way to return a question or invite the other person to give the same information.",
+      "topic": "conversation-tools"
+    },
+    {
+      "bg": "Обичам / Не обичам",
+      "translit": "Obicham / Ne obicham",
+      "en": "I like / I don't like",
+      "bg_sentence": "Обичам кафе, но не обичам чай.",
+      "en_sentence": "I like coffee, but I don't like tea.",
+      "notes": "обичам is first-person singular. Negation is formed by placing не before the verb. The first-person plural forms are обичаме and не обичаме.",
+      "topic": "preferences"
+    },
+    {
+      "bg": "Имам / Нямам",
+      "translit": "Imam / Nyamam",
+      "en": "I have / I don't have",
+      "bg_sentence": "Нямам брат.",
+      "en_sentence": "I don't have a brother.",
+      "notes": "имам and нямам are first-person singular forms. The first-person plural forms shown in the lesson are имаме and нямаме.",
+      "topic": "family-and-possession"
+    },
+    {
+      "bg": "Брат / сестра",
+      "translit": "Brat / sestra",
+      "en": "Brother / sister",
+      "bg_sentence": "Имам брат и сестра.",
+      "en_sentence": "I have a brother and a sister.",
+      "notes": "брат is masculine; сестра is feminine. The lesson practises these nouns in the singular when talking about whether someone has a brother or sister.",
+      "topic": "family"
+    },
+    {
+      "bg": "Кафе / чай",
+      "translit": "Kafe / chai",
+      "en": "Coffee / tea",
+      "bg_sentence": "Кафе или чай?",
+      "en_sentence": "Coffee or tea?",
+      "notes": "или means 'or'. кафе is a neuter noun; чай is masculine.",
+      "topic": "preferences-and-drinks"
+    },
+    {
+      "bg": "Снимка",
+      "translit": "Snimka",
+      "en": "Photograph; photo",
+      "bg_sentence": "Имам снимка.",
+      "en_sentence": "I have a photo.",
+      "notes": "Feminine noun. Plural: снимки.",
+      "topic": "everyday-vocabulary"
+    },
+    {
+      "bg": "Благодаря!",
+      "translit": "Blagodarya!",
+      "en": "Thank you!",
+      "bg_sentence": "Благодаря! Лека вечер!",
+      "en_sentence": "Thank you! Have a nice evening!",
+      "notes": "A common expression for thanking someone.",
+      "topic": "courtesy-and-well-wishes"
+    }
+  ],
+  "practice": {
+    "comprehension": [
+      {
+        "id": "l1-comp-001",
+        "bg": "А: Лека вечер! Б: Благодаря!",
+        "translit": "A: Leka vecher! B: Blagodarya!",
+        "en": "A: Have a nice evening! B: Thank you!",
+        "notes": "Лека вечер is a well-wish. Благодаря is a polite response meaning “thank you”.",
+        "stage": "lesson-1-well-wishes-and-courtesy"
+      },
+      {
+        "id": "l1-comp-002",
+        "bg": "Имам брат и сестра.",
+        "translit": "Imam brat i sestra.",
+        "en": "I have a brother and a sister.",
+        "notes": "имам is the first-person singular form of the verb meaning “to have”. брат is masculine and сестра is feminine.",
+        "stage": "lesson-1-family-and-possession"
+      },
+      {
+        "id": "l1-comp-003",
+        "bg": "Аз съм фотограф. А ти какво работиш?",
+        "translit": "Az sam fotograf. A ti kakvo rabotish?",
+        "en": "I'm a photographer. And what do you do for work?",
+        "notes": "Аз съм introduces a name, origin or profession. Какво работиш? is the informal singular question about someone's work.",
+        "stage": "lesson-1-introductions-and-professions"
+      }
+    ],
+    "production": [
+      {
+        "id": "l1-prod-001",
+        "bg": "Аз съм Мартин. Аз съм софтуерен инженер.",
+        "translit": "Az sam Martin. Az sam softueren inzhener.",
+        "en": "Introduce yourself to a new classmate. Give your name and say that you are a software engineer.",
+        "notes": "Use Аз съм + name and Аз съм + profession. Replace the name and profession to make the answer your own. софтуерен is masculine singular and agrees with инженер.",
+        "stage": "lesson-1-introductions-and-professions"
+      },
+      {
+        "id": "l1-prod-002",
+        "bg": "Как се казваш?",
+        "translit": "Kak se kazvash?",
+        "en": "Ask one person informally what their name is.",
+        "notes": "This question is addressed to one person informally. A simple model answer is Аз съм + name.",
+        "stage": "lesson-1-introductions"
+      },
+      {
+        "id": "l1-prod-003",
+        "bg": "Довиждане!",
+        "translit": "Dovizhdane!",
+        "en": "Say goodbye politely to a teacher or someone you do not know well.",
+        "notes": "Довиждане is a neutral and polite farewell. It is more suitable than the informal Чао in a formal situation.",
+        "stage": "lesson-1-farewells-and-register"
+      }
+    ],
+    "cloze": [
+      {
+        "id": "l1-cloze-001",
+        "bg": "Сутрин казвам: „Добро утро!“",
+        "translit": "Sutrin kazvam: ‘Dobro utro!’",
+        "en": "In the morning I say: ‘Good morning!’",
+        "prompt": "Сутрин казвам: „Добро ___!“",
+        "answer": "утро",
+        "notes": "утро is a neuter noun, so the adjective takes the neuter form добро. The time clue сутрин identifies the morning greeting.",
+        "stage": "lesson-1-greetings"
+      },
+      {
+        "id": "l1-cloze-002",
+        "bg": "Аз съм от Англия. А ти откъде си?",
+        "translit": "Az sam ot Angliya. A ti otkade si?",
+        "en": "I'm from England. And where are you from?",
+        "prompt": "Аз съм от Англия. А ти откъде ___?",
+        "answer": "си",
+        "notes": "си is the second-person singular form of съм (to be). The explicit pronoun ти confirms that the question is addressed informally to one person.",
+        "stage": "lesson-1-introductions"
+      },
+      {
+        "id": "l1-cloze-003",
+        "bg": "Ние обичаме чай, но не обичаме кафе.",
+        "translit": "Nie obichame chai, no ne obichame kafe.",
+        "en": "We like tea, but we don't like coffee.",
+        "prompt": "Глаголът е „обичам“: Ние ___ чай, но не ___ кафе.",
+        "answer": "обичаме; обичаме",
+        "notes": "The cue specifies the verb обичам, so both gaps require its first-person plural form обичаме. The second gap shows negation: не comes immediately before the verb. Without the verb cue, another verb such as пием could also make a grammatical sentence.",
+        "stage": "lesson-1-preferences-and-plural-forms"
+      }
+    ],
+    "correction": [
+      {
+        "id": "l1-corr-001",
+        "bg": "Добър ден!",
+        "translit": "Dobar den!",
+        "en": "Good afternoon! / Good day!",
+        "prompt": "Добро ден!",
+        "answer": "Добър ден!",
+        "notes": "ден is masculine, so the greeting uses the masculine form добър. Добро is neuter and is used in Добро утро, because утро is neuter.",
+        "stage": "lesson-1-greetings-and-agreement"
+      },
+      {
+        "id": "l1-corr-002",
+        "bg": "Аз имам сестра.",
+        "translit": "Az imam sestra.",
+        "en": "I have a sister.",
+        "prompt": "Аз имаме сестра.",
+        "answer": "Аз имам сестра.",
+        "notes": "The subject Аз is first-person singular, so the verb must be имам. имаме is the first-person plural form used with Ние (we).",
+        "stage": "lesson-1-family-and-verb-forms"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "l1-dialogue-001",
+        "bg": "А: Кафе или чай? Б: Обичам чай. А ти? А: Аз обичам кафе. Б: До скоро!",
+        "translit": "A: Kafe ili chai? B: Obicham chai. A ti? A: Az obicham kafe. B: Do skoro!",
+        "en": "A: Coffee or tea? B: I like tea. And you? A: I like coffee. B: See you soon!",
+        "prompt": "A: Coffee or tea? B: I like tea. And you? A: I like coffee. B: See you soon!",
+        "answer": "А: Кафе или чай? Б: Обичам чай. А ти? А: Аз обичам кафе. Б: До скоро!",
+        "notes": "или means 'or'. Обичам is first-person singular. А ти? passes the question back to the other speaker. До скоро is an informal farewell.",
+        "stage": "lesson-1-preferences-and-conversation"
+      }
+    ],
+    "translation_cloze": [
+      {
+        "id": "l1-tcloze-001",
+        "bg": "Нямам брат, но имам сестра.",
+        "translit": "Nyamam brat, no imam sestra.",
+        "en": "I don't have a brother, but I have a sister.",
+        "prompt": "I don't have a brother, but I have a sister.\nНямам ___, но имам сестра.",
+        "answer": "брат",
+        "notes": "брат means 'brother'. Нямам is the first-person singular negative form of имам. The English cue fixes the missing family word unambiguously.",
+        "stage": "lesson-1-family-and-possession"
+      },
+      {
+        "id": "l1-tcloze-002",
+        "bg": "Лека нощ!",
+        "translit": "Leka nosht!",
+        "en": "Good night! (said before going to sleep)",
+        "prompt": "Good night! (said before going to sleep)\nЛека ___!",
+        "answer": "нощ",
+        "notes": "нощ means 'night'. The fixed expression is Лека нощ!, used when someone is going to bed. The adjective лека has the feminine form.",
+        "stage": "lesson-1-greetings-and-well-wishes"
+      },
+      {
+        "id": "l1-tcloze-003",
+        "bg": "Хубав ден!",
+        "translit": "Hubav den!",
+        "en": "Have a good day!",
+        "prompt": "Have a good day!\nХубав ___!",
+        "answer": "ден",
+        "notes": "ден means “day”. The adjective takes the masculine form хубав to agree with masculine ден.",
+        "stage": "lesson-1-well-wishes-and-agreement"
+      }
+    ]
+  },
+  "design_notes": [
+    "This is the first lesson batch, so no prior JSON files or existing practice IDs were available for comparison. The lesson material establishes the starting foundation for later cumulative batches.",
+    "The new material focuses on greetings and register, informal first meetings, asking about name, origin and occupation, simple preferences, and saying whether someone has siblings. The final-page courtesy expression Благодаря is included alongside the new words on the preceding page.",
+    "Time-of-day greetings, informal greetings, and farewells are grouped into compact thematic vocabulary entries to keep the initial vocabulary list proportionate to the lesson. The complete forms are practised in context.",
+    "The source lesson teaches informal question forms such as Как се казваш?, Откъде си? and Какво работиш?. Formal question conjugations have not been added because they are not taught in this lesson.",
+    "First-person singular and plural forms shown in the lesson are contrasted in examples and practice: обичам / обичаме and имам / имаме, including negative forms.",
+    "The lesson lists several occupations. Practice uses accessible examples such as фотограф, студентка and софтуерен инженер; more specialised job titles are left for later batches to avoid overloading the first set.",
+    "Transliteration uses a consistent plain Latin convention: ж = zh, ч = ch, ш = sh, щ = sht, ц = ts, я = ya, ю = yu, й = y and ъ = a. Stress marks are omitted.",
+    "Practice entries use stable lesson-specific IDs because no existing naming convention was supplied. All Bulgarian reference answers are complete; only cloze prompts contain gaps.",
+    "Review against the revised card-granularity guidance: grouped vocabulary entries were retained where the items form one clear communicative set or contrast (greeting variants, farewells, well-wishes, positive/negative forms of one verb, and paired family nouns). No entry combines separate verb paradigms. The plural forms братя and сестри were removed from the family vocabulary note because they are not required for this lesson.",
+    "The cloze for обичаме now explicitly identifies обичам as the target verb. The original sentence could also naturally take another verb such as пием, so the added cue makes the intended answer independently inferable."
+  ]
+}

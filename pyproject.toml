@@ -26,6 +26,7 @@ genanki = "^0.13.1"
 [tool.poetry.group.dev.dependencies]
 ruff = "^0.14.0"
 pytest = "^9.0.0"
+mypy = "^2.4.1"
 
 [tool.ruff]
 line-length = 120

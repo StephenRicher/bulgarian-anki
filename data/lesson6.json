@@ -1,0 +1,270 @@
+{
+  "schema_version": 3,
+  "description": "Edno School Level 1, Lesson 6: cumulative review of informal introductions, presenting people, personal information, numbers, one-item gender agreement, preferences, and prices.",
+  "vocabulary": [
+    {
+      "bg": "Италия / Китай / Австралия",
+      "translit": "Italiya / Kitay / Avstraliya",
+      "en": "Italy / China / Australia",
+      "bg_sentence": "Таня е от САЩ, а Атанас е от Австралия.",
+      "en_sentence": "Tanya is from the USA, and Atanas is from Australia.",
+      "notes": "Country names used in the Lesson 6 identity table. Use от before a country to say where someone is from. САЩ is separated into its own country-nationality pair because the lesson also introduces американец.",
+      "topic": "identity-countries"
+    },
+    {
+      "bg": "САЩ / американец",
+      "translit": "SASht / amerikanets",
+      "en": "The USA / American man; American (masculine nationality)",
+      "bg_sentence": "Саймън е американец.",
+      "en_sentence": "Simon is American.",
+      "notes": "САЩ is the abbreviation for Съединени американски щати (the United States of America). Американец is the masculine nationality noun used in the Lesson 6 review. Use от САЩ to say that someone is from the USA.",
+      "topic": "usa-and-nationality"
+    },
+    {
+      "bg": "Бургас / Банско / Русе",
+      "translit": "Burgas / Bansko / Ruse",
+      "en": "Burgas / Bansko / Ruse",
+      "bg_sentence": "Джеймс живее в Бургас, а Таня живее в Банско.",
+      "en_sentence": "James lives in Burgas, and Tanya lives in Bansko.",
+      "notes": "Place names used as possible addresses or places of residence in the Lesson 6 identity activity. Use в before these city and town names to say where someone lives.",
+      "topic": "cities-and-residence"
+    },
+    {
+      "bg": "Актьор",
+      "translit": "Aktyor",
+      "en": "Actor",
+      "bg_sentence": "Джеймс е актьор.",
+      "en_sentence": "James is an actor.",
+      "notes": "Актьор is a masculine profession noun. As in the earlier profession examples, no indefinite article is used after съм/е.",
+      "topic": "professions"
+    },
+    {
+      "bg": "Певец / певица",
+      "translit": "Pevets / pevitsa",
+      "en": "Male singer / female singer",
+      "bg_sentence": "Таня е певица.",
+      "en_sentence": "Tanya is a singer.",
+      "notes": "Певец is the masculine form and певица is the feminine form of the same profession. The pair is kept together to show the gender contrast.",
+      "topic": "professions"
+    },
+    {
+      "bg": "Американец",
+      "translit": "Amerikanets",
+      "en": "American man; American (masculine nationality)",
+      "bg_sentence": "Саймън е американец.",
+      "en_sentence": "Simon is American.",
+      "notes": "Masculine nationality noun, used in the Lesson 6 verb review. The country is САЩ (the USA).",
+      "topic": "nationalities"
+    },
+    {
+      "bg": "Плюс / минус",
+      "translit": "Plyus / minus",
+      "en": "Plus / minus",
+      "bg_sentence": "Двайсет минус девет = единайсет.",
+      "en_sentence": "Twenty minus nine equals eleven.",
+      "notes": "The arithmetic operators are read as плюс (plus) and минус (minus). The review worksheet uses them to practise recognising and saying numbers from 0 to 100.",
+      "topic": "numbers-and-arithmetic"
+    }
+  ],
+  "practice": {
+    "comprehension": [
+      {
+        "id": "l6-comp-001",
+        "bg": "Това е Атанас. Той е от Австралия. Живее в Русе. На петдесет и две години е. Говори френски. Той е лекар.",
+        "translit": "Tova e Atanas. Toy e ot Avstraliya. Zhivee v Ruse. Na petdeset i dve godini e. Govori frenski. Toy e lekar.",
+        "en": "This is Atanas. He is from Australia. He lives in Ruse. He is fifty-two years old. He speaks French. He is a doctor.",
+        "notes": "This profile follows one row of the Lesson 6 identity table. Notice the changes in subject: Той е for a masculine person, Живее for where he lives, and Говори for the language he speaks. The age pattern is на + number + години.",
+        "stage": "lesson-6-integrated-personal-information"
+      },
+      {
+        "id": "l6-comp-002",
+        "bg": "На масата има едно капучино, една вода, един сандвич, една супа и една салата. Мария обича салата и сандвичи, но не обича супа.",
+        "translit": "Na masata ima edno kapuchino, edna voda, edin sandvich, edna supa i edna salata. Mariya obicha salata i sandvichi, no ne obicha supa.",
+        "en": "There is a cappuccino, a bottle of water, a sandwich, a soup and a salad on the table. Maria likes salad and sandwiches, but she doesn't like soup.",
+        "notes": "The first sentence revises На масата има (There is/are on the table) and the gender forms едно, една and един. In the second sentence обича is the third-person singular form used with Мария; не comes immediately before the verb in the negative clause.",
+        "stage": "lesson-6-food-objects-and-preferences"
+      },
+      {
+        "id": "l6-comp-003",
+        "bg": "Саймън е американец. Ирина и Игор са от Русия. Те са руснаци.",
+        "translit": "Sayman e amerikanets. Irina i Igor sa ot Rusiya. Te sa rusnatsi.",
+        "en": "Simon is American. Irina and Igor are from Russia. They are Russian.",
+        "notes": "The text contrasts a singular nationality noun (американец) with a plural nationality noun (руснаци). Ирина и Игор is a plural subject, so the verb form is са.",
+        "stage": "lesson-6-nationalities-and-plural-agreement"
+      }
+    ],
+    "production": [
+      {
+        "id": "l6-prod-001",
+        "bg": "Това е Джеймс. Той е от Гърция. Живее в Бургас. На двайсет години е. Говори немски. Той е актьор.",
+        "translit": "Tova e Dzheyms. Toy e ot Gartsiya. Zhivee v Burgas. Na dvayset godini e. Govori nemski. Toy e aktyor.",
+        "en": "Introduce James. Say that he is from Greece, lives in Burgas, is twenty years old, speaks German and is an actor.",
+        "notes": "Build a short profile by combining familiar patterns: Това е + name; той е от + country; живее в + place; на + number + години е; говори + language; е + profession. The profession follows е without an indefinite article.",
+        "stage": "lesson-6-presenting-a-person"
+      },
+      {
+        "id": "l6-prod-002",
+        "bg": "Как се казваш? Откъде си? Къде живееш? Какви езици говориш? На колко години си? Какво работиш? Какъв е номерът ти? Какво обичаш?",
+        "translit": "Kak se kazvash? Otkade si? Kade zhiveesh? Kakvi ezitsi govorish? Na kolko godini si? Kakvo rabotish? Kakav e nomerat ti? Kakvo obichash?",
+        "en": "Interview a new acquaintance informally. Ask, in order, their name, where they are from, where they live, which languages they speak, how old they are, what they do for work, their phone number and what they like.",
+        "notes": "This combines the eight question prompts from the Lesson 6 review worksheet. Notice the different question words: как (how), откъде (from where), къде (where), какви (what/which before a plural noun), на колко (how many/how old), какво (what) and какъв (masculine what).",
+        "stage": "lesson-6-integrated-question-formation"
+      },
+      {
+        "id": "l6-prod-003",
+        "bg": "Осем плюс три = единайсет. Шейсет минус седем = петдесет и три.",
+        "translit": "Osem plyus tri = edinayset. Sheyset minus sedem = petdeset i tri.",
+        "en": "Write the results of 8 + 3 and 60 - 7 in Bulgarian words.",
+        "notes": "The calculations are from the Lesson 6 number review. For numbers from 21 to 99 that contain units, join the tens and units with и. The source lesson notes that both long and short forms of numbers from 11 to 99 are correct; the examples here use common spoken short forms where appropriate.",
+        "stage": "lesson-6-number-review"
+      }
+    ],
+    "cloze": [
+      {
+        "id": "l6-cloze-001",
+        "bg": "Мария е от Италия, а Петър е от Гърция.",
+        "translit": "Mariya e ot Italiya, a Petar e ot Gartsiya.",
+        "prompt": "Мария ___ от Италия, а Петър ___ от Гърция.",
+        "answer": "е; е",
+        "en": "Maria is from Italy, and Peter is from Greece.",
+        "notes": "Both subjects are singular, so use е, the third-person singular form of съм. The names and countries come from the Lesson 6 identity table.",
+        "stage": "lesson-6-singular-forms-of-to-be"
+      },
+      {
+        "id": "l6-cloze-002",
+        "bg": "Вие българи ли сте?",
+        "translit": "Vie balgari li ste?",
+        "prompt": "Вие българи ли ___?",
+        "answer": "сте",
+        "en": "Are you Bulgarian? (formal or plural)",
+        "notes": "Вие takes сте, the second-person plural form of съм. Вие is used both when addressing several people and when addressing one person politely.",
+        "stage": "lesson-6-formal-and-plural-agreement"
+      },
+      {
+        "id": "l6-cloze-003",
+        "bg": "Двайсет и девет минус осем = двайсет и едно.",
+        "translit": "Dvayset i devet minus osem = dvayset i edno.",
+        "prompt": "Двайсет и девет минус осем = ___.",
+        "answer": "двайсет и едно",
+        "en": "Twenty-nine minus eight equals twenty-one.",
+        "notes": "29 - 8 = 21. The result is said двайсет и едно. Use и between the tens and units in a compound number.",
+        "stage": "lesson-6-arithmetic-and-numbers"
+      },
+      {
+        "id": "l6-cloze-004",
+        "bg": "39 = трийсет и девет.",
+        "translit": "39 = triyset i devet.",
+        "prompt": "39 = трийсет ___ девет.",
+        "answer": "и",
+        "en": "Thirty-nine.",
+        "notes": "The lesson explicitly emphasises that numbers such as 31, 45 and 68 use и between the tens and units: трийсет и едно, четиридесет и пет, шейсет и осем.",
+        "stage": "lesson-6-compound-numbers"
+      },
+      {
+        "id": "l6-cloze-005",
+        "bg": "Десет минус шест = четири.",
+        "translit": "Deset minus shest = chetiri.",
+        "prompt": "Десет ___ шест = четири.",
+        "answer": "минус",
+        "en": "Ten minus six equals four.",
+        "notes": "The minus sign is read минус. The completed calculation is 10 - 6 = 4.",
+        "stage": "lesson-6-arithmetic-vocabulary"
+      }
+    ],
+    "correction": [
+      {
+        "id": "l6-corr-001",
+        "bg": "Аз не съм лекар.",
+        "translit": "Az ne sam lekar.",
+        "prompt": "Аз не е лекар.",
+        "answer": "Аз не съм лекар.",
+        "en": "I am not a doctor.",
+        "notes": "Аз is first-person singular and requires съм, not е. Keep не immediately before the verb to make the sentence negative.",
+        "stage": "lesson-6-singular-forms-and-negation"
+      },
+      {
+        "id": "l6-corr-002",
+        "bg": "Тя актриса ли е?",
+        "translit": "Tya aktrisa li e?",
+        "prompt": "Тя актриса ли са?",
+        "answer": "Тя актриса ли е?",
+        "en": "Is she an actress?",
+        "notes": "Тя is third-person singular, so use е. Са is the third-person plural form used with те or a plural subject. The question particle ли follows the focused phrase актриса.",
+        "stage": "lesson-6-singular-forms-of-to-be"
+      },
+      {
+        "id": "l6-corr-003",
+        "bg": "Иван и Мария са колеги. Те са от Италия.",
+        "translit": "Ivan i Mariya sa kolegi. Te sa ot Italiya.",
+        "prompt": "Иван и Мария са колеги. Те е от Италия.",
+        "answer": "Иван и Мария са колеги. Те са от Италия.",
+        "en": "Ivan and Maria are colleagues. They are from Italy.",
+        "notes": "The second sentence has a plural subject, те, so the verb must be са. Е is the singular form used with той, тя or то.",
+        "stage": "lesson-6-plural-forms-of-to-be"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "l6-dialogue-001",
+        "bg": "А: Добър ден! Колко струва едно кафе?\nБ: Едно кафе струва едно евро и петдесет и два цента.\nА: А една вода?\nБ: Една вода струва петдесет и девет цента.\nА: С карта или в брой?\nБ: С карта, моля.",
+        "translit": "A: Dobar den! Kolko struva edno kafe?\nB: Edno kafe struva edno evro i petdeset i dva tsenta.\nA: A edna voda?\nB: Edna voda struva petdeset i devet tsenta.\nA: S karta ili v broy?\nB: S karta, molya.",
+        "en": "A: Good afternoon! How much does a coffee cost?\nB: A coffee costs one euro and fifty-two cents.\nA: And a bottle of water?\nB: A bottle of water costs fifty-nine cents.\nA: By card or in cash?\nB: By card, please.",
+        "prompt": "A: Good afternoon! How much does a coffee cost?\nB: A coffee costs one euro and fifty-two cents.\nA: And a bottle of water?\nB: A bottle of water costs fifty-nine cents.\nA: By card or in cash?\nB: By card, please.",
+        "answer": "А: Добър ден! Колко струва едно кафе?\nБ: Едно кафе струва едно евро и петдесет и два цента.\nА: А една вода?\nБ: Една вода струва петдесет и девет цента.\nА: С карта или в брой?\nБ: С карта, моля.",
+        "notes": "This dialogue combines the price and payment language from earlier lessons with the prices on the Lesson 6 supplementary review sheet. Use едно with the neuter noun кафе and една with the feminine noun вода. С карта means by card; в брой means in cash.",
+        "stage": "lesson-6-prices-and-payment"
+      }
+    ],
+    "translation_cloze": [
+      {
+        "id": "l6-tcloze-001",
+        "bg": "Джеймс е актьор. Той живее в Бургас.",
+        "translit": "Dzheyms e aktyor. Toy zhivee v Burgas.",
+        "prompt": "James is an actor. He lives in Burgas.\nДжеймс е ___. Той живее в Бургас.",
+        "answer": "актьор",
+        "en": "James is an actor. He lives in Burgas.",
+        "notes": "Актьор is the masculine noun for actor. Use е with the singular subject Джеймс/той. Бургас is one of the places in the identity table.",
+        "stage": "lesson-6-professions-and-places"
+      },
+      {
+        "id": "l6-tcloze-002",
+        "bg": "Таня е на четиридесет и пет години.",
+        "translit": "Tanya e na chetirideset i pet godini.",
+        "prompt": "Tanya is forty-five years old.\nТаня е на ___ години.",
+        "answer": "четиридесет и пет",
+        "en": "Tanya is forty-five years old.",
+        "notes": "Use на + number + години to state age. The number sheet allows both full and shortened pronunciations for numbers from 11 to 99; this card uses the full form shown in the written identity table.",
+        "stage": "lesson-6-age-and-numbers"
+      },
+      {
+        "id": "l6-tcloze-003",
+        "bg": "Един хамбургер струва осем евро и двайсет и два цента.",
+        "translit": "Edin hamburger struva osem evro i dvayset i dva tsenta.",
+        "prompt": "A hamburger costs eight euros and twenty-two cents.\n___ хамбургер струва осем евро и двайсет и два цента.",
+        "answer": "Един",
+        "en": "A hamburger costs eight euros and twenty-two cents.",
+        "notes": "Хамбургер is masculine, so use един. The price is taken from the Lesson 6 supplementary review worksheet.",
+        "stage": "lesson-6-gender-and-prices"
+      },
+      {
+        "id": "l6-tcloze-004",
+        "bg": "Една салата струва четири евро и деветдесет и осем цента.",
+        "translit": "Edna salata struva chetiri evro i devetdeset i osem tsenta.",
+        "prompt": "A salad costs four euros and ninety-eight cents.\n___ салата струва четири евро и деветдесет и осем цента.",
+        "answer": "Една",
+        "en": "A salad costs four euros and ninety-eight cents.",
+        "notes": "Салата is feminine, so use една. Евро remains unchanged after a number; цента is used for the cents in this price expression.",
+        "stage": "lesson-6-gender-and-prices"
+      }
+    ]
+  },
+  "design_notes": [
+    "Lesson 6 is explicitly a cumulative review of Lessons 1–5. The two supplied Lesson 6 PDFs were used: the main lesson slides and the supplementary review worksheet. The batch therefore prioritises integrated practice over adding a large amount of new vocabulary.",
+    "New vocabulary is limited to country and place names, professions and arithmetic words that appear in the Lesson 6 identity activity or review exercises. Previously introduced foods, drinks, objects, question forms, personal-information patterns and payment expressions are reused without duplicating their existing vocabulary entries.",
+    "Country names are grouped as a small lexical set, while САЩ / американец is kept together because the lesson supplies both the country abbreviation and its corresponding nationality. The profession card is split into актьор and the gender pair певец / певица.",
+    "The main practice coverage follows the Lesson 6 aims and self-assessment: introducing people informally, asking for personal information, presenting another person, recognising and saying numbers 0–100, using един/една/едно, describing preferences, and asking for prices.",
+    "The identity profiles use the names and information from the supplied table. They are recombined into new sentences and tasks rather than copied as a completed exercise. The question-sequence production card deliberately consolidates the eight question stems from the supplementary worksheet into one interview task.",
+    "Number practice follows the supplementary explanation: both long and short forms for numbers 11–99 are correct. Common spoken short forms such as единайсет, двайсет, трийсет and шейсет are used where appropriate, and и joins tens to units in compound numbers.",
+    "The English translation on l6-cloze-001 has been corrected to match the Bulgarian names Мария and Петър. All practice IDs use the lesson-specific l6- prefix and were checked against the existing Lesson 1–5 practice IDs. No existing practice card was copied verbatim; recurring question stems and grammar patterns are revisited because retrieval and integration are the stated purpose of this review lesson."
+  ]
+}
