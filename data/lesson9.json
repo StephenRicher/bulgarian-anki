@@ -1,0 +1,390 @@
+{
+  "schema_version": 3,
+  "description": "Edno School Level 1, Lesson 9: fruit and vegetables, plural forms, shopping at an open market, asking for quantities and prices, and market vocabulary. Reuses previously introduced banana vocabulary and familiar food, price and question structures.",
+  "vocabulary": [
+    {
+      "bg": "Ябълка",
+      "translit": "Yabalka",
+      "en": "Apple",
+      "bg_sentence": "Купувам един килограм ябълки.",
+      "en_sentence": "I am buying one kilogram of apples.",
+      "notes": "Feminine noun. The plural is ябълки: remove -а and add -и.",
+      "topic": "fruit-and-vegetables"
+    },
+    {
+      "bg": "Домат",
+      "translit": "Domat",
+      "en": "Tomato",
+      "bg_sentence": "Купувам домати за шопска салата.",
+      "en_sentence": "I am buying tomatoes for Shopska salad.",
+      "notes": "Masculine noun. The plural is домати, formed with -и.",
+      "topic": "fruit-and-vegetables"
+    },
+    {
+      "bg": "Лимон",
+      "translit": "Limon",
+      "en": "Lemon",
+      "bg_sentence": "Искам един килограм лимони.",
+      "en_sentence": "I want one kilogram of lemons.",
+      "notes": "Masculine noun. The plural is лимони, formed with -и.",
+      "topic": "fruit-and-vegetables"
+    },
+    {
+      "bg": "Картоф",
+      "translit": "Kartof",
+      "en": "Potato",
+      "bg_sentence": "Купувам картофи за кремсупа.",
+      "en_sentence": "I am buying potatoes for cream soup.",
+      "notes": "Masculine noun. The plural is картофи, formed with -и.",
+      "topic": "fruit-and-vegetables"
+    },
+    {
+      "bg": "Портокал",
+      "translit": "Portokal",
+      "en": "Orange",
+      "bg_sentence": "Обичам портокали.",
+      "en_sentence": "I like oranges.",
+      "notes": "Masculine noun. The plural is портокали, formed with -и.",
+      "topic": "fruit-and-vegetables"
+    },
+    {
+      "bg": "Чушка",
+      "translit": "Chushka",
+      "en": "Pepper",
+      "bg_sentence": "Купувам чушки и моркови за мусака.",
+      "en_sentence": "I am buying peppers and carrots for moussaka.",
+      "notes": "Feminine noun. The plural is чушки: remove -а and add -и.",
+      "topic": "fruit-and-vegetables"
+    },
+    {
+      "bg": "Морков",
+      "translit": "Morkov",
+      "en": "Carrot",
+      "bg_sentence": "Може ли един килограм моркови?",
+      "en_sentence": "Could I have one kilogram of carrots?",
+      "notes": "Masculine noun. The plural is моркови, formed with -и.",
+      "topic": "fruit-and-vegetables"
+    },
+    {
+      "bg": "Ягода",
+      "translit": "Yagoda",
+      "en": "Strawberry",
+      "bg_sentence": "Искам ягоди за плодова салата.",
+      "en_sentence": "I want strawberries for fruit salad.",
+      "notes": "Feminine noun. The plural is ягоди: remove -а and add -и.",
+      "topic": "fruit-and-vegetables"
+    },
+    {
+      "bg": "Краставица",
+      "translit": "Krastavitsa",
+      "en": "Cucumber",
+      "bg_sentence": "Купувам краставици за шопска салата.",
+      "en_sentence": "I am buying cucumbers for Shopska salad.",
+      "notes": "Feminine noun. The plural is краставици: remove -а and add -и.",
+      "topic": "fruit-and-vegetables"
+    },
+    {
+      "bg": "Плодове / зеленчуци",
+      "translit": "Plodove / zelenchutsi",
+      "en": "Fruits / vegetables",
+      "bg_sentence": "Купувам плодове и зеленчуци от пазара.",
+      "en_sentence": "I buy fruit and vegetables from the market.",
+      "notes": "Плодове is the plural of плод; зеленчуци is the plural of зеленчук. These are the two categories used to sort the lesson's food vocabulary.",
+      "topic": "fruit-and-vegetable-categories"
+    },
+    {
+      "bg": "Пазар / продавач",
+      "translit": "Pazar / prodavach",
+      "en": "Market / seller",
+      "bg_sentence": "Продавачът работи на пазара.",
+      "en_sentence": "The seller works at the market.",
+      "notes": "Пазар means market; продавач means seller. The lesson dialogue takes place at an open market.",
+      "topic": "market-shopping"
+    },
+    {
+      "bg": "Торбичка",
+      "translit": "Torbichka",
+      "en": "Small bag",
+      "bg_sentence": "Искате ли торбичка?",
+      "en_sentence": "Would you like a bag?",
+      "notes": "Feminine noun. In the market dialogue, the seller asks whether the customer wants a bag.",
+      "topic": "market-shopping"
+    },
+    {
+      "bg": "Хладилник",
+      "translit": "Hladilnik",
+      "en": "Fridge",
+      "bg_sentence": "Какво има в хладилника?",
+      "en_sentence": "What is there in the fridge?",
+      "notes": "Masculine noun. The listening activity uses a picture of a fridge and asks learners to complete a shopping list.",
+      "topic": "food-and-shopping"
+    },
+    {
+      "bg": "Заповядайте",
+      "translit": "Zapovyadayte",
+      "en": "Here you are / Please come in",
+      "bg_sentence": "Заповядайте! Сметката е шест евро и седемнайсет стотинки.",
+      "en_sentence": "Here you are! The total is six euros and seventeen cents.",
+      "notes": "A polite expression used by the seller when welcoming a customer or handing something over.",
+      "topic": "market-expressions"
+    },
+    {
+      "bg": "Това ли е всичко?",
+      "translit": "Tova li e vsichko?",
+      "en": "Is that everything?",
+      "bg_sentence": "Това ли е всичко?",
+      "en_sentence": "Is that everything?",
+      "notes": "A question used by the seller to check whether the customer wants anything else. Ли follows това to form the yes/no question.",
+      "topic": "market-expressions"
+    },
+    {
+      "bg": "Разбира се",
+      "translit": "Razbira se",
+      "en": "Of course",
+      "bg_sentence": "Разбира се! Искате ли торбичка?",
+      "en_sentence": "Of course! Would you like a bag?",
+      "notes": "A common affirmative expression used by the seller in the market dialogue.",
+      "topic": "market-expressions"
+    },
+    {
+      "bg": "Един килограм",
+      "translit": "Edin kilogram",
+      "en": "One kilogram",
+      "bg_sentence": "Може ли един килограм моркови?",
+      "en_sentence": "Could I have one kilogram of carrots?",
+      "notes": "The quantity expression is един килограм. The noun following килограм is plural in the lesson examples: килограм моркови, килограм ябълки.",
+      "topic": "quantities-and-prices"
+    },
+    {
+      "bg": "Стотинка / стотинки",
+      "translit": "Stotinka / stotinki",
+      "en": "Cent / cents",
+      "bg_sentence": "Сметката е шест евро и седемнайсет стотинки.",
+      "en_sentence": "The total is six euros and seventeen cents.",
+      "notes": "The course dialogue gives the total as шест евро и седемнайсет стотинки. Евро is unchanged in this expression.",
+      "topic": "prices-and-payment"
+    }
+  ],
+  "practice": {
+    "comprehension": [
+      {
+        "id": "l9-comp-001",
+        "bg": "Всяка седмица купувам плодове и зеленчуци от Женския пазар. Днес купувам домати и краставици за шопска салата, картофи за кремсупа, чушки и моркови за мусака, лимони, портокали и ябълки за фреш, ягоди и банани за плодова салата.",
+        "translit": "Vsyaka sedmitsa kupuvam plodove i zelenchutsi ot Zhenskiya pazar. Dnes kupuvam domati i krastavitsi za shopska salata, kartofi za kremsupa, chushki i morkovi za musaka, limoni, portokali i yabalki za fresh, yagodi i banani za plodova salata.",
+        "en": "Every week I buy fruit and vegetables from the Women's Market. Today I am buying tomatoes and cucumbers for Shopska salad, potatoes for cream soup, peppers and carrots for moussaka, lemons, oranges and apples for fresh juice, and strawberries and bananas for fruit salad.",
+        "notes": "This is the coursebook's reading passage. It links the plural forms to the dishes or uses for which the ingredients are bought. Банани is included as cumulative vocabulary from an earlier lesson.",
+        "stage": "lesson-9-reading-and-plurals"
+      },
+      {
+        "id": "l9-comp-002",
+        "bg": "Продавач: Добро утро! Заповядайте! Клиент: Здравейте! Може ли един килограм моркови и един килограм ябълки? Продавач: Разбира се! Това ли е всичко? Клиент: Не, искам и един килограм лимони. Продавач: Искате ли торбичка? Клиент: Не, благодаря.",
+        "translit": "Prodavach: Dobro utro! Zapovyadayte! Klient: Zdraveyte! Mozhe li edin kilogram morkovi i edin kilogram yabalki? Prodavach: Razbira se! Tova li e vsichko? Klient: Ne, iskam i edin kilogram limoni. Prodavach: Iskate li torbichka? Klient: Ne, blagodarya.",
+        "en": "Seller: Good morning! Welcome! Customer: Hello! Could I have one kilogram of carrots and one kilogram of apples? Seller: Of course! Is that everything? Customer: No, I also want one kilogram of lemons. Seller: Would you like a bag? Customer: No, thank you.",
+        "notes": "This follows the market dialogue on coursebook page 21. Notice the plural nouns after килограм: моркови, ябълки and лимони.",
+        "stage": "lesson-9-market-dialogue"
+      },
+      {
+        "id": "l9-comp-003",
+        "bg": "Сметката е шест евро и седемнайсет стотинки. Клиентът не иска торбичка. Продавачът казва: „Заповядайте!“",
+        "translit": "Smetkata e shest evro i sedemnayset stotinki. Klientat ne iska torbichka. Prodavachat kazva: Zapovyadayte!",
+        "en": "The total is six euros and seventeen cents. The customer does not want a bag. The seller says, “Here you are!”",
+        "notes": "The total and the customer's refusal of a bag are taken from the coursebook dialogue. The listening exercise's fridge shopping list has no supplied transcript, so its missing contents are not invented.",
+        "stage": "lesson-9-market-details"
+      }
+    ],
+    "production": [
+      {
+        "id": "l9-prod-001",
+        "bg": "Купувам домати и краставици за шопска салата.",
+        "translit": "Kupuvam domati i krastavitsi za shopska salata.",
+        "en": "Say that you are buying tomatoes and cucumbers for Shopska salad.",
+        "notes": "Use the plural forms домати and краставици, as in the coursebook reading.",
+        "stage": "lesson-9-plural-production"
+      },
+      {
+        "id": "l9-prod-002",
+        "bg": "Може ли един килограм моркови и един килограм ябълки?",
+        "translit": "Mozhe li edin kilogram morkovi i edin kilogram yabalki?",
+        "en": "Ask for one kilogram of carrots and one kilogram of apples.",
+        "notes": "Use the polite request Може ли ...? followed by един килограм and the plural name of each item.",
+        "stage": "lesson-9-market-requests"
+      },
+      {
+        "id": "l9-prod-003",
+        "bg": "Не, искам и един килограм лимони.",
+        "translit": "Ne, iskam i edin kilogram limoni.",
+        "en": "Say: No, I also want one kilogram of lemons.",
+        "notes": "Искам и ... means 'I also want ...'. The sentence is taken directly from the market dialogue.",
+        "stage": "lesson-9-market-requests"
+      },
+      {
+        "id": "l9-prod-004",
+        "bg": "Не, благодаря.",
+        "translit": "Ne, blagodarya.",
+        "en": "Politely decline the bag.",
+        "notes": "The seller asks Искате ли торбичка? and the customer replies Не, благодаря.",
+        "stage": "lesson-9-market-dialogue"
+      }
+    ],
+    "cloze": [
+      {
+        "id": "l9-cloze-001",
+        "bg": "Купувам домати и краставици за шопска салата.",
+        "translit": "Kupuvam domati i krastavitsi za shopska salata.",
+        "prompt": "I am buying tomatoes and cucumbers for Shopska salad.\nКупувам ___ и ___ за шопска салата.",
+        "answer": "домати; краставици",
+        "en": "I am buying tomatoes and cucumbers for Shopska salad.",
+        "notes": "The English cue identifies both ingredients and the sentence uses their plural forms.",
+        "stage": "lesson-9-plural-forms"
+      },
+      {
+        "id": "l9-cloze-002",
+        "bg": "Купувам картофи за кремсупа.",
+        "translit": "Kupuvam kartofi za kremsupa.",
+        "prompt": "I am buying potatoes for cream soup.\nКупувам ___ за кремсупа.",
+        "answer": "картофи",
+        "en": "I am buying potatoes for cream soup.",
+        "notes": "Картоф is masculine; its plural in the lesson is картофи.",
+        "stage": "lesson-9-plural-forms"
+      },
+      {
+        "id": "l9-cloze-003",
+        "bg": "Искам ягоди и банани за плодова салата.",
+        "translit": "Iskam yagodi i banani za plodova salata.",
+        "prompt": "I want strawberries and bananas for fruit salad.\nИскам ___ и ___ за плодова салата.",
+        "answer": "ягоди; банани",
+        "en": "I want strawberries and bananas for fruit salad.",
+        "notes": "Ягода becomes ягоди. Банани is recycled from earlier vocabulary rather than introduced as a new vocabulary item.",
+        "stage": "lesson-9-fruit-and-vegetable-vocabulary"
+      },
+      {
+        "id": "l9-cloze-004",
+        "bg": "Това ли е всичко?",
+        "translit": "Tova li e vsichko?",
+        "prompt": "Is that everything?\nТова ___ е всичко?",
+        "answer": "ли",
+        "en": "Is that everything?",
+        "notes": "The question particle ли follows това in this fixed question.",
+        "stage": "lesson-9-market-expressions"
+      },
+      {
+        "id": "l9-cloze-005",
+        "bg": "Искате ли торбичка?",
+        "translit": "Iskate li torbichka?",
+        "prompt": "Would you like a bag?\nИскате ли ___?",
+        "answer": "торбичка",
+        "en": "Would you like a bag?",
+        "notes": "Торбичка is the noun introduced in the market dialogue.",
+        "stage": "lesson-9-market-expressions"
+      }
+    ],
+    "correction": [
+      {
+        "id": "l9-corr-001",
+        "bg": "Купувам домати.",
+        "translit": "Kupuvam domati.",
+        "prompt": "Купувам домат.",
+        "answer": "Купувам домати.",
+        "en": "I am buying tomatoes.",
+        "notes": "The intended meaning is plural ('tomatoes'). The lesson form is домати, not singular домат.",
+        "stage": "lesson-9-plural-forms"
+      },
+      {
+        "id": "l9-corr-002",
+        "bg": "Искам един килограм ябълки.",
+        "translit": "Iskam edin kilogram yabalki.",
+        "prompt": "Искам един килограм ябълка.",
+        "answer": "Искам един килограм ябълки.",
+        "en": "I want one kilogram of apples.",
+        "notes": "In this quantity expression, килограм is followed by the plural form ябълки, as shown in the coursebook dialogue.",
+        "stage": "lesson-9-quantities"
+      },
+      {
+        "id": "l9-corr-003",
+        "bg": "Може ли един килограм моркови?",
+        "translit": "Mozhe li edin kilogram morkovi?",
+        "prompt": "Може ли един килограм морков?",
+        "answer": "Може ли един килограм моркови?",
+        "en": "Could I have one kilogram of carrots?",
+        "notes": "The coursebook uses the plural form моркови after един килограм.",
+        "stage": "lesson-9-quantities"
+      },
+      {
+        "id": "l9-corr-004",
+        "bg": "Купувам чушки и моркови за мусака.",
+        "translit": "Kupuvam chushki i morkovi za musaka.",
+        "prompt": "Купувам чушка и моркови за мусака.",
+        "answer": "Купувам чушки и моркови за мусака.",
+        "en": "I am buying peppers and carrots for moussaka.",
+        "notes": "The intended meaning is plural ingredients. Чушка is singular; чушки is the plural form used in the lesson.",
+        "stage": "lesson-9-plural-forms"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "l9-dialogue-001",
+        "bg": "Продавач: Добро утро! Заповядайте!\nКлиент: Здравейте! Може ли един килограм моркови и един килограм ябълки?\nПродавач: Разбира се! Това ли е всичко?\nКлиент: Не, искам и един килограм лимони.\nПродавач: Искате ли торбичка?\nКлиент: Не, благодаря.\nПродавач: Заповядайте! Сметката е шест евро и седемнайсет стотинки.\nКлиент: Благодаря! Приятен ден!",
+        "translit": "Prodavach: Dobro utro! Zapovyadayte!\nKlient: Zdraveyte! Mozhe li edin kilogram morkovi i edin kilogram yabalki?\nProdavach: Razbira se! Tova li e vsichko?\nKlient: Ne, iskam i edin kilogram limoni.\nProdavach: Iskate li torbichka?\nKlient: Ne, blagodarya.\nProdavach: Zapovyadayte! Smetkata e shest evro i sedemnayset stotinki.\nKlient: Blagodarya! Priyaten den!",
+        "en": "Seller: Good morning! Welcome!\nCustomer: Hello! Could I have one kilogram of carrots and one kilogram of apples?\nSeller: Of course! Is that everything?\nCustomer: No, I also want one kilogram of lemons.\nSeller: Would you like a bag?\nCustomer: No, thank you.\nSeller: Here you are! The total is six euros and seventeen cents.\nCustomer: Thank you! Have a nice day!",
+        "prompt": "Seller: Good morning! Welcome!\nCustomer: Hello! Could I have one kilogram of carrots and one kilogram of apples?\nSeller: Of course! Is that everything?\nCustomer: No, I also want one kilogram of lemons.\nSeller: Would you like a bag?\nCustomer: No, thank you.\nSeller: Here you are! The total is six euros and seventeen cents.\nCustomer: Thank you! Have a nice day!",
+        "answer": "Продавач: Добро утро! Заповядайте!\nКлиент: Здравейте! Може ли един килограм моркови и един килограм ябълки?\nПродавач: Разбира се! Това ли е всичко?\nКлиент: Не, искам и един килограм лимони.\nПродавач: Искате ли торбичка?\nКлиент: Не, благодаря.\nПродавач: Заповядайте! Сметката е шест евро и седемнайсет стотинки.\nКлиент: Благодаря! Приятен ден!",
+        "notes": "This is the full market dialogue from coursebook page 21. The prompt is English-to-Bulgarian translation, retaining the coursebook's wording and sequence.",
+        "stage": "lesson-9-market-dialogue"
+      },
+      {
+        "id": "l9-dialogue-002",
+        "bg": "Продавач: Добро утро! Заповядайте!\nКлиент: Здравейте! Може ли един килограм домати?\nПродавач: Разбира се! Това ли е всичко?\nКлиент: Да, благодаря.\nПродавач: Искате ли торбичка?\nКлиент: Не, благодаря.\nПродавач: Заповядайте!\nКлиент: Благодаря! Приятен ден!",
+        "translit": "Prodavach: Dobro utro! Zapovyadayte!\nKlient: Zdraveyte! Mozhe li edin kilogram domati?\nProdavach: Razbira se! Tova li e vsichko?\nKlient: Da, blagodarya.\nProdavach: Iskate li torbichka?\nKlient: Ne, blagodarya.\nProdavach: Zapovyadayte!\nKlient: Blagodarya! Priyaten den!",
+        "en": "Seller: Good morning! Welcome!\nCustomer: Hello! Could I have one kilogram of tomatoes?\nSeller: Of course! Is that everything?\nCustomer: Yes, thank you.\nSeller: Would you like a bag?\nCustomer: No, thank you.\nSeller: Here you are!\nCustomer: Thank you! Have a nice day!",
+        "prompt": "Seller: Good morning! Welcome!\nCustomer: Hello! Could I have one kilogram of tomatoes?\nSeller: Of course! Is that everything?\nCustomer: Yes, thank you.\nSeller: Would you like a bag?\nCustomer: No, thank you.\nSeller: Here you are!\nCustomer: Thank you! Have a nice day!",
+        "answer": "Продавач: Добро утро! Заповядайте!\nКлиент: Здравейте! Може ли един килограм домати?\nПродавач: Разбира се! Това ли е всичко?\nКлиент: Да, благодаря.\nПродавач: Искате ли торбичка?\nКлиент: Не, благодаря.\nПродавач: Заповядайте!\nКлиент: Благодаря! Приятен ден!",
+        "notes": "A shorter market exchange for practising the same sequence with a different item. It reuses the coursebook's expressions without introducing additional grammar.",
+        "stage": "lesson-9-market-dialogue"
+      }
+    ],
+    "translation_cloze": [
+      {
+        "id": "l9-tcloze-001",
+        "bg": "Купувам портокали за фреш.",
+        "translit": "Kupuvam portokali za fresh.",
+        "en": "I am buying oranges for fresh juice.",
+        "prompt": "I am buying oranges for fresh juice.\nКупувам ___ за фреш.",
+        "answer": "портокали",
+        "notes": "Портокал is masculine; the plural form taught in the lesson is портокали.",
+        "stage": "lesson-9-plural-forms"
+      },
+      {
+        "id": "l9-tcloze-002",
+        "bg": "Колко струва един килограм домати?",
+        "translit": "Kolko struva edin kilogram domati?",
+        "en": "How much does one kilogram of tomatoes cost?",
+        "prompt": "How much does one kilogram of tomatoes cost?\nКолко струва един килограм ___?",
+        "answer": "домати",
+        "notes": "This reuses the familiar price question and applies the new plural form after килограм.",
+        "stage": "lesson-9-prices-and-quantities"
+      },
+      {
+        "id": "l9-tcloze-003",
+        "bg": "Сметката е шест евро и седемнайсет стотинки.",
+        "translit": "Smetkata e shest evro i sedemnayset stotinki.",
+        "en": "The total is six euros and seventeen cents.",
+        "prompt": "The total is six euros and seventeen cents.\nСметката е шест евро и седемнайсет ___.",
+        "answer": "стотинки",
+        "notes": "The final line of the coursebook market dialogue gives the total in euros and stotinki.",
+        "stage": "lesson-9-prices-and-payment"
+      }
+    ]
+  },
+  "design_notes": [
+    "The lesson's fruit and vegetable word list contains ten items. Банан was already present in the earlier grouped vocabulary entry Кроасан / банан / шоколад, so it is reused in practice rather than duplicated as a new standalone vocabulary entry.",
+    "The nine other produce items are represented as individual vocabulary entries. Their singular and plural forms follow the coursebook table: домат/домати, картоф/картофи, морков/моркови, лимон/лимони, портокал/портокали, краставица/краставици, чушка/чушки, ябълка/ябълки and ягода/ягоди.",
+    "The coursebook's rule is presented narrowly as taught: masculine words in the table take -и; feminine words ending in -а/-я change that ending to -и. The examples are retained rather than extending the rule to other noun patterns.",
+    "New market vocabulary from coursebook page 22 is included: Заповядайте, торбичка, Това ли е всичко?, Разбира се, хладилник, плодове and зеленчуци. The market dialogue is taken from page 21.",
+    "The coursebook reading on page 16 links ingredients to шопска салата, кремсупа, мусака, фреш and плодова салата. These are used as context in practice.",
+    "The price brochure on page 19 shows prices per kilogram for the pictured produce. Practice focuses on the established question Колко струва един килограм ...? without making price recall a new vocabulary objective.",
+    "The dialogue gives the total as шест евро и седемнайсет стотинки. This is preserved exactly, including the spoken number form седемнайсет.",
+    "The lesson aims mention numbers from 100 to 1000. These numbers were already covered in the earlier Lesson 3 material, so they are not duplicated as new Lesson 9 vocabulary. The traditional-dish section is represented in the supplied lesson by ingredient-use examples for шопска салата, кремсупа, мусака, фреш and плодова салата; no additional recipes or explanations are supplied.",
+    "The worksheet's fridge listening task refers to an audio recording, but no audio or transcript was supplied. The shopping-list contents are therefore not guessed or turned into answer cards.",
+    "Practice uses the lesson-specific l9- prefix, with sequential numbering within each category. The exercises prioritise contextual use of plural forms and the market exchange, while recycling familiar vocabulary and sentence patterns from earlier lessons."
+  ]
+}

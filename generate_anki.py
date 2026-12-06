@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Build an Anki deck from one or more JSON language-learning data files.
+"""Build an interleaved Anki deck from JSON language-learning data files.
 
-Vocabulary is retained as a reference bank without cards by default.
-Contextual practice creates the study cards; vocabulary cards can be enabled
-explicitly.
+Each unique vocabulary item creates one recognition card by default.
+Vocabulary and contextual practice cards are interleaved within each lesson.
 """
 
 import argparse
@@ -190,16 +189,10 @@ def slug(value):
 
 
 def load_data_files(paths):
-    """Load data files while preserving their individual practice sequences.
-
-    Vocabulary is combined across all files, with exact duplicates included
-    once and conflicting duplicates rejected. Practice data remains separated
-    by file so each file can be added to the deck as a self-contained block.
-    """
+    """Load lesson files, deduplicating vocabulary and preserving lesson order."""
     combined = {
         "schema_version": 3,
-        "vocabulary": [],
-        "practice_files": [],
+        "lesson_files": [],
     }
     vocabulary_by_key = {}
 
@@ -221,6 +214,7 @@ def load_data_files(paths):
         if not isinstance(vocabulary, list):
             raise ValueError(f"{path}: expected 'vocabulary' to be a list")
 
+        lesson_vocabulary = []
         for position, entry in enumerate(vocabulary, 1):
             label = f"{path}: vocabulary entry {position}"
             validate_text(entry, ("bg", "en", "bg_sentence", "en_sentence"), label)
@@ -228,7 +222,7 @@ def load_data_files(paths):
             existing = vocabulary_by_key.get(key)
             if existing is None:
                 vocabulary_by_key[key] = entry
-                combined["vocabulary"].append(entry)
+                lesson_vocabulary.append(entry)
             elif existing != entry:
                 raise ValueError(
                     f"{path}: conflicting duplicate vocabulary item '{entry['bg']}'. "
@@ -240,58 +234,25 @@ def load_data_files(paths):
             raise ValueError(f"{path}: expected 'practice' to be an object")
         unknown_categories = set(practice) - PRACTICE_CATEGORIES
         if unknown_categories:
-            raise ValueError(f"{path}: unknown practice categories: {', '.join(sorted(unknown_categories))}")
-
+            raise ValueError(
+                f"{path}: unknown practice categories: {', '.join(sorted(unknown_categories))}"
+            )
         for category, entries in practice.items():
             if not isinstance(entries, list):
                 raise ValueError(f"{path}: practice.{category} must be a list")
 
-        combined["practice_files"].append({"path": path, "practice": practice})
+        combined["lesson_files"].append({
+            "path": path,
+            "vocabulary": lesson_vocabulary,
+            "practice": practice,
+        })
 
     return combined
 
 
-def add_vocabulary(deck, model, entries, cards):
-    count = 0
-    seen = set()
-    for pos, entry in enumerate(entries, 1):
-        label = f"vocabulary entry {pos}"
-        validate_text(entry, ("bg", "en", "bg_sentence", "en_sentence"), label)
-        key = re.sub(r"\s+", " ", entry["bg"].strip()).casefold()
-        if key in seen:
-            raise ValueError(f"{label}: duplicate vocabulary item '{entry['bg']}'")
-        seen.add(key)
-        f = blank_fields()
-        stable_id = "vocab:" + key
-        put(
-            f,
-            ID=stable_id,
-            Bulgarian=entry["bg"],
-            Transliteration=entry.get("translit", ""),
-            English=entry["en"],
-            Bulgarian_Sentence=entry["bg_sentence"],
-            English_Sentence=entry["en_sentence"],
-            Notes=entry.get("notes", ""),
-            Topic=entry.get("topic", "general_a1"),
-        )
-        for card in cards:
-            flag(f, {"recognition": "MakeRecognition", "recall": "MakeRecall", "sentence": "MakeSentence"}[card])
-        guid = genanki.guid_for("bulgarian-anki:vocabulary:" + key)
-        tags = ["bulgarian", "vocabulary", slug(entry.get("topic", "general_a1"))]
-        deck.add_note(genanki.Note(model=model, fields=f, guid=guid, tags=tags))
-        count += 1
-    return count
-
-
-def add_practice(deck, model, categories, seen_ids, due_positions):
-    """Add one file's practice cards in a deterministic round-robin order.
-
-    Category order is fixed. On each pass, one entry is taken from each
-    category that still has entries. The original order within each category
-    is preserved. Files are processed separately, so later files are appended
-    after all cards from earlier files.
-    """
-    count = 0
+def add_lesson_data(deck, model, vocabulary, categories, seen_vocab, seen_ids,
+                    due_positions, cards):
+    """Add vocabulary and practice as one round-robin sequence for this lesson."""
     type_config = {
         "comprehension": ("MakeComprehension", "bg", "en"),
         "production": ("MakeProduction", "en", "bg"),
@@ -301,6 +262,7 @@ def add_practice(deck, model, categories, seen_ids, due_positions):
         "translation_cloze": ("MakeTranslationCloze", "prompt", "answer"),
     }
     category_order = (
+        "vocabulary",
         "comprehension",
         "production",
         "cloze",
@@ -315,11 +277,18 @@ def add_practice(deck, model, categories, seen_ids, due_positions):
         if not isinstance(categories[category], list):
             raise ValueError(f"practice.{category} must be a list")
 
+    streams = {
+        "vocabulary": vocabulary,
+        **{category: categories.get(category, []) for category in category_order[1:]},
+    }
     positions = {category: 0 for category in category_order}
+    vocabulary_count = 0
+    practice_count = 0
+
     while True:
         added_this_pass = False
         for category in category_order:
-            entries = categories.get(category, [])
+            entries = streams[category]
             pos = positions[category]
             if pos >= len(entries):
                 continue
@@ -327,6 +296,47 @@ def add_practice(deck, model, categories, seen_ids, due_positions):
             added_this_pass = True
             positions[category] += 1
             entry = entries[pos]
+
+            if category == "vocabulary":
+                label = f"vocabulary entry {pos + 1}"
+                validate_text(entry, ("bg", "en", "bg_sentence", "en_sentence"), label)
+                key = re.sub(r"\s+", " ", entry["bg"].strip()).casefold()
+                if key in seen_vocab:
+                    raise ValueError(f"{label}: duplicate vocabulary item '{entry['bg']}'")
+                seen_vocab.add(key)
+
+                f = blank_fields()
+                put(
+                    f,
+                    ID="vocab:" + key,
+                    Bulgarian=entry["bg"],
+                    Transliteration=entry.get("translit", ""),
+                    English=entry["en"],
+                    Bulgarian_Sentence=entry["bg_sentence"],
+                    English_Sentence=entry["en_sentence"],
+                    Notes=entry.get("notes", ""),
+                    Topic=entry.get("topic", "general_a1"),
+                )
+                for card in cards:
+                    flag(f, {
+                        "recognition": "MakeRecognition",
+                        "recall": "MakeRecall",
+                        "sentence": "MakeSentence",
+                    }[card])
+                guid = genanki.guid_for("bulgarian-anki:vocabulary:" + key)
+                tags = ["bulgarian", "vocabulary", slug(entry.get("topic", "general_a1"))]
+                deck.add_note(
+                    genanki.Note(
+                        model=model,
+                        fields=f,
+                        guid=guid,
+                        tags=tags,
+                        due=next(due_positions),
+                    )
+                )
+                vocabulary_count += 1
+                continue
+
             stable_id = entry.get("id") if isinstance(entry, dict) else None
             if not isinstance(stable_id, str) or not stable_id.strip():
                 raise ValueError(f"practice.{category} entry {pos + 1}: stable 'id' required")
@@ -335,7 +345,9 @@ def add_practice(deck, model, categories, seen_ids, due_positions):
             seen_ids.add(stable_id)
 
             label = f"practice.{category}/{stable_id}"
-            required = ("bg", "en") if category in ("comprehension", "production") else ("bg", "en", "prompt", "answer")
+            required = ("bg", "en") if category in ("comprehension", "production") else (
+                "bg", "en", "prompt", "answer"
+            )
             validate_text(entry, required, label)
 
             flag_name, front_key, back_key = type_config[category]
@@ -367,12 +379,12 @@ def add_practice(deck, model, categories, seen_ids, due_positions):
                     due=next(due_positions),
                 )
             )
-            count += 1
+            practice_count += 1
 
         if not added_this_pass:
             break
 
-    return count
+    return vocabulary_count, practice_count
 
 
 def main():
@@ -391,8 +403,8 @@ def main():
         "--cards",
         nargs="*",
         choices=["recognition", "recall", "sentence"],
-        default=[],
-        help="Optional vocabulary card types; by default only contextual practice creates cards",
+        default=["recognition"],
+        help="Vocabulary card types (default: recognition)",
     )
     args = parser.parse_args()
 
@@ -400,23 +412,29 @@ def main():
         data = load_data_files(args.data)
         model = build_model()
         deck = genanki.Deck(DECK_ID, args.deck_name)
-        vocabulary_count = add_vocabulary(deck, model, data["vocabulary"], set(args.cards))
+        seen_vocab = set()
         seen_practice_ids = set()
         due_positions = count(1)
+        vocabulary_count = 0
         practice_count = 0
 
-        for file_data in data["practice_files"]:
-            practice_count += add_practice(
+        for file_data in data["lesson_files"]:
+            lesson_vocab, lesson_practice = add_lesson_data(
                 deck,
                 model,
+                file_data["vocabulary"],
                 file_data["practice"],
+                seen_vocab,
                 seen_practice_ids,
                 due_positions,
+                args.cards,
             )
+            vocabulary_count += lesson_vocab
+            practice_count += lesson_practice
         genanki.Package(deck).write_to_file(str(args.output))
         print(
             f"Created {args.output}: 1 deck, {vocabulary_count + practice_count} notes "
-            f"({vocabulary_count} unique vocabulary + {practice_count} contextual practice) "
+            f"({vocabulary_count} vocabulary cards + {practice_count} contextual practice cards) "
             f"from {len(args.data)} data file(s)."
         )
     except (OSError, ValueError, KeyError) as exc:

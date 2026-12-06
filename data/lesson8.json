@@ -84,15 +84,6 @@
       "topic": "food"
     },
     {
-      "bg": "Един / една / едно",
-      "translit": "Edin / edna / edno",
-      "en": "One; a or an with masculine, feminine and neuter nouns",
-      "bg_sentence": "Един сок, една ябълка и едно яйце, моля.",
-      "en_sentence": "One juice, one apple and one egg, please.",
-      "notes": "The form agrees with the gender of the noun: един for masculine (един хляб, един сок), една for feminine (една ябълка, една риба), and едно for neuter (едно яйце, едно мляко). This agreement is important when ordering individual items.",
-      "topic": "gender-and-number"
-    },
-    {
       "bg": "Поръчвам / поръчваш / поръчва",
       "translit": "Porachvam / porachvash / porachva",
       "en": "I order / you order / he, she or it orders",
