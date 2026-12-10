@@ -138,8 +138,7 @@ The following prompt prefix defines the expected structure and learning approach
 
 ### Reusable prompt prefix
 
-```text
-# Bulgarian Anki Curriculum and Data Generation Prompt
+````text
 
 You are helping develop a structured Bulgarian language-learning curriculum and generate compatible data for an existing Anki deck.
 
@@ -584,7 +583,7 @@ Before returning the JSON, check all of the following.
 Return one complete JSON object suitable for saving as a new file under `data/`.
 
 I will now provide the additional lesson material, vocabulary, grammar points, themes and any existing reference data.
-```
+````
 
 ### Recommended workflow
 
