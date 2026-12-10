@@ -1,0 +1,326 @@
+{
+  "schema_version": 3,
+  "description": "Edno School Level 1, Lesson 10: Bulgarian dishes and ingredients, adjective agreement, plural forms, asking what kinds of food are available, and ordering in a restaurant.",
+  "vocabulary": [
+    {
+      "bg": "Кюфте",
+      "translit": "Kyufte",
+      "en": "Meatball; minced-meat patty",
+      "bg_sentence": "В ресторанта поръчвам едно кюфте.",
+      "en_sentence": "At the restaurant, I order one meatball.",
+      "notes": "Neuter noun. Plural: кюфтета. The lesson uses кюфте as a traditional Bulgarian dish.",
+      "topic": "traditional-bulgarian-dishes"
+    },
+    {
+      "bg": "Кебапче",
+      "translit": "Kebapche",
+      "en": "Kebapche; grilled minced-meat sausage",
+      "bg_sentence": "Обичам кебапче със салата.",
+      "en_sentence": "I like kebapche with salad.",
+      "notes": "Neuter noun. Plural: кебапчета.",
+      "topic": "traditional-bulgarian-dishes"
+    },
+    {
+      "bg": "Мусака",
+      "translit": "Musaka",
+      "en": "Moussaka",
+      "bg_sentence": "Майка ми прави мусака с картофи.",
+      "en_sentence": "My mother makes moussaka with potatoes.",
+      "notes": "Feminine noun. A traditional baked dish; the lesson introduces it as a Bulgarian food.",
+      "topic": "traditional-bulgarian-dishes"
+    },
+    {
+      "bg": "Боб чорба",
+      "translit": "Bob chorba",
+      "en": "Bean soup",
+      "bg_sentence": "Днес ще ям боб чорба.",
+      "en_sentence": "Today I will eat bean soup.",
+      "notes": "A fixed name for a traditional bean soup. Чорба is feminine; боб means beans.",
+      "topic": "traditional-bulgarian-dishes"
+    },
+    {
+      "bg": "Пържени картофи със сирене",
+      "translit": "Parzheni kartofi sas sirene",
+      "en": "Chips/fries with cheese",
+      "bg_sentence": "Искам пържени картофи със сирене.",
+      "en_sentence": "I would like fries with cheese.",
+      "notes": "Пържени means fried and agrees with the plural noun картофи. Със is the form of с used here before сирене.",
+      "topic": "traditional-bulgarian-dishes"
+    },
+    {
+      "bg": "Зеле",
+      "translit": "Zele",
+      "en": "Cabbage",
+      "bg_sentence": "В салатата има зеле.",
+      "en_sentence": "There is cabbage in the salad.",
+      "notes": "Neuter noun. The lesson presents зеле as an ingredient.",
+      "topic": "food-ingredients"
+    },
+    {
+      "bg": "Лук",
+      "translit": "Luk",
+      "en": "Onion",
+      "bg_sentence": "В супата има лук.",
+      "en_sentence": "There is onion in the soup.",
+      "notes": "Masculine noun. For a whole onion, the lesson also gives една глава лук (one onion; literally, one head of onion).",
+      "topic": "food-ingredients"
+    },
+    {
+      "bg": "Чесън",
+      "translit": "Chesan",
+      "en": "Garlic",
+      "bg_sentence": "В рецептата има чесън.",
+      "en_sentence": "There is garlic in the recipe.",
+      "notes": "Masculine noun. A clove of garlic is скилидка чесън; four cloves are четири скилидки чесън.",
+      "topic": "food-ingredients"
+    },
+    {
+      "bg": "Голям / голяма / голямо / големи",
+      "translit": "Golyam / golyama / golyamo / golemi",
+      "en": "Big; large (masculine / feminine / neuter / plural)",
+      "bg_sentence": "Искам голяма салата.",
+      "en_sentence": "I would like a large salad.",
+      "notes": "The adjective changes to agree with the noun: голям домат, голяма салата, голямо кафе, големи домати.",
+      "topic": "adjective-agreement"
+    },
+    {
+      "bg": "Малък / малка / малко / малки",
+      "translit": "Malak / malka / malko / malki",
+      "en": "Small (masculine / feminine / neuter / plural)",
+      "bg_sentence": "Поръчвам малка пица.",
+      "en_sentence": "I am ordering a small pizza.",
+      "notes": "The adjective agrees with the noun: малък картоф, малка пица, малко кюфте, малки картофи. Малко can also mean 'a little' as an adverb, as in Пия малко вода.",
+      "topic": "adjective-agreement"
+    },
+    {
+      "bg": "Зелен / зелена / зелено / зелени",
+      "translit": "Zelen / zelena / zeleno / zeleni",
+      "en": "Green (masculine / feminine / neuter / plural)",
+      "bg_sentence": "Обичам зелен чай.",
+      "en_sentence": "I like green tea.",
+      "notes": "The adjective agrees with the noun: зелен чай, зелена салата, зелено зеле, зелени зеленчуци.",
+      "topic": "adjective-agreement"
+    },
+    {
+      "bg": "Какъв / каква / какво / какви",
+      "translit": "Kakav / kakva / kakvo / kakvi",
+      "en": "What kind of ...? (masculine / feminine / neuter / plural)",
+      "bg_sentence": "Какви салати обичаш?",
+      "en_sentence": "What kinds of salad do you like?",
+      "notes": "The question word agrees with the noun it describes: какъв чай, каква пица, какво кафе, какви салати. Use these forms to ask about a type or kind.",
+      "topic": "restaurant-questions"
+    },
+    {
+      "bg": "Какви ... има? / Какъв ... има? / Каква ... има? / Какво ... има?",
+      "translit": "Kakvi ... ima? / Kakav ... ima? / Kakva ... ima? / Kakvo ... ima?",
+      "en": "What kinds of ... are there? / What kind of ... is available?",
+      "bg_sentence": "Какви десерти има?",
+      "en_sentence": "What desserts do you have?",
+      "notes": "Choose какъв, каква, какво or какви according to the gender and number of the noun: Какви супи има? Каква пица има? Какъв хляб има? Какво месо има?",
+      "topic": "restaurant-questions"
+    },
+    {
+      "bg": "Какво ще искате?",
+      "translit": "Kakvo shte iskate?",
+      "en": "What would you like?",
+      "bg_sentence": "Сервитьорът пита: „Какво ще искате?“",
+      "en_sentence": "The waiter asks, “What would you like?”",
+      "notes": "A polite restaurant question used by a waiter. The lesson uses it to begin an ordering exchange.",
+      "topic": "restaurant-ordering"
+    }
+  ],
+  "practice": {
+    "comprehension": [
+      {
+        "id": "l10-comp-001",
+        "bg": "В менюто има боб чорба, мусака и пържени картофи със сирене. Аз обичам мусака, но днес искам боб чорба.",
+        "translit": "V menyuto ima bob chorba, musaka i parzheni kartofi sas sirene. Az obicham musaka, no dnes iskam bob chorba.",
+        "en": "The menu has bean soup, moussaka and fries with cheese. I like moussaka, but today I want bean soup.",
+        "notes": "Има introduces what is available. Но means 'but' and contrasts the speaker's general preference with today's choice.",
+        "stage": "lesson-10"
+      },
+      {
+        "id": "l10-comp-002",
+        "bg": "В салатата има зеле, лук и чесън. Тя е малка, но много вкусна.",
+        "translit": "V salatata ima zele, luk i chesan. Tya e malka, no mnogo vkusna.",
+        "en": "The salad contains cabbage, onion and garlic. It is small, but very tasty.",
+        "notes": "Малка agrees with the feminine noun салата. The ingredients are named after има.",
+        "stage": "lesson-10"
+      },
+      {
+        "id": "l10-comp-003",
+        "bg": "Клиентът пита какви супи има. Сервитьорът казва, че има пилешка супа и боб чорба. Клиентът поръчва една боб чорба.",
+        "translit": "Klientat pita kakvi supi ima. Servityorat kazva, che ima pileshka supa i bob chorba. Klientat porachva edna bob chorba.",
+        "en": "The customer asks what soups are available. The waiter says there is chicken soup and bean soup. The customer orders one bean soup.",
+        "notes": "Какви is plural because it describes супи. Една agrees with the feminine noun чорба.",
+        "stage": "lesson-10"
+      }
+    ],
+    "production": [
+      {
+        "id": "l10-prod-001",
+        "bg": "Обичам горещо кафе и студена вода.",
+        "translit": "Obicham goreshto kafe i studena voda.",
+        "en": "Say that you like hot coffee and cold water.",
+        "notes": "Горещо agrees with neuter кафе; студена agrees with feminine вода. Adjectives change according to the noun's gender.",
+        "stage": "lesson-10"
+      },
+      {
+        "id": "l10-prod-002",
+        "bg": "Какви салати има?",
+        "translit": "Kakvi salati ima?",
+        "en": "Ask the waiter what kinds of salad are available.",
+        "notes": "Use какви because салати is plural: Какви салати има? This is the restaurant availability pattern practised in the lesson.",
+        "stage": "lesson-10"
+      },
+      {
+        "id": "l10-prod-003",
+        "bg": "В любимата ми супа има лук и чесън.",
+        "translit": "V lyubimata mi supa ima luk i chesan.",
+        "en": "Say that your favourite soup contains onion and garlic.",
+        "notes": "Има is used to say that an ingredient is present. Лук and чесън are ingredient nouns introduced in this lesson.",
+        "stage": "lesson-10"
+      }
+    ],
+    "cloze": [
+      {
+        "id": "l10-cloze-001",
+        "bg": "Какви супи има в ресторанта? Има пилешка супа и боб чорба.",
+        "prompt": "Как___ супи има в ресторанта? Има пилешка супа и боб чорба.",
+        "answer": "ви",
+        "translit": "Kakvi supi ima v restoranta? Ima pileshka supa i bob chorba.",
+        "en": "What soups are available in the restaurant? There is chicken soup and bean soup.",
+        "notes": "Супи is plural, so the question adjective is какви.",
+        "stage": "lesson-10"
+      },
+      {
+        "id": "l10-cloze-002",
+        "bg": "Не искам големи картофи. Искам малки картофи.",
+        "prompt": "Не искам големи картофи. Искам ___ картофи.",
+        "answer": "малки",
+        "translit": "Ne iskam golemi kartofi. Iskam malki kartofi.",
+        "en": "I don't want large potatoes. I want small potatoes.",
+        "notes": "Малки is the plural form of малък and agrees with картофи. The contrast with големи makes the intended adjective clear.",
+        "stage": "lesson-10"
+      },
+      {
+        "id": "l10-cloze-003",
+        "bg": "Обичам горещо кафе, но не обичам студено кафе.",
+        "prompt": "Обичам ___ кафе, но не обичам студено кафе.",
+        "answer": "горещо",
+        "translit": "Obicham goreshto kafe, no ne obicham studeno kafe.",
+        "en": "I like hot coffee, but I don't like cold coffee.",
+        "notes": "Кафе is neuter, so the adjective takes the neuter ending -о. The contrast with студено identifies the intended word.",
+        "stage": "lesson-10"
+      },
+      {
+        "id": "l10-cloze-004",
+        "bg": "В рецептата има една глава лук и четири скилидки чесън.",
+        "prompt": "В рецептата има една глава ___ и четири скилидки чесън.",
+        "answer": "лук",
+        "translit": "V retseptata ima edna glava luk i chetiri skilidki chesan.",
+        "en": "The recipe contains one onion and four cloves of garlic.",
+        "notes": "The lesson gives the quantity expressions една глава лук and скилидки чесън. Лук is the noun naming the ingredient.",
+        "stage": "lesson-10"
+      }
+    ],
+    "correction": [
+      {
+        "id": "l10-corr-001",
+        "bg": "Какви салати има?",
+        "prompt": "Какъв салати има?",
+        "answer": "Какви салати има?",
+        "translit": "Kakvi salati ima?",
+        "en": "What kinds of salad do you have?",
+        "notes": "Какъв is masculine singular. Салати is plural, so the correct agreeing form is какви.",
+        "stage": "lesson-10"
+      },
+      {
+        "id": "l10-corr-002",
+        "bg": "Искам малка пица.",
+        "prompt": "Искам малък пица.",
+        "answer": "Искам малка пица.",
+        "translit": "Iskam malka pizza.",
+        "en": "I would like a small pizza.",
+        "notes": "Пица is feminine, so the adjective must be малка, not the masculine form малък.",
+        "stage": "lesson-10"
+      },
+      {
+        "id": "l10-corr-003",
+        "bg": "Големи домати има на пазара.",
+        "prompt": "Голямо домати има на пазара.",
+        "answer": "Големи домати има на пазара.",
+        "translit": "Golemi domati ima na pazara.",
+        "en": "There are large tomatoes at the market.",
+        "notes": "Домати is plural, so the adjective must be големи. Голямо is the neuter singular form.",
+        "stage": "lesson-10"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "l10-dialogue-001",
+        "bg": "Сервитьор: Добър вечер! Какво ще искате?\nКлиент: Здравейте! Какви супи има?\nСервитьор: Има пилешка супа и боб чорба.\nКлиент: Една боб чорба, моля.\nСервитьор: Нещо друго?\nКлиент: Да. Какви салати има?\nСервитьор: Има Шопска салата и зелена салата.\nКлиент: Една зелена салата, моля.",
+        "translit": "Servityor: Dobar vecher! Kakvo shte iskate?\nKlient: Zdraveyte! Kakvi supi ima?\nServityor: Ima pileshka supa i bob chorba.\nKlient: Edna bob chorba, molya.\nServityor: Neshto drugo?\nKlient: Da. Kakvi salati ima?\nServityor: Ima Shopska salata i zelena salata.\nKlient: Edna zelena salata, molya.",
+        "en": "Waiter: Good evening! What would you like?\nCustomer: Hello! What soups do you have?\nWaiter: We have chicken soup and bean soup.\nCustomer: One bean soup, please.\nWaiter: Anything else?\nCustomer: Yes. What salads do you have?\nWaiter: We have Shopska salad and green salad.\nCustomer: One green salad, please.",
+        "prompt": "Waiter: Good evening! What would you like?\nCustomer: Hello! What soups do you have?\nWaiter: We have chicken soup and bean soup.\nCustomer: One bean soup, please.\nWaiter: Anything else?\nCustomer: Yes. What salads do you have?\nWaiter: We have Shopska salad and green salad.\nCustomer: One green salad, please.",
+        "answer": "Сервитьор: Добър вечер! Какво ще искате?\nКлиент: Здравейте! Какви супи има?\nСервитьор: Има пилешка супа и боб чорба.\nКлиент: Една боб чорба, моля.\nСервитьор: Нещо друго?\nКлиент: Да. Какви салати има?\nСервитьор: Има Шопска салата и зелена салата.\nКлиент: Една зелена салата, моля.",
+        "notes": "Какви agrees with the plural nouns супи and салати. Една agrees with the feminine noun чорба or салата. The exchange follows the restaurant dialogue pattern in the lesson worksheet.",
+        "stage": "lesson-10"
+      },
+      {
+        "id": "l10-dialogue-002",
+        "bg": "Клиент: Какъв хляб има?\nСервитьор: Има само на филии.\nКлиент: А какви десерти има?\nСервитьор: Има торта и сладолед.\nКлиент: Добре, искам един сладолед.",
+        "translit": "Klient: Kakav hlyab ima?\nServityor: Ima samo na filii.\nKlient: A kakvi deserti ima?\nServityor: Ima torta i sladoled.\nKlient: Dobre, iskam edin sladoled.",
+        "en": "Customer: What kind of bread do you have?\nWaiter: We only have sliced bread.\nCustomer: And what desserts do you have?\nWaiter: We have cake and ice cream.\nCustomer: All right, I would like one ice cream.",
+        "prompt": "Customer: What kind of bread do you have?\nWaiter: We only have sliced bread.\nCustomer: And what desserts do you have?\nWaiter: We have cake and ice cream.\nCustomer: All right, I would like one ice cream.",
+        "answer": "Клиент: Какъв хляб има?\nСервитьор: Има само на филии.\nКлиент: А какви десерти има?\nСервитьор: Има торта и сладолед.\nКлиент: Добре, искам един сладолед.",
+        "notes": "Какъв is masculine singular to agree with хляб; какви is plural to agree with десерти. Има само на филии is the response given in the lesson worksheet.",
+        "stage": "lesson-10"
+      }
+    ],
+    "translation_cloze": [
+      {
+        "id": "l10-tcloze-001",
+        "bg": "Каква пица обичаш?",
+        "translit": "Kakva pizza obichash?",
+        "en": "Ask what kind of pizza someone likes.",
+        "prompt": "Ask what kind of pizza someone likes.\n___ пица обичаш?",
+        "answer": "Каква",
+        "notes": "Пица is feminine, so the matching question word is каква.",
+        "stage": "lesson-10"
+      },
+      {
+        "id": "l10-tcloze-002",
+        "bg": "Обичам топъл чай и студена вода.",
+        "translit": "Obicham topal chay i studena voda.",
+        "en": "I like warm tea and cold water.",
+        "prompt": "I like warm tea and cold water.\nОбичам ___ чай и ___ вода.",
+        "answer": "топъл; студена",
+        "notes": "Топъл agrees with masculine чай; студена agrees with feminine вода. Both adjectives change according to the noun.",
+        "stage": "lesson-10"
+      },
+      {
+        "id": "l10-tcloze-003",
+        "bg": "Искам малка салата и две кебапчета.",
+        "translit": "Iskam malka salata i dve kebapcheta.",
+        "en": "I would like a small salad and two kebapcheta.",
+        "prompt": "I would like a small salad and two kebapcheta.\nИскам ___ салата и две ___.",
+        "answer": "малка; кебапчета",
+        "notes": "Малка agrees with feminine салата. Кебапче is neuter and has the plural form кебапчета; две is used with neuter nouns.",
+        "stage": "lesson-10"
+      }
+    ]
+  },
+  "design_notes": [
+    "The lesson presentation and worksheet were treated as the source of new objectives: traditional Bulgarian dishes and ingredients, adjective agreement, the four forms of какъв, asking what kinds of food are available, and restaurant ordering.",
+    "The lesson revises numbers from 100 to 1000, which were already introduced in Lesson 3. They are therefore treated as cumulative revision rather than new vocabulary.",
+    "New food vocabulary is limited to the dishes and ingredients needed to practise the lesson. Previously introduced words such as картофи, сирене, салата, пица, чай, вода, месо and хляб are reused rather than reintroduced.",
+    "The adjective forms голям, малък and зелен are taught through agreement with masculine, feminine, neuter and plural nouns. The examples also recycle familiar food vocabulary.",
+    "Какъв / каква / какво / какви is practised as an agreeing question adjective, both in preference questions and in the restaurant availability pattern.",
+    "The worksheet's restaurant dialogue is used as a model for new dialogues. The source examples include Какви супи има?, Какви салати има?, Какъв хляб има? and Какви десерти има?",
+    "Recipe-related quantity expressions from the presentation, including глава лук and скилидки чесън, are included as supporting language in practice rather than expanded into a large standalone vocabulary list.",
+    "The presentation also introduces small recipe vocabulary such as брашно, чаена лъжичка, жълтък, мармалад and орехи. These were not all made into separate cards to keep the batch proportionate and focused on the lesson's main communicative objectives.",
+    "IDs use the existing l10 category naming convention and continue the established sequential pattern. All new practice entries have unique IDs.",
+    "The batch contains 13 vocabulary entries and 18 practice entries. Existing vocabulary and practice sentences were reviewed to avoid reintroducing prior material or copying earlier exercises."
+  ]
+}

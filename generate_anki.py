@@ -281,95 +281,84 @@ def add_lesson_data(deck, model, vocabulary, categories, seen_vocab, seen_ids,
         "vocabulary": vocabulary,
         **{category: categories.get(category, []) for category in category_order[1:]},
     }
-    positions = {category: 0 for category in category_order}
     vocabulary_count = 0
     practice_count = 0
 
-    while True:
-        added_this_pass = False
-        for category in category_order:
-            entries = streams[category]
-            pos = positions[category]
-            if pos >= len(entries):
-                continue
+    all_entries = [
+        (category, position, entry)
+        for category in category_order
+        for position, entry in enumerate(streams[category])
+    ]
+    has_explicit_order = any(
+        isinstance(entry, dict) and "lesson_order" in entry
+        for _, _, entry in all_entries
+    )
 
-            added_this_pass = True
-            positions[category] += 1
-            entry = entries[pos]
-
-            if category == "vocabulary":
-                label = f"vocabulary entry {pos + 1}"
-                validate_text(entry, ("bg", "en", "bg_sentence", "en_sentence"), label)
-                key = re.sub(r"\s+", " ", entry["bg"].strip()).casefold()
-                if key in seen_vocab:
-                    raise ValueError(f"{label}: duplicate vocabulary item '{entry['bg']}'")
-                seen_vocab.add(key)
-
-                f = blank_fields()
-                put(
-                    f,
-                    ID="vocab:" + key,
-                    Bulgarian=entry["bg"],
-                    Transliteration=entry.get("translit", ""),
-                    English=entry["en"],
-                    Bulgarian_Sentence=entry["bg_sentence"],
-                    English_Sentence=entry["en_sentence"],
-                    Notes=entry.get("notes", ""),
-                    Topic=entry.get("topic", "general_a1"),
+    if has_explicit_order:
+        order_values = []
+        for category, position, entry in all_entries:
+            label = f"{category} entry {position + 1}"
+            if not isinstance(entry, dict):
+                raise ValueError(f"{label}: expected a JSON object")
+            order = entry.get("lesson_order")
+            if isinstance(order, bool) or not isinstance(order, int) or order < 1:
+                raise ValueError(
+                    f"{label}: lesson_order must be a positive integer when used"
                 )
-                for card in cards:
-                    flag(f, {
-                        "recognition": "MakeRecognition",
-                        "recall": "MakeRecall",
-                        "sentence": "MakeSentence",
-                    }[card])
-                guid = genanki.guid_for("bulgarian-anki:vocabulary:" + key)
-                tags = ["bulgarian", "vocabulary", slug(entry.get("topic", "general_a1"))]
-                deck.add_note(
-                    genanki.Note(
-                        model=model,
-                        fields=f,
-                        guid=guid,
-                        tags=tags,
-                        due=next(due_positions),
-                    )
-                )
-                vocabulary_count += 1
-                continue
-
-            stable_id = entry.get("id") if isinstance(entry, dict) else None
-            if not isinstance(stable_id, str) or not stable_id.strip():
-                raise ValueError(f"practice.{category} entry {pos + 1}: stable 'id' required")
-            if stable_id in seen_ids:
-                raise ValueError(f"Duplicate practice id across input files: {stable_id}")
-            seen_ids.add(stable_id)
-
-            label = f"practice.{category}/{stable_id}"
-            required = ("bg", "en") if category in ("comprehension", "production") else (
-                "bg", "en", "prompt", "answer"
+            order_values.append(order)
+        expected = list(range(1, len(all_entries) + 1))
+        if sorted(order_values) != expected:
+            raise ValueError(
+                "lesson_order values must be unique and consecutive, starting at 1"
             )
-            validate_text(entry, required, label)
+        sequence = sorted(
+            all_entries, key=lambda item: item[2]["lesson_order"]
+        )
+    else:
+        # Historical lesson files retain the original round-robin ordering.
+        sequence = []
+        positions = {category: 0 for category in category_order}
+        while True:
+            added_this_pass = False
+            for category in category_order:
+                pos = positions[category]
+                if pos >= len(streams[category]):
+                    continue
+                sequence.append((category, pos, streams[category][pos]))
+                positions[category] += 1
+                added_this_pass = True
+            if not added_this_pass:
+                break
 
-            flag_name, front_key, back_key = type_config[category]
+    for category, pos, entry in sequence:
+        if category == "vocabulary":
+            label = f"vocabulary entry {pos + 1}"
+            validate_text(entry, ("bg", "en", "bg_sentence", "en_sentence"), label)
+            key = re.sub(r"\s+", " ", entry["bg"].strip()).casefold()
+            if key in seen_vocab:
+                raise ValueError(f"{label}: duplicate vocabulary item '{entry['bg']}'")
+            seen_vocab.add(key)
+
             f = blank_fields()
             put(
                 f,
-                ID=stable_id,
+                ID="vocab:" + key,
                 Bulgarian=entry["bg"],
                 Transliteration=entry.get("translit", ""),
                 English=entry["en"],
-                Bulgarian_Sentence=entry["bg"],
-                English_Sentence=entry["en"],
+                Bulgarian_Sentence=entry["bg_sentence"],
+                English_Sentence=entry["en_sentence"],
                 Notes=entry.get("notes", ""),
-                Topic=entry.get("stage", "module_1_review"),
+                Topic=entry.get("topic", "general_a1"),
             )
-            if category == "cloze":
-                put(f, Cloze_Prompt=entry["prompt"], Cloze_Answer=entry["answer"])
-            else:
-                put(f, Practice_Prompt=entry[front_key], Practice_Answer=entry[back_key])
-            flag(f, flag_name)
-            guid = genanki.guid_for(f"bulgarian-anki:practice:{category}:{stable_id}")
-            tags = ["bulgarian", "practice", slug(category), slug(entry.get("stage", "module_1_review"))]
+            for card in cards:
+                flag(f, {
+                    "recognition": "MakeRecognition",
+                    "recall": "MakeRecall",
+                    "sentence": "MakeSentence",
+                }[card])
+            guid = genanki.guid_for("bulgarian-anki:vocabulary:" + key)
+            tags = ["bulgarian", "vocabulary", slug(entry.get("topic", "general_a1"))]
             deck.add_note(
                 genanki.Note(
                     model=model,
@@ -379,10 +368,52 @@ def add_lesson_data(deck, model, vocabulary, categories, seen_vocab, seen_ids,
                     due=next(due_positions),
                 )
             )
-            practice_count += 1
+            vocabulary_count += 1
+            continue
 
-        if not added_this_pass:
-            break
+        stable_id = entry.get("id") if isinstance(entry, dict) else None
+        if not isinstance(stable_id, str) or not stable_id.strip():
+            raise ValueError(f"practice.{category} entry {pos + 1}: stable 'id' required")
+        if stable_id in seen_ids:
+            raise ValueError(f"Duplicate practice id across input files: {stable_id}")
+        seen_ids.add(stable_id)
+
+        label = f"practice.{category}/{stable_id}"
+        required = ("bg", "en") if category in ("comprehension", "production") else (
+            "bg", "en", "prompt", "answer"
+        )
+        validate_text(entry, required, label)
+
+        flag_name, front_key, back_key = type_config[category]
+        f = blank_fields()
+        put(
+            f,
+            ID=stable_id,
+            Bulgarian=entry["bg"],
+            Transliteration=entry.get("translit", ""),
+            English=entry["en"],
+            Bulgarian_Sentence=entry["bg"],
+            English_Sentence=entry["en"],
+            Notes=entry.get("notes", ""),
+            Topic=entry.get("stage", "module_1_review"),
+        )
+        if category == "cloze":
+            put(f, Cloze_Prompt=entry["prompt"], Cloze_Answer=entry["answer"])
+        else:
+            put(f, Practice_Prompt=entry[front_key], Practice_Answer=entry[back_key])
+        flag(f, flag_name)
+        guid = genanki.guid_for(f"bulgarian-anki:practice:{category}:{stable_id}")
+        tags = ["bulgarian", "practice", slug(category), slug(entry.get("stage", "module_1_review"))]
+        deck.add_note(
+            genanki.Note(
+                model=model,
+                fields=f,
+                guid=guid,
+                tags=tags,
+                due=next(due_positions),
+            )
+        )
+        practice_count += 1
 
     return vocabulary_count, practice_count
 

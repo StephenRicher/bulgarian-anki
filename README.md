@@ -95,6 +95,7 @@ Each vocabulary entry uses the following fields:
 | `en_sentence` | English translation of the example sentence |
 | `notes` | Relevant grammatical, linguistic or usage information |
 | `topic` | Descriptive topic used to organise the material |
+| `lesson_order` | Optional integer specifying the card's intended position within its lesson |
 
 ### Practice
 
@@ -109,9 +110,20 @@ Practice material is organised into six categories:
 | `dialogue` | Practise conversational exchanges and appropriate responses |
 | `translation_cloze` | Translate English prompts into Bulgarian, with missing or prompted elements |
 
-Each practice entry has a unique, stable `id`. Entries use category-appropriate fields such as `bg`, `en`, `prompt`, `answer`, `translit`, `notes` and `stage`. Follow the structures used in the existing data rather than introducing new fields or alternative formats.
+Each practice entry has a unique, stable `id`. Entries use category-appropriate fields such as `bg`, `en`, `prompt`, `answer`, `translit`, `notes` and `stage`. They may also contain the optional `lesson_order` field described below. Follow the structures used in the existing data rather than introducing other new fields or alternative formats.
 
 Practice entries should contain enough information to support the relevant exercise and its explanation. Where applicable, include transliteration and substantive grammatical notes.
+
+### Lesson ordering
+
+`lesson_order` is an optional integer that can be included on vocabulary and practice entries to encode their intended teaching sequence within a lesson.
+
+- Use one shared sequence across vocabulary and all six practice categories; do not restart numbering within each category.
+- Number entries consecutively from `1`, with each number used once within the lesson.
+- Order cards by pedagogical progression, not by category. For example, introduce a form, test recognition, practise it in context, then require independent production.
+- The sequence applies within each lesson file. When combining files, retain the order of the lesson files and use `lesson_order` within each file.
+- The field is optional. Historical JSON files without it remain valid and should not be modified merely to add ordering metadata.
+- The generator must sort a lesson's entries by `lesson_order` when the field is present. If a lesson has no `lesson_order` values, retain the existing round-robin interleaving behaviour.
 
 ## Adding material
 
@@ -175,7 +187,7 @@ Include all six practice categories, even when a category is empty.
 
 ## 2. Vocabulary schema
 
-Each vocabulary entry must use exactly these fields:
+Each vocabulary entry must contain these required fields. It may additionally contain the optional `lesson_order` field described below:
 
 ```json
 {
@@ -185,7 +197,8 @@ Each vocabulary entry must use exactly these fields:
   "bg_sentence": "Natural Bulgarian example sentence",
   "en_sentence": "Accurate English translation",
   "notes": "Relevant grammatical or usage explanation",
-  "topic": "Descriptive topic identifier"
+  "topic": "Descriptive topic identifier",
+  "lesson_order": 1
 }
 ```
 
@@ -200,6 +213,7 @@ Requirements:
 - Use an empty string for notes when no explanation is necessary.
 - Use descriptive, consistent topic names.
 - Avoid adding vocabulary simply to increase the number of entries. Introduce words when they are useful for the learning material.
+- `lesson_order` is optional for historical data, but must be included on every vocabulary entry in a newly generated lesson batch. It is a shared sequence across vocabulary and practice entries, not a vocabulary-only sequence.
 
 **Card granularity and grouping**
 
@@ -233,7 +247,7 @@ Do not interpret this guidance as a requirement to minimise complexity. A single
 
 Practice entries must have a unique, stable `id`.
 
-Use exactly the fields supported by the existing Python generator. Do not invent alternative schemas, rename fields or add unnecessary metadata.
+Use the required fields supported by the existing Python generator. The only additional field permitted by this prompt is the optional `lesson_order` integer described below. Do not invent alternative schemas, rename fields or add other metadata.
 
 Every practice entry must contain:
 
@@ -243,6 +257,7 @@ Every practice entry must contain:
 - `en`: English translation or English-language exercise instruction, depending on category.
 - `notes`: concise but substantive explanation.
 - `stage`: descriptive lesson or topic identifier.
+- `lesson_order` (optional): integer specifying this card's position in the shared lesson sequence. Include it on every practice entry in a newly generated lesson batch.
 
 The following categories must also contain `prompt` and `answer`:
 
@@ -420,6 +435,18 @@ Prioritise adequate coverage, meaningful variation and independent answerability
 
 Consider the resulting Anki review burden. Each additional entry contributes to the learner's future review workload, so batch size should remain proportionate to the amount of genuinely useful learning material. The suggested ranges are for a complete lesson batch, not a target number of new cards to introduce in a single study session.
 
+**Encoding the lesson sequence**
+
+For every newly generated lesson batch, include a `lesson_order` integer on every vocabulary and practice entry. This field is optional in historical JSON and must not be retroactively added to or used to renumber existing material.
+
+- Use one shared sequence across vocabulary and all six practice categories.
+- Start at `1` and use consecutive integers without duplicates or gaps.
+- Assign order according to the intended learning progression, regardless of category. Do not group all vocabulary first or all exercises of one category together unless that is genuinely the best teaching sequence.
+- Typically move from introducing or recognising new material, through supported contextual practice, towards more demanding retrieval and independent production. Adapt the sequence to the actual lesson rather than forcing a fixed template.
+- The order is local to the lesson file. Do not use it to reorder cards from different lesson files.
+- If a new batch has no meaningful sequencing requirement, still assign a sensible sequence; do not omit the field from only some entries.
+- Preserve all existing IDs and content. `lesson_order` controls sequence only and must never be used as an ID or as a replacement for category interleaving in historical files.
+
 ## 5. Pedagogical expectations
 
 The primary objective is to develop practical Bulgarian language competence, not to build a dictionary.
@@ -533,8 +560,8 @@ Before returning the JSON, check all of the following.
 - `schema_version` is exactly `3`.
 - Top-level structure contains `schema_version`, `description`, `vocabulary`, `practice` and `design_notes`.
 - All six practice categories are present, even when empty.
-- Vocabulary entries contain exactly the seven required vocabulary fields.
-- Every practice entry contains the required common fields.
+- Vocabulary entries contain all seven required vocabulary fields and may additionally contain `lesson_order`.
+- Every practice entry contains the required common fields and may additionally contain `lesson_order`.
 - Cloze, correction, dialogue and translation_cloze entries also contain `prompt` and `answer`.
 - No unsupported alternative category names or field names.
 - Every vocabulary entry represents one coherent learning unit.
@@ -577,7 +604,9 @@ Before returning the JSON, check all of the following.
 - No near-duplicate exercises have been created by making only superficial changes to wording, names, nouns, numbers, verbs or register.
 - Duplication has been checked both within and between all six practice categories, and against every supplied existing data file.
 - Repeated functional phrases are limited to cases where repetition is natural and pedagogically useful.
-- Category entries are ordered progressively, preserving a sensible learning sequence.
+- Every entry in a newly generated lesson batch has a `lesson_order` integer; historical entries are not required to have one.
+- `lesson_order` values are unique and consecutive across vocabulary and all six practice categories within the new lesson.
+- The sequence reflects a sensible pedagogical progression and is not merely grouped by category.
 - Material within each category is varied and reinforces related concepts.
 
 Return one complete JSON object suitable for saving as a new file under `data/`.
