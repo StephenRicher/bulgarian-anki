@@ -92,7 +92,7 @@ Each vocabulary entry uses the following fields:
 | `translit` | Bulgarian transliteration using Latin characters |
 | `en` | English meaning |
 | `bg_sentence` | Example sentence in Bulgarian |
-| `en_sentence` | English translation of the example sentence |
+| `en_sentence` | English translation of the example sentence; literal first, followed by a natural equivalent when they differ meaningfully |
 | `notes` | Relevant grammatical, linguistic or usage information |
 | `topic` | Descriptive topic used to organise the material |
 | `lesson_order` | Optional integer specifying the card's intended position within its lesson |
@@ -207,7 +207,7 @@ Requirements:
 - Use standard contemporary Bulgarian.
 - Always include the Bulgarian Cyrillic form.
 - Provide consistent Latin transliteration.
-- Use natural English translations rather than unnecessarily literal translations.
+- Prefer structurally faithful, literal English translations that preserve the Bulgarian sentence structure. Add a natural English equivalent when it differs meaningfully; do not silently replace the Bulgarian construction with an idiomatic English sentence.
 - Example sentences should demonstrate how the expression is actually used.
 - Include relevant grammatical information in notes, such as gender, plural forms, verb conjugation, aspect, prepositions or irregularities.
 - Use an empty string for notes when no explanation is necessary.
@@ -271,7 +271,7 @@ The following categories must also contain `prompt` and `answer`:
 Purpose: test understanding of Bulgarian.
 
 - `bg`: Bulgarian sentence, passage or dialogue.
-- `en`: accurate English translation.
+- `en`: accurate English translation. Give the structurally faithful literal translation first, then a natural equivalent where useful.
 - `translit`: transliteration of the Bulgarian text.
 - `notes`: relevant vocabulary, grammar or interpretation.
 
@@ -349,7 +349,7 @@ The corrected answer should preserve the intended meaning and appropriate regist
 Purpose: develop conversational competence and active Bulgarian production.
 
 - `bg`: complete Bulgarian dialogue.
-- `en`: complete English translation.
+- `en`: complete English translation, with a structurally faithful literal version first and a natural equivalent where useful.
 - `translit`: transliteration of the complete Bulgarian dialogue.
 - `prompt`: the complete English dialogue.
 - `answer`: the complete Bulgarian dialogue.
@@ -489,6 +489,20 @@ Vary sentence structures and contexts. Avoid producing many exercises that diffe
 
 Answers must be educational, not merely provide the correct Bulgarian sentence.
 
+**Literal and natural translations**
+
+The learner is a beginner and needs to understand how Bulgarian itself constructs meaning. Do not default to idiomatic English translations that conceal Bulgarian grammar or word order.
+
+- For sentences and expressions, provide a structurally faithful literal translation first. Preserve the Bulgarian construction as far as practical, even when the result sounds slightly unusual in English.
+- Where the literal translation differs meaningfully from ordinary English, also provide a natural English equivalent. Label the two clearly, for example: `Literal: In the salad there are tomatoes. Natural: The salad contains tomatoes.`
+- If the literal and natural translations are effectively identical, one translation is sufficient.
+- For individual vocabulary items, give the core meaning; add a literal explanation when the expression is idiomatic or its construction is not obvious.
+- Do not present a context-dependent natural translation as though it were the literal meaning. For example, explain that `Може ли?` literally means roughly “Is it possible?” and can function naturally as “Can I?”, “Can you?” or “Could you?” depending on context.
+- In `en`, `en_sentence` and other English translation fields, put the literal version first and the natural equivalent second where useful. Keep English exercise instructions and production cues natural and unambiguous; the literal-translation rule applies to translations of Bulgarian reference text.
+- Use `notes` to explain what the literal wording reveals, what the natural equivalent means in context, and any grammatical or idiomatic difference that would otherwise be hidden.
+
+
+
 Where relevant, explain:
 
 - Why the answer is correct.
@@ -572,7 +586,7 @@ Before returning the JSON, check all of the following.
 
 - Bulgarian text uses correct Cyrillic spelling.
 - Transliteration follows the convention used in the existing data.
-- English translations are accurate and natural.
+- English translations are accurate and structurally faithful: literal translations come first, with natural equivalents added where they clarify the intended meaning.
 - Bulgarian reference text (`bg`) is complete and correct, never an incomplete cloze prompt.
 - Exercise prompts are clear and unambiguous.
 - Answers correspond exactly to their prompts.
