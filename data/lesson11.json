@@ -1,0 +1,336 @@
+{
+  "schema_version": 3,
+  "description": "Edno School Level 1, Lesson 11: ordering quantities and portions, asking for a table for two to five people, using counted forms of masculine nouns, forming and using plural nouns, and saying that someone is hungry or thirsty. Includes cumulative restaurant and food practice.",
+  "vocabulary": [
+    {
+      "bg": "Чаша / бутилка / кана",
+      "translit": "Chasha / butilka / kana",
+      "en": "Glass or cup / bottle / jug",
+      "bg_sentence": "Искам една чаша вода и една бутилка сок.",
+      "en_sentence": "I want a glass of water and a bottle of juice.",
+      "notes": "These are feminine container nouns: една чаша, една бутилка, една кана. The container noun takes the feminine form of един/една/едно, regardless of the gender of the liquid: чаша кафе, бутилка мляко, кана лимонада.",
+      "topic": "containers-and-measures"
+    },
+    {
+      "bg": "Чиния / купа / порция",
+      "translit": "Chiniya / kupa / portsia",
+      "en": "Plate / bowl / portion",
+      "bg_sentence": "Една порция мусака и една купа таратор, моля.",
+      "en_sentence": "One portion of moussaka and one bowl of tarator, please.",
+      "notes": "All three nouns are feminine: една чиния, една купа, една порция. They are used to order food by the serving or container.",
+      "topic": "serving-measures"
+    },
+    {
+      "bg": "Филия / парче",
+      "translit": "Filiya / parche",
+      "en": "Slice / piece",
+      "bg_sentence": "Искам две филии хляб и едно парче торта.",
+      "en_sentence": "I want two slices of bread and one piece of cake.",
+      "notes": "Филия is feminine; парче is neuter. The plural forms are филии and парчета. The gender of the measure word determines the form of one: една филия, едно парче.",
+      "topic": "portion-words"
+    },
+    {
+      "bg": "Пакет / кутия",
+      "translit": "Paket / kutiya",
+      "en": "Packet / box",
+      "bg_sentence": "Купувам един пакет ориз и една кутия бонбони.",
+      "en_sentence": "I am buying a packet of rice and a box of chocolates.",
+      "notes": "Пакет is masculine (един пакет); кутия is feminine (една кутия). The measure word, not the item inside it, determines the gender of един/една/едно.",
+      "topic": "packaging-and-measures"
+    },
+    {
+      "bg": "Лъжица / вилица / нож",
+      "translit": "Lazhitsa / vilitsa / nozh",
+      "en": "Spoon / fork / knife",
+      "bg_sentence": "На масата има две лъжици, две вилици и два ножа.",
+      "en_sentence": "There are two spoons, two forks and two knives on the table.",
+      "notes": "Лъжица and вилица are feminine; нож is masculine. The counted form after два is ножа, while the ordinary plural is ножове: два ножа, но много ножове.",
+      "topic": "cutlery"
+    },
+    {
+      "bg": "Гладен / гладна / гладно / гладни",
+      "translit": "Gladen / gladna / gladno / gladni",
+      "en": "Hungry (masculine / feminine / neuter / plural)",
+      "bg_sentence": "Иван е гладен, Мария е гладна, а децата са гладни.",
+      "en_sentence": "Ivan is hungry, Maria is hungry, and the children are hungry.",
+      "notes": "The adjective changes to agree with the person: аз съм гладен (male speaker), аз съм гладна (female speaker), то е гладно, ние/вие/те сме/сте/са гладни. The course also shows the shortened word order: Гладен съм / Гладна си.",
+      "topic": "hunger-and-thirst"
+    },
+    {
+      "bg": "Жаден / жадна / жадно / жадни",
+      "translit": "Zhaden / zhadna / zhadno / zhadni",
+      "en": "Thirsty (masculine / feminine / neuter / plural)",
+      "bg_sentence": "Кучето е жадно, а ние сме жадни.",
+      "en_sentence": "The dog is thirsty, and we are thirsty.",
+      "notes": "The adjective agrees with the subject: той е жаден, тя е жадна, то е жадно, те са жадни. Compare гладен (hungry).",
+      "topic": "hunger-and-thirst"
+    },
+    {
+      "bg": "Гладен съм / Жаден съм",
+      "translit": "Gladen sam / Zhaden sam",
+      "en": "I am hungry / I am thirsty (masculine speaker)",
+      "bg_sentence": "Гладен съм и жаден съм. Искам сандвич и вода.",
+      "en_sentence": "Hungry am I and thirsty am I. I want a sandwich and water.",
+      "notes": "The adjective can come before съм: Гладен съм. The alternative order Аз съм гладен is also correct. A female speaker says Гладна съм / Жадна съм. The adjective agrees with the speaker, not with the food or drink.",
+      "topic": "hunger-and-thirst"
+    },
+    {
+      "bg": "Двама / трима / четирима / петима",
+      "translit": "Dvama / trima / chetirima / petima",
+      "en": "Two / three / four / five people",
+      "bg_sentence": "Имате ли маса за трима?",
+      "en_sentence": "Do you have a table for three people?",
+      "notes": "Use these special number forms when counting people in the restaurant expression маса за двама/трима/четирима/петима. They are not the ordinary forms два/три/четири/пет used with objects.",
+      "topic": "counting-people"
+    },
+    {
+      "bg": "Много ... / Колко ...? / Няколко ...",
+      "translit": "Mnogo ... / Kolko ...? / Nyakolko ...",
+      "en": "Many ... / How many ...? / Several ...",
+      "bg_sentence": "Колко чинии има? Има много чинии и няколко чаши.",
+      "en_sentence": "How many plates are there? There are many plates and several glasses.",
+      "notes": "These quantity words are followed by the plural form: много чинии, колко чаши, няколко ножа. With masculine countable nouns, the special counted form is used after колко and няколко as shown in the lesson: колко ножа, няколко ножа.",
+      "topic": "plural-quantity-questions"
+    },
+    {
+      "bg": "Броима форма на мъжките съществителни",
+      "translit": "Broima forma na maz hkite sashtestvitelni",
+      "en": "Counted form of masculine nouns",
+      "bg_sentence": "Искам два домата и три лимона.",
+      "en_sentence": "I want two tomatoes and three lemons.",
+      "notes": "The lesson presents a special counted form for masculine nouns denoting objects: the form commonly ends in -а after numbers such as два, три, седем and сто, and after колко/няколко in the examples. Compare the ordinary plural домати/лимони with the counted forms два домата/три лимона. Follow the forms taught for each noun; not every masculine plural is formed in the same way.",
+      "topic": "counted-masculine-nouns"
+    },
+    {
+      "bg": "Много кафе / кафета; много кучета / менюта",
+      "translit": "Mnogo kafe / kafeta; mnogo kucheta / menyuta",
+      "en": "Many coffees; many dogs / menus",
+      "bg_sentence": "В кафенето има много кафета, а в парка има много кучета.",
+      "en_sentence": "There are many coffees in the café, and many dogs in the park.",
+      "notes": "The lesson shows the plural ending -та for several neuter nouns: кафе → кафета, куче → кучета, меню → менюта, такси → таксита. Other neuter nouns have different plural forms, for example масло → масла and яйце → яйца.",
+      "topic": "neuter-plural-forms"
+    },
+    {
+      "bg": "Олио / орехи",
+      "translit": "Olio / orehi",
+      "en": "Cooking oil / walnuts",
+      "bg_sentence": "В таратора има чесън, олио и орехи.",
+      "en_sentence": "Tarator contains garlic, cooking oil and walnuts.",
+      "notes": "These ingredients appear in the supplementary reading about таратор. Олио is neuter; орехи is the plural of the masculine noun орех.",
+      "topic": "tarator-ingredients"
+    }
+  ],
+  "practice": {
+    "comprehension": [
+      {
+        "id": "l11-comp-001",
+        "bg": "Знаете ли какво е таратор? Таратор е популярна българска супа. В тази супа има краставици, кисело мляко и малко вода. Има още чесън, олио и орехи. Обикновено ядем студен таратор.",
+        "translit": "Znaete li kakvo e tarator? Tarator e populyarna balgarska supa. V tazi supa ima krastavitsi, kiselo mlyako i malko voda. Ima oshte chesan, olio i orehi. Obiknoveno yadem studen tarator.",
+        "en": "Do you know what tarator is? Tarator is a popular Bulgarian soup. In this soup there are cucumbers, yoghurt and a little water. There is also garlic, cooking oil and walnuts. We usually eat cold tarator.",
+        "notes": "The literal structure В тази супа има is “In this soup there is/are”; natural English uses “This soup contains”. Още means “also / more”. The passage is from the supplementary Lesson 11 reading.",
+        "stage": "lesson-11-tarator-reading"
+      },
+      {
+        "id": "l11-comp-002",
+        "bg": "В България хората обичат дълго кафе със захар. Българите обичат също чай с мед. В Америка предпочитат кафе „Американо“ – кафе с много вода. А във Великобритания предпочитат чай с мляко.",
+        "translit": "V Balgariya horata obichat dalgo kafe sas zahar. Balgarite obichat sashto chay s med. V Amerika predpochitat kafe Amerikano – kafe s mnogo voda. A vav Velikobritaniya predpochitat chay s mlyako.",
+        "en": "In Bulgaria, people like long coffee with sugar. Bulgarians also like tea with honey. In America, people prefer Americano coffee – coffee with a lot of water. In the United Kingdom, people prefer tea with milk.",
+        "notes": "Също means “also”. Предпочитат is the third-person plural form of предпочитам, already used in earlier course material. The passage contrasts drink preferences in three places.",
+        "stage": "lesson-11-drink-preferences-reading"
+      },
+      {
+        "id": "l11-comp-003",
+        "bg": "Ива и Жоро са в ресторанта. Те са гладни и жадни. Поръчват две порции пържени картофи, три чаши вода и едно парче торта. След това искат и две кафета.",
+        "translit": "Iva i Zhoro sa v restoranta. Te sa gladni i zhadni. Porachvat dve portsii parzheni kartofi, tri chashi voda i edno parche torta. Sled tova iskat i dve kafeta.",
+        "en": "Iva and Zhoro are in the restaurant. They are hungry and thirsty. They order two portions of chips, three glasses of water and one piece of cake. Afterwards they also want two coffees.",
+        "notes": "Гладни and жадни are plural adjective forms agreeing with Ива и Жоро. Две порции and три чаши use the gender of the measure noun; едно парче uses neuter едно. Кафета is the plural of кафе.",
+        "stage": "lesson-11-restaurant-quantities"
+      }
+    ],
+    "production": [
+      {
+        "id": "l11-prod-001",
+        "bg": "Имате ли маса за двама?",
+        "translit": "Imate li masa za dvama?",
+        "en": "Ask a restaurant politely whether it has a table for two people.",
+        "notes": "Use the polite/plural form имате ли. The special form двама is used for two people; do not use два in маса за двама.",
+        "stage": "lesson-11-table-reservations"
+      },
+      {
+        "id": "l11-prod-002",
+        "bg": "Гладен съм и жаден съм. Може ли една чаша вода и един сандвич?",
+        "translit": "Gladen sam i zhaden sam. Mozhe li edna chasha voda i edin sandvich?",
+        "en": "Say that you are hungry and thirsty, then ask for a glass of water and a sandwich.",
+        "notes": "A male speaker uses гладен and жаден. Both agree with the speaker. Една agrees with the feminine measure noun чаша; един agrees with masculine сандвич.",
+        "stage": "lesson-11-hunger-thirst-and-ordering"
+      },
+      {
+        "id": "l11-prod-003",
+        "bg": "Искам две порции мусака и три чаши вода, моля.",
+        "translit": "Iskam dve portsii musaka i tri chashi voda, molya.",
+        "en": "Order two portions of moussaka and three glasses of water, please.",
+        "notes": "The number agrees with the measure noun: две порции (feminine) and три чаши (feminine). The food or drink after the measure word does not determine the number form.",
+        "stage": "lesson-11-ordering-portions"
+      },
+      {
+        "id": "l11-prod-004",
+        "bg": "Имате ли маса за четирима? Искаме меню, моля.",
+        "translit": "Imate li masa za chetirima? Iskame menyu, molya.",
+        "en": "Ask for a table for four people and say that you would like a menu.",
+        "notes": "Четирима is the special form for four people. Искаме is the first-person plural form of искам, meaning “we want”.",
+        "stage": "lesson-11-table-reservations"
+      }
+    ],
+    "cloze": [
+      {
+        "id": "l11-cloze-001",
+        "bg": "На масата има три ножа.",
+        "translit": "Na masata ima tri nozha.",
+        "prompt": "There are three knives on the table.\\nНа масата има три ___.",
+        "answer": "ножа",
+        "en": "There are three knives on the table.",
+        "notes": "Нож is masculine. Its ordinary plural is ножове, but the counted form used after три in this lesson is ножа.",
+        "stage": "lesson-11-counted-masculine-forms"
+      },
+      {
+        "id": "l11-cloze-002",
+        "bg": "В кухнята има две кучета и три менюта.",
+        "translit": "V kuhnyata ima dve kucheta i tri menyuta.",
+        "prompt": "There are two dogs and three menus in the kitchen.\\nВ кухнята има две ___ и три ___.",
+        "answer": "кучета; менюта",
+        "en": "There are two dogs and three menus in the kitchen.",
+        "notes": "Куче and меню are neuter nouns. The plural forms shown in the lesson end in -та: кучета and менюта. Use две with both neuter plural nouns.",
+        "stage": "lesson-11-neuter-plurals"
+      },
+      {
+        "id": "l11-cloze-003",
+        "bg": "Искам две яйца и три ябълки.",
+        "translit": "Iskam dve yaytsa i tri yabalki.",
+        "prompt": "I want two eggs and three apples.\\nИскам две ___ и три ___.",
+        "answer": "яйца; ябълки",
+        "en": "I want two eggs and three apples.",
+        "notes": "Яйце has the plural яйца, and ябълка has the plural ябълки. Use две with both plural forms; the worksheet marks яйце as an irregular plural.",
+        "stage": "lesson-11-plural-forms"
+      },
+      {
+        "id": "l11-cloze-004",
+        "bg": "Мария е гладна, а Иван е жаден.",
+        "translit": "Mariya e gladna, a Ivan e zhaden.",
+        "prompt": "Maria is hungry, while Ivan is thirsty.\\nМария е ___, а Иван е ___.",
+        "answer": "гладна; жаден",
+        "en": "Maria is hungry, while Ivan is thirsty.",
+        "notes": "Гладна agrees with the feminine name Мария. Жаден agrees with the masculine name Иван. Choose the adjective ending from the person described.",
+        "stage": "lesson-11-adjective-agreement"
+      },
+      {
+        "id": "l11-cloze-005",
+        "bg": "Колко хладилника има? Има два хладилника.",
+        "translit": "Kolko hladilnika ima? Ima dva hladilnika.",
+        "prompt": "How many fridges are there? There are two fridges.\\nКолко ___ има? Има два ___.",
+        "answer": "хладилника; хладилника",
+        "en": "How many fridges are there? There are two fridges.",
+        "notes": "The lesson's counted form for хладилник is хладилника, used after колко and after два. Its ordinary plural is хладилници.",
+        "stage": "lesson-11-counted-masculine-forms"
+      }
+    ],
+    "correction": [
+      {
+        "id": "l11-corr-001",
+        "bg": "Искам две ябълки.",
+        "translit": "Iskam dve yabalki.",
+        "prompt": "Искам два ябълки.",
+        "answer": "Искам две ябълки.",
+        "en": "I want two apples.",
+        "notes": "Ябълка is feminine. Use две, not два, with feminine nouns: две ябълки.",
+        "stage": "lesson-11-two-or-two-feminine"
+      },
+      {
+        "id": "l11-corr-002",
+        "bg": "На масата има три ножа.",
+        "translit": "Na masata ima tri nozha.",
+        "prompt": "На масата има три ножове.",
+        "answer": "На масата има три ножа.",
+        "en": "There are three knives on the table.",
+        "notes": "Ножове is the ordinary plural, but after три the counted form ножа is used in the pattern taught in this lesson.",
+        "stage": "lesson-11-counted-masculine-forms"
+      },
+      {
+        "id": "l11-corr-003",
+        "bg": "Мария е гладна.",
+        "translit": "Mariya e gladna.",
+        "prompt": "Мария е гладен.",
+        "answer": "Мария е гладна.",
+        "en": "Maria is hungry.",
+        "notes": "The adjective must agree with the feminine subject Мария: гладна, not the masculine form гладен.",
+        "stage": "lesson-11-adjective-agreement"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "l11-dialogue-001",
+        "bg": "Клиент: Добър вечер! Имате ли маса за трима?\\nСервитьор: Да, разбира се. Заповядайте!\\nКлиент: Благодаря. Може ли меню?\\nСервитьор: Разбира се. Искате ли нещо за пиене?\\nКлиент: Да, една кана вода и две чаши сок, моля.\\nСервитьор: Нещо друго?\\nКлиент: Да, две порции мусака и една купа таратор.",
+        "translit": "Klient: Dobar vecher! Imate li masa za trima?\\nServityor: Da, razbira se. Zapovyadayte!\\nKlient: Blagodarya. Mozhe li menyu?\\nServityor: Razbira se. Iskate li neshto za piyene?\\nKlient: Da, edna kana voda i dve chashi sok, molya.\\nServityor: Neshto drugo?\\nKlient: Da, dve portsii musaka i edna kupa tarator.",
+        "en": "Customer: Good evening! Do you have a table for three?\\nWaiter: Yes, of course. Please, come in!\\nCustomer: Thank you. Could I have a menu?\\nWaiter: Of course. Would you like something to drink?\\nCustomer: Yes, a jug of water and two glasses of juice, please.\\nWaiter: Anything else?\\nCustomer: Yes, two portions of moussaka and one bowl of tarator.",
+        "prompt": "Customer: Good evening! Do you have a table for three?\\nWaiter: Yes, of course. Please, come in!\\nCustomer: Thank you. Could I have a menu?\\nWaiter: Of course. Would you like something to drink?\\nCustomer: Yes, a jug of water and two glasses of juice, please.\\nWaiter: Anything else?\\nCustomer: Yes, two portions of moussaka and one bowl of tarator.",
+        "answer": "Клиент: Добър вечер! Имате ли маса за трима?\\nСервитьор: Да, разбира се. Заповядайте!\\nКлиент: Благодаря. Може ли меню?\\nСервитьор: Разбира се. Искате ли нещо за пиене?\\nКлиент: Да, една кана вода и две чаши сок, моля.\\nСервитьор: Нещо друго?\\nКлиент: Да, две порции мусака и една купа таратор.",
+        "notes": "This dialogue combines the table-for-people expression with quantities using container and serving nouns. Трима counts people; една agrees with кана; две agrees with чаши and порции. The English prompt is intended for translation into Bulgarian.",
+        "stage": "lesson-11-restaurant-dialogue"
+      },
+      {
+        "id": "l11-dialogue-002",
+        "bg": "Сервитьор: Добър ден! Гладни ли сте?\\nКлиент: Да, много сме гладни и жадни.\\nСервитьор: Какво ще искате?\\nКлиент: Една купа таратор, две филии хляб и три кюфтета, моля.\\nСервитьор: Искате ли нещо за пиене?\\nКлиент: Да, две кафета и една бутилка вода.",
+        "translit": "Servityor: Dobar den! Gladni li ste?\\nKlient: Da, mnogo sme gladni i zhadni.\\nServityor: Kakvo shte iskate?\\nKlient: Edna kupa tarator, dve filii hlyab i tri kyufteta, molya.\\nServityor: Iskate li neshto za piyene?\\nKlient: Da, dve kafeta i edna butilka voda.",
+        "en": "Waiter: Good afternoon! Are you hungry?\\nCustomer: Yes, we are very hungry and thirsty.\\nWaiter: What would you like?\\nCustomer: One bowl of tarator, two slices of bread and three meatballs, please.\\nWaiter: Would you like something to drink?\\nCustomer: Yes, two coffees and one bottle of water.",
+        "prompt": "Waiter: Good afternoon! Are you hungry?\\nCustomer: Yes, we are very hungry and thirsty.\\nWaiter: What would you like?\\nCustomer: One bowl of tarator, two slices of bread and three meatballs, please.\\nWaiter: Would you like something to drink?\\nCustomer: Yes, two coffees and one bottle of water.",
+        "answer": "Сервитьор: Добър ден! Гладни ли сте?\\nКлиент: Да, много сме гладни и жадни.\\nСервитьор: Какво ще искате?\\nКлиент: Една купа таратор, две филии хляб и три кюфтета, моля.\\nСервитьор: Искате ли нещо за пиене?\\nКлиент: Да, две кафета и една бутилка вода.",
+        "notes": "Гладни and жадни are plural because the waiter addresses a group. Две филии agrees with feminine филия; три кюфтета uses the plural of the neuter noun кюфте. The dialogue reuses familiar restaurant language while practising the new quantity forms.",
+        "stage": "lesson-11-restaurant-dialogue"
+      }
+    ],
+    "translation_cloze": [
+      {
+        "id": "l11-tcloze-001",
+        "bg": "Искам две кафета и една чаша вода.",
+        "translit": "Iskam dve kafeta i edna chasha voda.",
+        "en": "I want two coffees and one glass of water.",
+        "prompt": "I want two coffees and one glass of water.\\nИскам две ___ и една чаша вода.",
+        "answer": "кафета",
+        "notes": "Кафе is neuter and takes the plural form кафета. Use две with the neuter plural form in this lesson's example pattern.",
+        "stage": "lesson-11-neuter-plurals-and-measures"
+      },
+      {
+        "id": "l11-tcloze-002",
+        "bg": "Ние сме жадни, но не сме гладни.",
+        "translit": "Nie sme zhadni, no ne sme gladni.",
+        "en": "We are thirsty, but we are not hungry.",
+        "prompt": "We are thirsty, but we are not hungry.\\nНие сме ___, но не сме гладни.",
+        "answer": "жадни",
+        "notes": "With ние, both adjectives take the plural form ending in -и: жадни and гладни. The negative не comes before сме.",
+        "stage": "lesson-11-adjective-agreement"
+      },
+      {
+        "id": "l11-tcloze-003",
+        "bg": "Колко чинии има? Има четири чинии.",
+        "translit": "Kolko chinii ima? Ima chetiri chinii.",
+        "en": "How many plates are there? There are four plates.",
+        "prompt": "How many plates are there? There are four plates.\\nКолко ___ има? Има четири ___.",
+        "answer": "чинии; чинии",
+        "notes": "Чиния is feminine; its plural is чинии. The same plural form is used after колко and after четири.",
+        "stage": "lesson-11-plural-quantity-questions"
+      }
+    ]
+  },
+  "design_notes": [
+    "This batch is based on the Lesson 11 slide deck, the accompanying worksheet titled “Маса за двама, моля!”, and the supplementary two-page exercise sheet. The main aims are ordering a specific number of items, asking for a table for two to five people, and saying that someone is hungry or thirsty.",
+    "The new measure and container vocabulary is grouped by function: drinking containers, serving measures, slice/piece words, packaging, and cutlery. In phrases such as чаша кафе or бутилка вода, the gender of the measure noun determines един/една/едно.",
+    "The slide deck distinguishes ordinary plurals from counted forms of masculine nouns. Examples include домати versus два домата, сокове versus два сока, хладилници versus два хладилника, and ножове versus два ножа. The notes describe only the forms demonstrated in the lesson and do not generalise the pattern beyond the source examples.",
+    "The source shows feminine plural forms such as чинии, чаши, купи and филии; neuter forms such as кафета, кучета, менюта and таксита; and masculine forms such as домати, лимони, ножове and шкафове. The worksheet separately flags яйце as an irregular plural; the supplementary reading uses the forms таратор, краставици, кисело мляко, чесън, олио and орехи.",
+    "Гладен and жаден are practised as adjective paradigms with gender and number agreement. The slide deck explicitly shows both word orders Аз съм гладен and Гладен съм; the vocabulary notes preserve this distinction.",
+    "The special people-counting forms двама, трима, четирима and петима are used only for people in expressions such as маса за двама. Object quantities continue to use два/две and the ordinary number system.",
+    "The supplementary reading about Bulgarian drink preferences is included as a comprehension passage. It uses the source's wording about дълго кафе със захар, чай с мед, Americano coffee with much water, and tea with milk in the United Kingdom.",
+    "The supplementary tarator reading is reproduced as a comprehension passage. Its ingredient list is not expanded beyond the supplied text.",
+    "The source includes listening exercises whose audio transcripts were not supplied. No missing listening answers or dialogue details have been invented; all generated material is based on visible written examples and explicitly taught forms.",
+    "Practice IDs use the new l11- prefix and are sequential within each category. The existing Lessons 1–10 data contains 193 practice IDs and 160 vocabulary entries; the new vocabulary expressions were checked against the existing vocabulary keys.",
+    "English translations retain Bulgarian structure where it clarifies the grammar, with a natural English equivalent where useful. For example, В тази супа има is explained literally as “In this soup there is/are” and naturally as “This soup contains”."
+  ]
+}

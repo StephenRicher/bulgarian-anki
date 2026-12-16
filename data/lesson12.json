@@ -1,0 +1,280 @@
+{
+  "schema_version": 3,
+  "description": "Edno School Level 1, Lesson 12: cumulative review of food and drink vocabulary, plural nouns, counted masculine forms, daily routine verbs, telling the time, describing hunger and thirst, and ordering in a restaurant. The lesson consolidates material from Lessons 7–11 and practises it in connected contexts.",
+  "vocabulary": [
+    {
+      "bg": "Напитка",
+      "translit": "Napitka",
+      "en": "Drink; beverage",
+      "bg_sentence": "В ресторанта избирам студена напитка.",
+      "en_sentence": "In the restaurant, I choose a cold drink.",
+      "notes": "Feminine noun: една напитка. Plural: напитки. The lesson's new-words slide gives the pair една напитка, много напитки.",
+      "topic": "food-and-drink",
+      "lesson_order": 1
+    },
+    {
+      "bg": "Вкусен / вкусна / вкусно / вкусни",
+      "translit": "Vkusen / vkusna / vkusno / vkusni",
+      "en": "Tasty; delicious (masculine / feminine / neuter / plural)",
+      "bg_sentence": "Салатата е вкусна, а сокът е вкусен.",
+      "en_sentence": "The salad is tasty, and the juice is tasty.",
+      "notes": "The adjective changes to agree with the noun: вкусен сок (masculine), вкусна салата (feminine), вкусно ястие (neuter), вкусни десерти (plural). The lesson presents all four forms.",
+      "topic": "adjective-agreement",
+      "lesson_order": 2
+    },
+    {
+      "bg": "Винаги",
+      "translit": "Vinagi",
+      "en": "Always",
+      "bg_sentence": "Ива винаги закусва в осем часа.",
+      "en_sentence": "Iva always has breakfast at eight o'clock.",
+      "notes": "An adverb of frequency meaning “always”. It can appear before the verb, as in винаги закусва.",
+      "topic": "frequency-and-routines",
+      "lesson_order": 3
+    },
+    {
+      "bg": "Пример",
+      "translit": "Primer",
+      "en": "Example",
+      "bg_sentence": "Давам един пример.",
+      "en_sentence": "I give one example.",
+      "notes": "Masculine noun: един пример. Plural: примери. The lesson's new-words slide includes един пример.",
+      "topic": "classroom-language",
+      "lesson_order": 4
+    }
+  ],
+  "practice": {
+    "comprehension": [
+      {
+        "id": "l12-comp-001",
+        "bg": "В събота Ива и Жоро стават в девет часа. Ива закусва яйца и хляб, а Жоро пие кафе с мляко. На обяд те купуват домати, ябълки и две бутилки вода. Вечерта са гладни и поръчват две салати и три кюфтета.",
+        "translit": "V sabota Iva i Zhoro stavat v devet chasa. Iva zakusva yaytsa i hlyab, a Zhoro pie kafe s mlyako. Na obyad te kupuvat domati, yabalki i dve butilki voda. Vecherta sa gladni i porachvat dve salati i tri kyufteta.",
+        "en": "On Saturday, Iva and Zhoro get up at nine o'clock. Iva has eggs and bread for breakfast, while Zhoro drinks coffee with milk. At lunch they buy tomatoes, apples and two bottles of water. In the evening they are hungry and order two salads and three meatballs.",
+        "notes": "Literal structure: вечерта са гладни = “in the evening they are hungry”. Notice the feminine measure noun бутилка takes две, while кюфте is neuter and has the plural кюфтета. This passage combines routines, meals, shopping and restaurant quantities.",
+        "stage": "lesson-12-cumulative-weekend",
+        "lesson_order": 5
+      },
+      {
+        "id": "l12-comp-002",
+        "bg": "В ресторанта има много напитки. Мария иска студена вода, а Петър иска портокалов сок. Те поръчват една голяма салата и два сандвича. Салатата е вкусна, но сандвичите са малки.",
+        "translit": "V restoranta ima mnogo napitki. Mariya iska studena voda, a Petar iska portokalov sok. Te porachvat edna golyama salata i dva sandvicha. Salatata e vkusna, no sandvichite sa malki.",
+        "en": "In the restaurant there are many drinks. Maria wants cold water, and Petar wants orange juice. They order one large salad and two sandwiches. The salad is tasty, but the sandwiches are small.",
+        "notes": "В ресторанта има literally means “In the restaurant there are”; naturally, “The restaurant has”. Напитки is the feminine plural of напитка. Два сандвича is the counted form used with a masculine noun after два.",
+        "stage": "lesson-12-drinks-and-adjectives",
+        "lesson_order": 6
+      },
+      {
+        "id": "l12-comp-003",
+        "bg": "Ние обядваме в един часа. След това пазаруваме от пазара. Купуваме три лимона, четири краставици и пет домата. Вкъщи правим салата. Тя е много вкусна.",
+        "translit": "Nie obyadvame v edin chasa. Sled tova pazaruvame ot pazara. Kupuvame tri limona, chetiri krastavitsi i pet domata. Vkashti pravim salata. Tya e mnogo vkusna.",
+        "en": "We have lunch at one o'clock. After that, we shop at the market. We buy three lemons, four cucumbers and five tomatoes. At home we make a salad. It is very tasty.",
+        "notes": "After numbers such as три and пет, the lesson uses the counted masculine forms лимона and домата, rather than the ordinary plural лимони and домати. Краставици is the ordinary feminine plural.",
+        "stage": "lesson-12-market-and-counted-forms",
+        "lesson_order": 7
+      }
+    ],
+    "production": [
+      {
+        "id": "l12-prod-001",
+        "bg": "Винаги закусвам в седем и половина. Обикновено ям сандвич и пия чай.",
+        "translit": "Vinagi zakusvam v sedem i polovina. Obiknoveno yam sandvich i piya chay.",
+        "en": "Say what time you always have breakfast and what you usually eat and drink.",
+        "notes": "Use the first-person forms закусвам, ям and пия. The time expression в седем и половина means “at half past seven”. Винаги means “always”; обикновено means “usually” and is included as familiar contextual language only if already known from the course.",
+        "stage": "lesson-12-routine-production",
+        "lesson_order": 8
+      },
+      {
+        "id": "l12-prod-002",
+        "bg": "Днес съм жадна, но не съм гладна. Искам една студена напитка.",
+        "translit": "Dnes sam zhadna, no ne sam gladna. Iskam edna studena napitka.",
+        "en": "A female speaker: say that you are thirsty today but not hungry, and ask for a cold drink.",
+        "notes": "The speaker is female, so use жадна and гладна. Напитка is feminine, so the phrase is една студена напитка. A male speaker would say жаден and гладен.",
+        "stage": "lesson-12-gender-agreement-production",
+        "lesson_order": 9
+      },
+      {
+        "id": "l12-prod-003",
+        "bg": "В ресторанта поръчваме две салати, три сока и четири кюфтета.",
+        "translit": "V restoranta porachvame dve salati, tri soka i chetiri kyufteta.",
+        "en": "Say that you are ordering two salads, three juices and four meatballs in the restaurant.",
+        "notes": "Две agrees with feminine салати. Сок is masculine and uses the counted form сока after три. Кюфте is neuter and has the plural кюфтета after четири.",
+        "stage": "lesson-12-ordering-quantities-production",
+        "lesson_order": 10
+      },
+      {
+        "id": "l12-prod-004",
+        "bg": "Какви напитки има в менюто? Искам една вода и два портокалови сока.",
+        "translit": "Kakvi napitki ima v menyuto? Iskam edna voda i dva portokalovi soka.",
+        "en": "Ask what drinks are on the menu, then order one water and two orange juices.",
+        "notes": "Какви agrees with plural напитки. Има is the third-person singular form used in the availability pattern. Два is used with masculine сок in its counted form сока.",
+        "stage": "lesson-12-restaurant-questions-production",
+        "lesson_order": 11
+      }
+    ],
+    "cloze": [
+      {
+        "id": "l12-cloze-001",
+        "bg": "Мария и Петър са гладни и жадни.",
+        "translit": "Mariya i Petar sa gladni i zhadni.",
+        "prompt": "Maria and Peter are hungry and thirsty.\\nМария и Петър са ___ и ___.",
+        "answer": "гладни; жадни",
+        "en": "Maria and Peter are hungry and thirsty.",
+        "notes": "The compound subject contains two people, so both adjectives take the plural form: гладни and жадни.",
+        "stage": "lesson-12-adjective-agreement-cloze",
+        "lesson_order": 12
+      },
+      {
+        "id": "l12-cloze-002",
+        "bg": "В хладилника има много ябълки и домати.",
+        "translit": "V hladilnika ima mnogo yabalki i domati.",
+        "prompt": "There are many apples and tomatoes in the fridge.\\nВ хладилника има много ___ и ___.",
+        "answer": "ябълки; домати",
+        "en": "Literal: In the fridge there are many apples and tomatoes. Natural: The fridge has lots of apples and tomatoes.",
+        "notes": "Ябълка forms the feminine plural ябълки. Домат forms the ordinary masculine plural домати. After много, use the ordinary plural, not the counted form домата.",
+        "stage": "lesson-12-ordinary-plurals-cloze",
+        "lesson_order": 13
+      },
+      {
+        "id": "l12-cloze-003",
+        "bg": "Те поръчват три сока и два сандвича.",
+        "translit": "Te porachvat tri soka i dva sandvicha.",
+        "prompt": "They order three juices and two sandwiches.\\nТе ___ три сока и два сандвича.",
+        "answer": "поръчват",
+        "en": "They order three juices and two sandwiches.",
+        "notes": "Поръчват is the third-person plural form of поръчвам, used with те. The masculine counted forms are сока after три and сандвича after два.",
+        "stage": "lesson-12-verb-and-counted-forms-cloze",
+        "lesson_order": 14
+      },
+      {
+        "id": "l12-cloze-004",
+        "bg": "В осем часа закусвам, а в един часа обядвам.",
+        "translit": "V osem chasa zakusvam, a v edin chasa obyadvam.",
+        "prompt": "At eight o'clock I have breakfast, and at one o'clock I have lunch.\\nВ осем часа ___, а в един часа ___.",
+        "answer": "закусвам; обядвам",
+        "en": "At eight o'clock I have breakfast, and at one o'clock I have lunch.",
+        "notes": "Both verbs are first-person singular present forms: закусвам (I have breakfast) and обядвам (I have lunch).",
+        "stage": "lesson-12-routine-verbs-cloze",
+        "lesson_order": 15
+      }
+    ],
+    "correction": [
+      {
+        "id": "l12-corr-001",
+        "bg": "Искам две напитки и три сока.",
+        "translit": "Iskam dve napitki i tri soka.",
+        "prompt": "Искам два напитки и три сокове.",
+        "answer": "Искам две напитки и три сока.",
+        "en": "I want two drinks and three juices.",
+        "notes": "Напитка is feminine, so use две напитки. Сок is masculine; after три, use the counted form сока, not the ordinary plural сокове.",
+        "stage": "lesson-12-correction-number-forms",
+        "lesson_order": 16
+      },
+      {
+        "id": "l12-corr-002",
+        "bg": "Иван е гладен, а Мария е жадна.",
+        "translit": "Ivan e gladen, a Mariya e zhadna.",
+        "prompt": "Иван е гладна, а Мария е жаден.",
+        "answer": "Иван е гладен, а Мария е жадна.",
+        "en": "Ivan is hungry, and Maria is thirsty.",
+        "notes": "The adjectives agree with the people: Мария is feminine (гладна); Иван is masculine (жаден).",
+        "stage": "lesson-12-correction-adjective-agreement",
+        "lesson_order": 17
+      },
+      {
+        "id": "l12-corr-003",
+        "bg": "Ние купуваме четири лимона от пазара.",
+        "translit": "Nie kupuvame chetiri limona ot pazara.",
+        "prompt": "Ние купуваме четири лимони от пазара.",
+        "answer": "Ние купуваме четири лимона от пазара.",
+        "en": "We buy four lemons at the market.",
+        "notes": "Лимон is masculine. After четири, use the counted form лимона, not the ordinary plural лимони.",
+        "stage": "lesson-12-correction-counted-masculine",
+        "lesson_order": 18
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "l12-dialogue-001",
+        "bg": "Клиент: Добър ден! Какви напитки имате?\\nСервитьор: Имаме вода, сок и лимонада.\\nКлиент: Две чаши вода и един портокалов сок, моля.\\nСервитьор: Искате ли нещо за ядене?\\nКлиент: Да, една салата и три кюфтета.\\nСервитьор: Разбира се. Салатата е много вкусна.",
+        "translit": "Klient: Dobar den! Kakvi napitki imate?\\nServityor: Imame voda, sok i limonada.\\nKlient: Dve chashi voda i edin portokalov sok, molya.\\nServityor: Iskate li neshto za yადene?\\nKlient: Da, edna salata i tri kyufteta.\\nServityor: Razbira se. Salatata e mnogo vkusna.",
+        "en": "Customer: Good afternoon! What drinks do you have?\\nWaiter: We have water, juice and lemonade.\\nCustomer: Two glasses of water and one orange juice, please.\\nWaiter: Would you like something to eat?\\nCustomer: Yes, one salad and three meatballs.\\nWaiter: Of course. The salad is very tasty.",
+        "prompt": "Customer: Good afternoon! What drinks do you have?\\nWaiter: We have water, juice and lemonade.\\nCustomer: Two glasses of water and one orange juice, please.\\nWaiter: Would you like something to eat?\\nCustomer: Yes, one salad and three meatballs.\\nWaiter: Of course. The salad is very tasty.",
+        "answer": "Клиент: Добър ден! Какви напитки имате?\\nСервитьор: Имаме вода, сок и лимонада.\\nКлиент: Две чаши вода и един портокалов сок, моля.\\nСервитьор: Искате ли нещо за ядене?\\nКлиент: Да, една салата и три кюфтета.\\nСервитьор: Разбира се. Салатата е много вкусна.",
+        "notes": "The dialogue practises asking what drinks are available and ordering quantities. Две agrees with чаши; един agrees with masculine сок; три is followed by the neuter plural кюфтета. Literal: Какви напитки имате? = “What kinds of drinks do you have?”",
+        "stage": "lesson-12-restaurant-dialogue",
+        "lesson_order": 19
+      },
+      {
+        "id": "l12-dialogue-002",
+        "bg": "Ива: Жоро, гладен ли си?\\nЖоро: Да, много съм гладен. А ти?\\nИва: Аз съм жадна. Искам вода.\\nЖоро: Добре. След това да поръчваме обяд.\\nИва: Чудесно! Искам салата и две филии хляб.",
+        "translit": "Iva: Zhoro, gladen li si?\\nZhoro: Da, mnogo sam gladen. A ti?\\nIva: Az sam zhadna. Iskam voda.\\nZhoro: Dobre. Sled tova da porachvame obyad.\\nIva: Chudesno! Iskam salata i dve filii hlyab.",
+        "en": "Iva: Zhoro, are you hungry?\\nZhoro: Yes, I am very hungry. And you?\\nIva: I am thirsty. I want water.\\nZhoro: Good. After that, let's order lunch.\\nIva: Great! I want a salad and two slices of bread.",
+        "prompt": "Iva: Zhoro, are you hungry?\\nZhoro: Yes, I am very hungry. And you?\\nIva: I am thirsty. I want water.\\nZhoro: Good. After that, let's order lunch.\\nIva: Great! I want a salad and two slices of bread.",
+        "answer": "Ива: Жоро, гладен ли си?\\nЖоро: Да, много съм гладен. А ти?\\nИва: Аз съм жадна. Искам вода.\\nЖоро: Добре. След това да поръчваме обяд.\\nИва: Чудесно! Искам салата и две филии хляб.",
+        "notes": "The adjective forms reflect the speakers: Жоро is masculine (гладен), while Ива is feminine (жадна). Две agrees with feminine филии. The dialogue combines hunger/thirst with ordering lunch.",
+        "stage": "lesson-12-hunger-and-routine-dialogue",
+        "lesson_order": 20
+      }
+    ],
+    "translation_cloze": [
+      {
+        "id": "l12-tcloze-001",
+        "bg": "Винаги пазаруваме от пазара в събота.",
+        "translit": "Vinagi pazaruvame ot pazara v sabota.",
+        "en": "Literal: We always shop from the market on Saturday. Natural: We always shop at the market on Saturdays.",
+        "prompt": "We always shop at the market on Saturdays.\\n___ пазаруваме от пазара в събота.",
+        "answer": "Винаги",
+        "notes": "Винаги means “always” and is placed before the verb here. Пазаруваме is the first-person plural form of пазарувам.",
+        "stage": "lesson-12-adverb-placement",
+        "lesson_order": 21
+      },
+      {
+        "id": "l12-tcloze-002",
+        "bg": "Децата са гладни, но кучето е жадно.",
+        "translit": "Detsata sa gladni, no kucheto e zhadno.",
+        "en": "The children are hungry, but the dog is thirsty.",
+        "prompt": "The children are hungry, but the dog is thirsty.\\nДецата са ___, но кучето е ___.",
+        "answer": "гладни; жадно",
+        "notes": "Децата is grammatically plural, so use гладни. Кучето is neuter, so use жадно. The adjective agrees with the grammatical gender and number of its subject.",
+        "stage": "lesson-12-neuter-and-plural-agreement",
+        "lesson_order": 22
+      },
+      {
+        "id": "l12-tcloze-003",
+        "bg": "Петър поръчва два сандвича и три сока.",
+        "translit": "Petar porachva dva sandvicha i tri soka.",
+        "en": "Peter orders two sandwiches and three juices.",
+        "prompt": "Peter orders two sandwiches and three juices.\\nПетър ___ два ___ и три ___.",
+        "answer": "поръчва; сандвича; сока",
+        "notes": "Поръчва is the third-person singular form of поръчвам. Both сандвич and сок are masculine; the counted forms after два and три end in -а in the patterns taught in the lesson.",
+        "stage": "lesson-12-mixed-counted-forms",
+        "lesson_order": 23
+      },
+      {
+        "id": "l12-tcloze-004",
+        "bg": "Вечеряме в осем часа и после четем.",
+        "translit": "Vecheryame v osem chasa i posle chetem.",
+        "en": "We have dinner at eight o'clock and then read.",
+        "prompt": "We have dinner at eight o'clock and then read.\\n___ в осем часа и после ___.",
+        "answer": "Вечеряме; четем",
+        "notes": "Вечеряме is the first-person plural form of вечерям; четем is the first-person plural form of чета. The sentence combines a meal routine with another familiar daily activity.",
+        "stage": "lesson-12-cumulative-routine-translation",
+        "lesson_order": 24
+      }
+    ]
+  },
+  "design_notes": [
+    "Lesson 12 is explicitly presented as a review lesson. Its stated aims are to review fruit, vegetables, food and plural forms; daily routine verbs; telling the time; and restaurant language, including what is on the table, what is on the menu and ordering.",
+    "The 26-page presentation and five-page review worksheet were used together. The presentation supplies the hungry/thirsty paradigms, restaurant dialogue, plural-noun patterns, counted masculine forms and new words; the worksheet supplies further routine-verb practice, time-reading practice, food-picture review, and the restaurant role-play.",
+    "The only new standalone vocabulary entries are напитка, вкусен and its agreeing forms, винаги, and пример. Поръчвам and its conjugated forms are not reintroduced as new vocabulary because the verb already appears in the existing Lessons 1–11 JSON.",
+    "Гладен/гладна/гладно/гладни and жаден/жадна/жадно/жадни were already introduced in Lesson 11. They are therefore reinforced through contextual practice rather than duplicated as vocabulary entries.",
+    "The review distinguishes ordinary plural forms from counted masculine forms: домати versus три домата, сокове versus три сока, and лимони versus четири лимона. The exercises use only the counted patterns explicitly shown in the Lesson 12 materials.",
+    "Feminine plurals such as ябълки, чаши, чинии and напитки; neuter plurals such as кафета, менюта and кюфтета; and masculine plurals such as домати and сокове are recycled in context. The exercises do not attempt to present a universal rule for all Bulgarian plural formation.",
+    "The restaurant material follows the source dialogue's practical sequence: request a table, state hunger, order food, ask about bread and drinks, confirm quantities, and ask about desserts. New dialogues use the same level and familiar vocabulary without copying the source dialogue verbatim.",
+    "The worksheet's verb review includes обичам, закусвам, обядвам, поръчвам, купувам and нямам; its discussion questions recycle meal routines, food preferences, market shopping and restaurant ordering. The generated practice also revisits ям, пия, пазарувам, чета and пиша where appropriate.",
+    "The worksheet contains clock-reading and picture-identification tasks. These are acknowledged as review content, but no answers have been invented for visual clock exercises or picture-only verb tasks where the source provides no written answer key.",
+    "The supplementary listening activity on presentation page 9 has no supplied audio transcript or answer key. No listening answers or missing dialogue lines have been invented.",
+    "English translations preserve Bulgarian structure where useful. Literal translations are given first when they clarify constructions such as В хладилника има; a natural equivalent is added where the literal wording would sound unusual.",
+    "All practice entries have unique l12-prefixed IDs. The batch has 4 vocabulary entries and 20 practice entries, with one continuous lesson_order sequence from 1 to 24 across vocabulary and all six practice categories."
+  ]
+}
